@@ -11,7 +11,7 @@ from pathlib import Path
 import pandas as pd
 import requests
 
-from leakage import INTERIM_DIR
+from geneleak import INTERIM_DIR
 
 ESUMMARY_URL = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi"
 CACHE_PATH = INTERIM_DIR / "pubmed_dates.tsv"

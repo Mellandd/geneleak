@@ -11,7 +11,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from leakage import PROJECT_ROOT, RAW_DIR
+from geneleak import PROJECT_ROOT, RAW_DIR
 
 ZENODO_URL = "https://zenodo.org/api/records/16764517/files/{subset}_embeddings.tar.gz/content"
 ZHONG_DIR = RAW_DIR / "zhong"

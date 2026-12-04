@@ -8,7 +8,7 @@
   splits/gene_families.tsv  paralogue families (Ensembl, >= 30% identity) of the 11,355 genes,
                          for family-disjoint folds
 
-The GO splits are rebuilt with leakage.splits.dated_go_split and checked against the term
+The GO splits are rebuilt with geneleak.splits.dated_go_split and checked against the term
 lists of benchmarks/go_ladder.py, so the library and the paper use the same split.
 
     uv run python benchmarks/export_splits.py
@@ -21,10 +21,10 @@ import ggi_ranking
 import pandas as pd
 from go_ladder import NAMESPACES, load_gaf
 
-from leakage import PROJECT_ROOT, RESULTS_DIR, splits
-from leakage import models as registry
-from leakage.evidence import EXPERIMENTAL
-from leakage.sources import ensembl, goa, ncbi, ontology
+from geneleak import PROJECT_ROOT, RESULTS_DIR, splits
+from geneleak import models as registry
+from geneleak.evidence import EXPERIMENTAL
+from geneleak.sources import ensembl, goa, ncbi, ontology
 
 OUT = PROJECT_ROOT / "splits"
 CURRENT = 237

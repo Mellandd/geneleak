@@ -14,8 +14,8 @@ benchmark, not only the ones audited here:
   that share information across terms (multi-label heads, text models that read term names,
   zero-shot function prediction) [B4, B5].
 
-Degree-matched negatives and per-query evaluation for pair benchmarks are in leakage.pairs; the
-statistics that say which of these controls a benchmark needs are in leakage.profile.
+Degree-matched negatives and per-query evaluation for pair benchmarks are in geneleak.pairs; the
+statistics that say which of these controls a benchmark needs are in geneleak.profile.
 """
 
 from collections import defaultdict
@@ -24,8 +24,8 @@ from collections.abc import Callable, Iterable, Mapping
 import numpy as np
 import pandas as pd
 
-from leakage.sources.ensembl import families
-from leakage.sources.ontology import Ontology
+from geneleak.sources.ensembl import families
+from geneleak.sources.ontology import Ontology
 
 # --- A. temporal ----------------------------------------------------------------------------
 
@@ -48,7 +48,7 @@ def dated_function_split(
         annotation in the current release and in the release at the cutoff.
     annotated_now / annotated_then: term -> genes with an annotation of any evidence.
     evidence: (gene, term) -> PMIDs supporting the current positive.
-    pubdates: PMID -> publication date (leakage.pubmed.publication_dates).
+    pubdates: PMID -> publication date (geneleak.pubmed.publication_dates).
 
     Roles:
       train_positive  positive at the cutoff: the only labels a model may be trained on.
@@ -100,12 +100,12 @@ def dated_go_split(
     Terms are kept if they have between `min_pos` and `max_pos` positives now, at least
     `min_pos` at the cutoff and `min_post` test positives; with `max_jaccard`, near-duplicate
     terms are then removed (go_labels.non_redundant). `pubdates` maps PMIDs to dates (default:
-    leakage.pubmed.publication_dates, which queries PubMed and caches the answers).
+    geneleak.pubmed.publication_dates, which queries PubMed and caches the answers).
 
     Returns the long split table and one row per kept term with its counts.
     """
-    from leakage.go_labels import non_redundant, pair_support, term_sets
-    from leakage.pubmed import publication_dates
+    from geneleak.go_labels import non_redundant, pair_support, term_sets
+    from geneleak.pubmed import publication_dates
 
     pubdates = pubdates or publication_dates
     codes = frozenset(evidence_codes)

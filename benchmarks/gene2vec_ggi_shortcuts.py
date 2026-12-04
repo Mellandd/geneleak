@@ -22,8 +22,8 @@ import pandas as pd
 import requests
 from sklearn.metrics import roc_auc_score
 
-from leakage import RAW_DIR, RESULTS_DIR
-from leakage.sources import ncbi
+from geneleak import RAW_DIR, RESULTS_DIR
+from geneleak.sources import ncbi
 
 GGI_URL = "https://raw.githubusercontent.com/jingcheng-du/Gene2vec/master/predictionData/{}.txt"
 GGI_DIR = RAW_DIR / "gene2vec_ggi"

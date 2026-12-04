@@ -1,4 +1,4 @@
-"""Leakage profile of each benchmark: the statistics of leakage.audit on the benchmark as it is
+"""Leakage profile of each benchmark: the statistics of geneleak.audit on the benchmark as it is
 usually evaluated (its own split and negatives).
 
 Benchmarks:
@@ -26,10 +26,10 @@ from genetic_interactions import SYSTEMS, biogrid_pairs, first_publication, load
 from ggi_ranking import GOA_2018, PMID_EARLY_2018, clean, load_split
 from go_ladder import build_context, build_cutoff, load_gaf
 
-from leakage import RESULTS_DIR, audit
-from leakage import models as registry
-from leakage.evidence import EXPERIMENTAL
-from leakage.sources import ensembl, goa, ncbi
+from geneleak import RESULTS_DIR, audit
+from geneleak import models as registry
+from geneleak.evidence import EXPERIMENTAL
+from geneleak.sources import ensembl, goa, ncbi
 
 OUT_DIR = RESULTS_DIR / "leakage_profile"
 REFERENCE_YEAR = 2020  # A1 for pair benchmarks: share of positives published before it

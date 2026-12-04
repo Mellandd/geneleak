@@ -16,7 +16,7 @@ Two questions, answered from saved results (no models are refitted):
    and test on held-out genes annotated before March 2024 ("pre2024") and on genes annotated
    after it ("post2024"), 19 terms. They report the ranking as stable; here the tau between
    both columns is compared with the noise of resampling the 19 terms (earlier criterion) and
-   with the two-sample null of leakage.noise (independent term draws for each column).
+   with the two-sample null of geneleak.noise (independent term draws for each column).
 
     uv run python benchmarks/published_rankings.py
 """
@@ -25,9 +25,9 @@ import numpy as np
 import pandas as pd
 from scipy.stats import kendalltau
 
-from leakage import RAW_DIR, RESULTS_DIR
-from leakage.noise import replicate_pair_taus, two_sample_taus
-from leakage.sources import zhong
+from geneleak import RAW_DIR, RESULTS_DIR
+from geneleak.noise import replicate_pair_taus, two_sample_taus
+from geneleak.sources import zhong
 
 ZHONG_REPO = RAW_DIR / "zhong_repo"
 OUT_DIR = RESULTS_DIR / "published"
@@ -131,7 +131,7 @@ def temporal_holdout(rng: np.random.Generator) -> tuple[pd.DataFrame, pd.DataFra
         boot.append(
             kendalltau(pre.iloc[:, idx].mean(axis=1), post.iloc[:, idx].mean(axis=1)).statistic
         )
-    # Two-sample null of leakage.noise: independent term draws for each column
+    # Two-sample null of geneleak.noise: independent term draws for each column
     reps = {
         name: [t.iloc[:, rng.integers(0, n, n)].mean(axis=1).to_numpy() for _ in range(N_BOOT)]
         for name, t in (("pre", pre), ("post", post))

@@ -5,7 +5,7 @@ from pathlib import Path
 import pandas as pd
 import requests
 
-from leakage import RAW_DIR
+from geneleak import RAW_DIR
 
 RELEASE_URL = (
     "https://github.com/obophenotype/human-phenotype-ontology/releases/download/{tag}/{name}"

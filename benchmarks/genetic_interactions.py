@@ -23,7 +23,7 @@ Probes:
   svc        their classifier: RBF SVM with balanced classes on the concatenated raw embeddings,
              C chosen by inner gene-disjoint CV on AUROC (synthetic lethality only; too slow for
              the 23k training pairs of negative genetic)
-  pair, additive, cosine   as in ggi_ranking.py (leakage.pairs), on 256 PCs
+  pair, additive, cosine   as in ggi_ranking.py (geneleak.pairs), on 256 PCs
 AUROC is averaged over outer folds; the bootstrap resamples test genes.
 
     uv run --extra probes python benchmarks/genetic_interactions.py
@@ -42,10 +42,10 @@ from scipy.stats import kendalltau
 from sklearn.model_selection import GridSearchCV
 from sklearn.svm import SVC
 
-from leakage import RAW_DIR, RESULTS_DIR
-from leakage import models as registry
-from leakage.noise import N_BOOT, summary
-from leakage.pairs import (
+from geneleak import RAW_DIR, RESULTS_DIR
+from geneleak import models as registry
+from geneleak.noise import N_BOOT, summary
+from geneleak.pairs import (
     auroc_table,
     degree_matched_negatives,
     fit_score,
@@ -54,9 +54,9 @@ from leakage.pairs import (
     occurrence_scores,
     popularity_scores,
 )
-from leakage.probes import reduce
-from leakage.pubmed import publication_dates
-from leakage.sources import ncbi
+from geneleak.probes import reduce
+from geneleak.pubmed import publication_dates
+from geneleak.sources import ncbi
 
 BIOGRID = RAW_DIR / "biogrid" / "BIOGRID-ORGANISM-Homo_sapiens-4.4.240.tab3.txt"
 ZHONG_REPO = RAW_DIR / "zhong_repo"

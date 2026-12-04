@@ -22,8 +22,8 @@ import pandas as pd
 from go_ladder import NULL_REPS, OUT_DIR, POPULARITY
 from scipy.stats import kendalltau
 
-from leakage import models as registry
-from leakage.metrics import rank_agreement
+from geneleak import models as registry
+from geneleak.metrics import rank_agreement
 
 N_BOOT = 1000
 

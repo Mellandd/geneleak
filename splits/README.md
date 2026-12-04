@@ -3,7 +3,7 @@
 The controlled evaluations of the paper, as plain tab-separated tables. Genes are NCBI Entrez
 IDs; the 11,355 genes are those with all 38 embeddings of Zhong et al. (2025). Regenerate with
 `uv run python benchmarks/export_splits.py`; the GO splits are built with
-`leakage.splits.dated_go_split` and checked against the term lists of the paper's runs.
+`geneleak.splits.dated_go_split` and checked against the term lists of the paper's runs.
 
 ## `go_dated/`: GO tests dated by the publication of the evidence
 
@@ -25,7 +25,7 @@ score genes out of fold (random or family-disjoint gene folds), and compute AURO
 20 to 1,000 positives, at least 5 test positives) and their counts.
 
 Using text models: restrict their input text to articles published before the cutoff
-(`leakage text-cutoff`), or post-cutoff evidence re-enters through the input.
+(`geneleak text-cutoff`), or post-cutoff evidence re-enters through the input.
 
 ## `pairs/`: pair benchmarks
 
@@ -43,12 +43,14 @@ Using text models: restrict their input text to articles published before the cu
 
 Paralogue family of every gene (connected components of Ensembl paralogue pairs with at least
 30% identity; singletons have their own family). Use it as groups for family-disjoint folds
-(`leakage.splits.gene_group_folds`, `pair_group_folds`).
+(`geneleak.splits.gene_group_folds`, `pair_group_folds`).
 
-## Sources and licences
+## Licence and sources
 
-GO and GOA annotations: CC BY 4.0. BioGRID: MIT. Ensembl: no restrictions. Gene2vec GGI pairs:
-Du et al. (2019), github.com/jingcheng-du/Gene2vec. SL/NG folds: Zhong et al. (2025),
-Zenodo 16764517. OMIM-derived labels are not redistributed here (OMIM terms of use);
+These files are released under CC BY 4.0 and derive from: GO and UniProt-GOA annotations
+(CC BY 4.0), BioGRID 4.4.240 (MIT), the Gene2vec GGI pairs of Du et al. (2019) (MIT), the SL/NG
+folds of Zhong et al. (2025), github.com/ylaboratory/gene-embedding-benchmarks (BSD 3-Clause),
+and Ensembl paralogues (no restrictions). Required notices and citations are in
+`THIRD_PARTY_NOTICES.md`. OMIM-derived labels are not redistributed (OMIM terms of use);
 `benchmarks/omim_benchmark.py` rebuilds the OMIM evaluation from Zhong et al.'s label files.
 Geneformer tasks: their Hugging Face dataset (`benchmarks/geneformer_tasks.py`).

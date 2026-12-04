@@ -39,10 +39,10 @@ from scipy import sparse
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import go_ladder as gl  # noqa: E402
 
-from leakage import INTERIM_DIR, RESULTS_DIR  # noqa: E402
-from leakage.probes import PROBES, folds, out_of_fold_scores, reduce  # noqa: E402
-from leakage.pubmed import publication_dates  # noqa: E402
-from leakage.sources import generif, goa, zhong  # noqa: E402
+from geneleak import INTERIM_DIR, RESULTS_DIR  # noqa: E402
+from geneleak.probes import PROBES, folds, out_of_fold_scores, reduce  # noqa: E402
+from geneleak.pubmed import publication_dates  # noqa: E402
+from geneleak.sources import generif, goa, zhong  # noqa: E402
 
 ENCODERS = {
     "pubmedbert": "NeuML/pubmedbert-base-embeddings",

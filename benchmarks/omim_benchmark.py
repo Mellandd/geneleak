@@ -17,7 +17,7 @@ shortcuts:
 
 Probes as in go_ladder.py (ridge and kNN on 256 PCs, out of fold). The ranking of each control
 is compared with the standard one (Kendall tau) and with the noise of the controlled ranking
-under the shared criterion of leakage.noise: terms, then positive genes within each term, drawn
+under the shared criterion of geneleak.noise: terms, then positive genes within each term, drawn
 with replacement.
 
     uv run --extra probes python benchmarks/omim_benchmark.py
@@ -31,14 +31,14 @@ import numpy as np
 import pandas as pd
 from scipy.stats import kendalltau
 
-from leakage import RAW_DIR, RESULTS_DIR, audit
-from leakage import models as registry
-from leakage.go_labels import non_redundant
-from leakage.metrics import auc, stratified_auc
-from leakage.noise import N_BOOT, block_means, summary, win_rates
-from leakage.probes import folds, out_of_fold_scores, reduce
-from leakage.sources import ensembl, ncbi
-from leakage.sources.ontology import read_obo
+from geneleak import RAW_DIR, RESULTS_DIR, audit
+from geneleak import models as registry
+from geneleak.go_labels import non_redundant
+from geneleak.metrics import auc, stratified_auc
+from geneleak.noise import N_BOOT, block_means, summary, win_rates
+from geneleak.probes import folds, out_of_fold_scores, reduce
+from geneleak.sources import ensembl, ncbi
+from geneleak.sources.ontology import read_obo
 
 ZHONG_REPO = RAW_DIR / "zhong_repo"
 OUT_DIR = RESULTS_DIR / "omim"
@@ -120,7 +120,7 @@ def evaluate(scores: dict, Y, pop_strata, mf) -> dict:
 
 
 def rates(scores: dict, Y, pop_strata, mf) -> dict:
-    """Per setting and term, the win rate and weight of every positive (see leakage.noise)."""
+    """Per setting and term, the win rate and weight of every positive (see geneleak.noise)."""
     out = {s: [] for s in SETTINGS}
     for j in range(Y.shape[1]):
         pos, neg = Y[:, j], ~Y[:, j]

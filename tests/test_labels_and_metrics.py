@@ -1,11 +1,11 @@
 import numpy as np
 import pandas as pd
 
-from leakage.go_labels import non_redundant, pair_support, term_sets
-from leakage.metrics import stratified_auc
-from leakage.probes import folds
-from leakage.sources.ensembl import families
-from leakage.sources.ontology import Ontology
+from geneleak.go_labels import non_redundant, pair_support, term_sets
+from geneleak.metrics import stratified_auc
+from geneleak.probes import folds
+from geneleak.sources.ensembl import families
+from geneleak.sources.ontology import Ontology
 
 GO = Ontology(
     names={"GO:1": "root", "GO:2": "child", "GO:3": "grandchild"},

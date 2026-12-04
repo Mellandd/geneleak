@@ -15,9 +15,9 @@ kept, so the script is safe to rerun.
 
 import zipfile
 
-from leakage import RAW_DIR
-from leakage.sources.ncbi import _download
-from leakage.sources.zhong import ZENODO_URL
+from geneleak import RAW_DIR
+from geneleak.sources.ncbi import _download
+from geneleak.sources.zhong import ZENODO_URL
 
 ZHONG_RAW = "https://raw.githubusercontent.com/ylaboratory/gene-embedding-benchmarks/master/"
 ZHONG_FILES = {  # local name -> path in their repository

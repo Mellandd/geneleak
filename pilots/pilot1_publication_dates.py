@@ -11,11 +11,11 @@ import argparse
 
 import pandas as pd
 
-from leakage import RESULTS_DIR
-from leakage.evidence import EXPERIMENTAL
-from leakage.pubmed import publication_dates
-from leakage.sources import goa
-from leakage.temporal import added_pairs, classify_by_publication
+from geneleak import RESULTS_DIR
+from geneleak.evidence import EXPERIMENTAL
+from geneleak.pubmed import publication_dates
+from geneleak.sources import goa
+from geneleak.temporal import added_pairs, classify_by_publication
 
 OUT_DIR = RESULTS_DIR / "pilot1"
 

@@ -1,7 +1,7 @@
 import numpy as np
 
-from leakage.metrics import auc, stratified_auc
-from leakage.noise import block_means, summary, win_rates
+from geneleak.metrics import auc, stratified_auc
+from geneleak.noise import block_means, summary, win_rates
 
 
 def test_win_rates_reproduce_auc_and_stratified_auc():
@@ -56,7 +56,7 @@ def test_cohen_kappa_matches_sklearn():
 
 
 def test_replicate_pairs_null_and_chance():
-    from leakage.noise import replicate_pair_taus, share_above_chance
+    from geneleak.noise import replicate_pair_taus, share_above_chance
 
     rng = np.random.default_rng(4)
     truth = np.linspace(0.55, 0.9, 20)
@@ -70,7 +70,7 @@ def test_replicate_pairs_null_and_chance():
 
 
 def test_two_sample_null_between_the_bounds():
-    from leakage.noise import replicate_pair_taus, two_sample_taus
+    from geneleak.noise import replicate_pair_taus, two_sample_taus
 
     rng = np.random.default_rng(5)
     truth = np.linspace(0.6, 0.8, 30)

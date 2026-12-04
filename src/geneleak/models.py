@@ -12,8 +12,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from leakage import INTERIM_DIR
-from leakage.sources import zhong
+from geneleak import INTERIM_DIR
+from geneleak.sources import zhong
 
 RECENT_DIR = INTERIM_DIR / "embeddings"
 # name -> (family, description)

@@ -2,7 +2,7 @@
 positives that have a homologous positive in training versus those that do not.
 
 A test positive (a, b) is homologous if some training positive is made of a or one of its
-Ensembl paralogues and b or one of its paralogues (leakage.audit.homologous_positive_pairs);
+Ensembl paralogues and b or one of its paralogues (geneleak.audit.homologous_positive_pairs);
 both subsets are scored against all test negatives of the fold, with the usual-evaluation scores
 of genetic_interactions.py (logistic pair probe) in the usual evaluation (Zhong et al.'s
 gene-disjoint folds, `standard`) and with degree-matched negatives (`matched0`). AUROC is averaged
@@ -19,8 +19,8 @@ from genetic_interactions import OUT_DIR as GI_DIR
 from leakage_profile import entrez_paralogs
 from sklearn.metrics import roc_auc_score
 
-from leakage import RESULTS_DIR
-from leakage import models as registry
+from geneleak import RESULTS_DIR
+from geneleak import models as registry
 
 OUT_DIR = RESULTS_DIR / "genetic_interactions"
 

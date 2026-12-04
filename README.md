@@ -1,11 +1,11 @@
-# leakage: audit gene benchmarks and build leakage-controlled splits
+# geneleak: audit gene benchmarks and build leakage-controlled splits
 
 Benchmarks of gene representations (sequence, expression, network and text models) leak: test
 annotations whose evidence was published before the cutoff, hub genes and popularity that
 separate the classes without biology, paralogues across folds, duplicated pairs, input text
 derived from the labels. This repository contains
 
-1. **`leakage`**, a Python library and command line tool that measures the leakage profile of
+1. **`geneleak`**, a Python library and command line tool that measures the leakage profile of
    any gene benchmark without training a model and builds the controlled splits that remove
    each leak;
 2. **the controlled splits** used in the paper ([`splits/`](splits/README.md));
@@ -16,11 +16,11 @@ derived from the labels. This repository contains
 
 ```sh
 uv sync                 # or: pip install -e .
-uv run leakage -h
+uv run geneleak -h
 ```
 
 Python >= 3.11. Downloads (NCBI gene2pubmed, Ensembl paralogues, go-basic.obo, PubMed dates)
-are cached in `data/`, or in `$LEAKAGE_DATA` when set. Set `NCBI_API_KEY` to query PubMed
+are cached in `data/`, or in `$GENELEAK_DATA` when set. Set `NCBI_API_KEY` to query PubMed
 faster.
 
 ## Use it on your benchmark
@@ -31,14 +31,14 @@ tab-separated with a header: pairs have `gene_a`, `gene_b` and `label` or `pmid`
 
 | Practice | Command | Function |
 | --- | --- | --- |
-| (i) Compute the leakage profile before using a benchmark | `leakage profile-pairs`, `leakage profile-genes` | `profile.pair_profile`, `profile.gene_profile` |
-| (ii) Date function tests by the publication of the evidence | `leakage split-dated-go` | `splits.dated_go_split`, `splits.dated_function_split` |
-| (ii) Restrict the input text of text models to the cutoff | `leakage text-cutoff` | `splits.text_before_cutoff` |
-| Date pair tests by their first report | `leakage split-temporal-pairs` | `splits.temporal_pair_split` |
-| (iii) Degree-matched negatives for pair tasks | `leakage negatives` | `pairs.degree_matched_negatives` |
+| (i) Compute the leakage profile before using a benchmark | `geneleak profile-pairs`, `geneleak profile-genes` | `profile.pair_profile`, `profile.gene_profile` |
+| (ii) Date function tests by the publication of the evidence | `geneleak split-dated-go` | `splits.dated_go_split`, `splits.dated_function_split` |
+| (ii) Restrict the input text of text models to the cutoff | `geneleak text-cutoff` | `splits.text_before_cutoff` |
+| Date pair tests by their first report | `geneleak split-temporal-pairs` | `splits.temporal_pair_split` |
+| (iii) Degree-matched negatives for pair tasks | `geneleak negatives` | `pairs.degree_matched_negatives` |
 | (iii) Per-query-gene evaluation | (Python) | `pairs.query_sets`, `pairs.per_query_auroc` |
-| (iv) Keep paralogue families within folds | `leakage split-homology` | `splits.gene_group_folds`, `splits.pair_group_folds` |
-| Test terms far from every training term (term generalisation) | `leakage split-ontology` | `splits.ontology_term_split` |
+| (iv) Keep paralogue families within folds | `geneleak split-homology` | `splits.gene_group_folds`, `splits.pair_group_folds` |
+| Test terms far from every training term (term generalisation) | `geneleak split-ontology` | `splits.ontology_term_split` |
 | (vi) Claim a ranking change only beyond the noise of both rankings | (Python) | `noise.two_sample_taus`, `noise.summary` |
 
 ### Examples
@@ -46,7 +46,7 @@ tab-separated with a header: pairs have `gene_a`, `gene_b` and `label` or `pmid`
 Profile of a pair benchmark, with popularity and paralogues downloaded and mapped to symbols:
 
 ```sh
-leakage profile-pairs --train train.tsv --test test.tsv \
+geneleak profile-pairs --train train.tsv --test test.tsv \
     --popularity gene2pubmed --paralogs ensembl --ids symbol
 ```
 
@@ -65,27 +65,27 @@ benchmark is solved by counting how often each gene appears.)
 GO test dated by the publication of the evidence, from two GOA releases:
 
 ```sh
-leakage split-dated-go --gaf-now goa_human.gaf.237.gz --gaf-then goa_human.gaf.204.gz \
+geneleak split-dated-go --gaf-now goa_human.gaf.237.gz --gaf-then goa_human.gaf.204.gz \
     --cutoff 2021-02-16 --aspect P -o go_2021.tsv      # also writes go_2021_terms.tsv
 ```
 
 Family-disjoint folds for a pair benchmark (adds a `fold` column; -1 = pair crosses folds):
 
 ```sh
-leakage split-homology --pairs pairs.tsv --paralogs ensembl --folds 5 -o pairs_folds.tsv
+geneleak split-homology --pairs pairs.tsv --paralogs ensembl --folds 5 -o pairs_folds.tsv
 ```
 
 Held-out GO terms that share no lineage and at most half their ancestors with any training
 term, for models that generalise across terms:
 
 ```sh
-leakage split-ontology --terms terms.txt --test-fraction 0.2 --max-similarity 0.5 -o terms.tsv
+geneleak split-ontology --terms terms.txt --test-fraction 0.2 --max-similarity 0.5 -o terms.tsv
 ```
 
 In Python:
 
 ```python
-from leakage import profile, splits, pairs
+from geneleak import profile, splits, pairs
 
 prof = profile.pair_profile(train_pairs, y_train, test_pairs, y_test, popularity=counts)
 folds = splits.gene_group_folds(genes, splits.homology_groups(genes, paralog_pairs), n_folds=5)
@@ -95,7 +95,7 @@ negatives, _ = pairs.degree_matched_negatives(positives, reject=lambda a, b: Fal
 ## Library layout
 
 ```
-src/leakage/
+src/geneleak/
   profile.py     leakage profile of pair and gene x term benchmarks
   splits.py      dated, temporal, homology-aware and ontology-distance splits
   pairs.py       degree-matched negatives, gene-disjoint folds, per-query evaluation, pair probes
@@ -103,7 +103,7 @@ src/leakage/
   noise.py       noise criterion for ranking changes (two-sample bootstrap null)
   probes.py      linear and kNN probes on frozen embeddings
   temporal.py    annotation-date versus publication-date holdouts
-  cli.py         the `leakage` command
+  cli.py         the `geneleak` command
   sources/       GOA, GO, NCBI, Ensembl, GeneRIF, HPO, Zhong et al. readers and downloaders
 ```
 
@@ -140,3 +140,13 @@ docs/review/     literature review: 15 papers scored on the 17 leakage types, se
 
 Figures and tables can be rebuilt from the committed summaries without rerunning anything:
 `uv run --extra figures python figures/make_figures.py` and `uv run python figures/make_tables.py`.
+
+## Licence
+
+Code: MIT (`LICENSE`). Released data (`splits/`, summary tables in `results/`, `docs/review/`):
+CC BY 4.0. They derive in part from GO and UniProt-GOA (CC BY 4.0), BioGRID (MIT), Gene2vec
+(MIT), the folds of Zhong et al. (BSD 3-Clause) and Ensembl; the required notices and
+citations are in `THIRD_PARTY_NOTICES.md`. Resources the scripts download but this repository
+does not redistribute (OMIM labels, HPO, model weights and embeddings) remain under their own
+terms.
+

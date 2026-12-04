@@ -1,14 +1,14 @@
 """NCBI GeneRIF: short curated statements about a gene, each tied to one PubMed article.
 
 The file's timestamp is the last update of the statement, not its creation, so statements are
-dated by the publication date of their article (see leakage.pubmed).
+dated by the publication date of their article (see geneleak.pubmed).
 """
 
 from pathlib import Path
 
 import pandas as pd
 
-from leakage.sources.ncbi import NCBI_DIR, _download
+from geneleak.sources.ncbi import NCBI_DIR, _download
 
 GENERIF_URL = "https://ftp.ncbi.nlm.nih.gov/gene/GeneRIF/generifs_basic.gz"
 

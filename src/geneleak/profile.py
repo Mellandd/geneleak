@@ -1,6 +1,6 @@
 """Leakage profile of any benchmark, without training a model.
 
-The profile says which controls of leakage.splits a benchmark needs before anyone evaluates
+The profile says which controls of geneleak.splits a benchmark needs before anyone evaluates
 on it. Each row is one statistic of the taxonomy (codes as in the paper, Table 1):
 
 - Shortcut AUROCs (C1 popularity, C2 multifunctionality, C3 occurrence in the test set): how
@@ -11,7 +11,7 @@ on it. Each row is one statistic of the taxonomy (codes as in the paper, Table 1
   whose genes, paralogues or exact pair already appear in training. 0 means no leak.
 
 Recommended reading: if the strongest shortcut is above about 0.7, report it next to the models
-and use degree-matched negatives (leakage.pairs) or popularity strata; if B2 is above a few
+and use degree-matched negatives (geneleak.pairs) or popularity strata; if B2 is above a few
 percent, use family-disjoint folds (splits.gene_group_folds, splits.pair_group_folds).
 """
 
@@ -20,7 +20,7 @@ from collections.abc import Callable, Mapping
 import numpy as np
 import pandas as pd
 
-from leakage import audit
+from geneleak import audit
 
 COLUMNS = ["code", "statistic", "value", "reading"]
 

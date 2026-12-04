@@ -11,7 +11,7 @@ def annotation_pairs(gaf: pd.DataFrame, evidence: Collection[str] | None = None)
     """Collapse GAF lines into one row per (protein, term) pair.
 
     Each pair keeps the union of its PMIDs and evidence codes and its earliest annotation date.
-    `evidence` restricts the lines used (e.g. leakage.evidence.EXPERIMENTAL).
+    `evidence` restricts the lines used (e.g. geneleak.evidence.EXPERIMENTAL).
     """
     if evidence is not None:
         gaf = gaf[gaf["evidence_code"].isin(evidence)]

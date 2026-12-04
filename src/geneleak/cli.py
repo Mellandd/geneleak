@@ -1,19 +1,19 @@
 """Command line for auditing a gene benchmark and building leakage-controlled splits.
 
-    leakage profile-pairs   --train train.tsv --test test.tsv --popularity gene2pubmed ...
-    leakage profile-genes   --labels labels.tsv --universe genes.txt --popularity gene2pubmed ...
-    leakage split-dated-go  --gaf-now goa_human.gaf.237.gz --gaf-then goa_human.gaf.204.gz ...
-    leakage split-temporal-pairs --reports reports.tsv --cutoff 2021-01-01 -o split.tsv
-    leakage split-homology  --pairs pairs.tsv --paralogs ensembl --ids entrez -o folds.tsv
-    leakage split-ontology  --terms terms.txt --test-fraction 0.2 -o terms_split.tsv
-    leakage negatives       --positives positives.tsv -o with_negatives.tsv
-    leakage text-cutoff     --text generifs.tsv --cutoff 2021-02-16 -o text.tsv
+    geneleak profile-pairs   --train train.tsv --test test.tsv --popularity gene2pubmed ...
+    geneleak profile-genes   --labels labels.tsv --universe genes.txt --popularity gene2pubmed ...
+    geneleak split-dated-go  --gaf-now goa_human.gaf.237.gz --gaf-then goa_human.gaf.204.gz ...
+    geneleak split-temporal-pairs --reports reports.tsv --cutoff 2021-01-01 -o split.tsv
+    geneleak split-homology  --pairs pairs.tsv --paralogs ensembl --ids entrez -o folds.tsv
+    geneleak split-ontology  --terms terms.txt --test-fraction 0.2 -o terms_split.tsv
+    geneleak negatives       --positives positives.tsv -o with_negatives.tsv
+    geneleak text-cutoff     --text generifs.tsv --cutoff 2021-02-16 -o text.tsv
 
 Tables are tab-separated with a header. Pair tables have columns gene_a, gene_b and, where it
 applies, label (1/0) or pmid; label tables have gene, term; gene and term lists have one ID
 per line. Gene IDs can be Entrez IDs, symbols or Ensembl IDs (--ids); popularity
 ("gene2pubmed") and paralogues ("ensembl") are downloaded and mapped to them when named
-instead of given as files. Run `leakage <command> -h` for the options of each command.
+instead of given as files. Run `geneleak <command> -h` for the options of each command.
 """
 
 import argparse
@@ -23,8 +23,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from leakage import audit, pairs, profile, splits
-from leakage.evidence import EXPERIMENTAL
+from geneleak import audit, pairs, profile, splits
+from geneleak.evidence import EXPERIMENTAL
 
 ID_TYPES = ("entrez", "symbol", "ensembl")
 
@@ -54,7 +54,7 @@ def _from_entrez(ids: str) -> dict[str, str] | None:
     """Entrez ID -> ID of type `ids` (None means identity)."""
     if ids == "entrez":
         return None
-    from leakage.sources import ncbi
+    from geneleak.sources import ncbi
 
     info = ncbi.download_gene_info()
     if ids == "symbol":
@@ -70,7 +70,7 @@ def _popularity(source: str | None, ids: str) -> pd.Series | None:
     if source != "gene2pubmed":
         df = _read_table(source)
         return pd.Series(df.iloc[:, 1].astype(float).to_numpy(), index=df.iloc[:, 0])
-    from leakage.sources import ncbi
+    from geneleak.sources import ncbi
 
     counts = ncbi.publication_counts()
     mapping = _from_entrez(ids)
@@ -86,7 +86,7 @@ def _paralog_pairs(source: str | None, ids: str) -> list[tuple[str, str]] | None
         return None
     if source != "ensembl":
         return _pairs(_read_table(source))
-    from leakage.sources import ensembl, ncbi
+    from geneleak.sources import ensembl, ncbi
 
     par = ensembl.read_paralogs(ensembl.download_paralogs())
     raw = list(zip(par["gene"], par["paralog"], strict=True))
@@ -103,7 +103,7 @@ def _paralog_pairs(source: str | None, ids: str) -> list[tuple[str, str]] | None
 
 
 def _ontology(path: str | None):
-    from leakage.sources import ontology
+    from geneleak.sources import ontology
 
     return ontology.read_obo(Path(path) if path else ontology.download())
 
@@ -189,7 +189,7 @@ def cmd_profile_genes(a) -> None:
 
 
 def cmd_split_dated_go(a) -> None:
-    from leakage.sources import goa
+    from geneleak.sources import goa
 
     codes = EXPERIMENTAL if a.evidence == "experimental" else set(a.evidence.split(","))
     namespace = {"P": "biological_process", "F": "molecular_function", "C": "cellular_component"}
@@ -212,7 +212,7 @@ def cmd_split_dated_go(a) -> None:
 
 
 def cmd_split_temporal_pairs(a) -> None:
-    from leakage.pubmed import publication_dates
+    from geneleak.pubmed import publication_dates
 
     reports = _read_table(a.reports)
     split = splits.temporal_pair_split(
@@ -290,7 +290,7 @@ def cmd_negatives(a) -> None:
 
 
 def cmd_text_cutoff(a) -> None:
-    from leakage.pubmed import publication_dates
+    from geneleak.pubmed import publication_dates
 
     text = _read_table(a.text)
     kept = splits.text_before_cutoff(
@@ -305,7 +305,7 @@ def cmd_text_cutoff(a) -> None:
 
 def parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(
-        prog="leakage", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
+        prog="geneleak", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
     )
     sub = p.add_subparsers(dest="command", required=True)
 

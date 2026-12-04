@@ -6,7 +6,7 @@ from dataclasses import dataclass, field
 
 import pandas as pd
 
-from leakage.sources.ontology import Ontology
+from geneleak.sources.ontology import Ontology
 
 
 def term_sets(

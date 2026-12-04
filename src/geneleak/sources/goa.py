@@ -8,7 +8,7 @@ from pathlib import Path
 import pandas as pd
 import requests
 
-from leakage import RAW_DIR
+from geneleak import RAW_DIR
 
 ARCHIVE_URL = "https://ftp.ebi.ac.uk/pub/databases/GO/goa/old/HUMAN/"
 GOA_DIR = RAW_DIR / "goa"

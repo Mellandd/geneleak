@@ -16,9 +16,9 @@ Settings (5 folds, genes with all 38 embeddings):
   homology     deduplicated, folds that keep paralogue families together (B2)
   all          homology folds, AUROC within popularity quintiles
 
-Probes: L2 logistic regression and kNN on 256 PCs (leakage.probes). Baselines rank genes by
+Probes: L2 logistic regression and kNN on 256 PCs (geneleak.probes). Baselines rank genes by
 articles (C1) and by number of experimental GO BP terms (C2). The ranking uses the mean AUROC
-over the six tasks. Noise follows leakage.noise: tasks with replacement, then genes (both
+over the six tasks. Noise follows geneleak.noise: tasks with replacement, then genes (both
 classes, the lists are short) within each task; tau of a control is compared with the noise of
 the controlled ranking itself.
 
@@ -37,14 +37,14 @@ from go_ladder import load_gaf
 from scipy.stats import kendalltau
 from sklearn.metrics import roc_auc_score
 
-from leakage import RAW_DIR, RESULTS_DIR, audit
-from leakage import models as registry
-from leakage.evidence import EXPERIMENTAL
-from leakage.metrics import stratified_auc
-from leakage.noise import N_BOOT
-from leakage.noise import summary as noise_summary
-from leakage.probes import folds, out_of_fold_scores, reduce
-from leakage.sources import ensembl, goa, ncbi
+from geneleak import RAW_DIR, RESULTS_DIR, audit
+from geneleak import models as registry
+from geneleak.evidence import EXPERIMENTAL
+from geneleak.metrics import stratified_auc
+from geneleak.noise import N_BOOT
+from geneleak.noise import summary as noise_summary
+from geneleak.probes import folds, out_of_fold_scores, reduce
+from geneleak.sources import ensembl, goa, ncbi
 
 TASK_DIR = RAW_DIR / "geneformer_tasks"
 OUT_DIR = RESULTS_DIR / "geneformer_tasks"

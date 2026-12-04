@@ -22,7 +22,7 @@ Splits:
   temporal   negative genetic only: pairs first published before 2021 for training, later ones
              for testing (genes may appear on both sides)
 
-Probes: pair, additive and cosine as in leakage.pairs. Baselines rank the partner by its
+Probes: pair, additive and cosine as in geneleak.pairs. Baselines rank the partner by its
 gene2pubmed articles (C1) and by its number of experimental GO BP terms (C2); with the query
 fixed, these measure the shortcut that is left. Uncertainty: bootstrap over queries.
 
@@ -42,13 +42,13 @@ from go_ladder import load_gaf
 from scipy.stats import kendalltau
 from sklearn.metrics import roc_auc_score
 
-from leakage import RESULTS_DIR
-from leakage import models as registry
-from leakage.evidence import EXPERIMENTAL
-from leakage.noise import N_BOOT, summary
-from leakage.pairs import fit_score, gene_bootstrap_weights, query_sets
-from leakage.probes import reduce
-from leakage.sources import goa, ncbi
+from geneleak import RESULTS_DIR
+from geneleak import models as registry
+from geneleak.evidence import EXPERIMENTAL
+from geneleak.noise import N_BOOT, summary
+from geneleak.pairs import fit_score, gene_bootstrap_weights, query_sets
+from geneleak.probes import reduce
+from geneleak.sources import goa, ncbi
 
 OUT_DIR = RESULTS_DIR / "query_gene_eval"
 PROBES = ["pair", "additive", "cosine"]

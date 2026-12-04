@@ -2,9 +2,9 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from leakage import pairs, profile, splits
-from leakage.cli import main
-from leakage.sources.ontology import Ontology
+from geneleak import pairs, profile, splits
+from geneleak.cli import main
+from geneleak.sources.ontology import Ontology
 
 CUTOFF = pd.Timestamp("2021-01-01")
 

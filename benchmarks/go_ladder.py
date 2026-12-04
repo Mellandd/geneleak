@@ -3,7 +3,7 @@
 Each rung evaluates the same models on the same GO terms with one more source of leakage or
 shortcut removed. If the ranking of models changes between rungs, the standard benchmark is not
 measuring what it claims to measure. The ladder is repeated for several temporal cutoffs and
-several probes (see leakage.probes).
+several probes (see geneleak.probes).
 
 Rungs (labels: experimental annotations, propagated; probes on 256 PCs, out of fold):
   standard      random gene folds, all positives vs unannotated genes (common practice)
@@ -30,14 +30,14 @@ from dataclasses import dataclass, field
 import numpy as np
 import pandas as pd
 
-from leakage import RESULTS_DIR
-from leakage import models as registry
-from leakage.evidence import EXPERIMENTAL
-from leakage.go_labels import non_redundant, pair_support, term_sets
-from leakage.metrics import auc, rank_agreement, stratified_auc
-from leakage.probes import PROBES, folds, out_of_fold_scores, reduce
-from leakage.pubmed import publication_dates
-from leakage.sources import ensembl, goa, ncbi, ontology
+from geneleak import RESULTS_DIR
+from geneleak import models as registry
+from geneleak.evidence import EXPERIMENTAL
+from geneleak.go_labels import non_redundant, pair_support, term_sets
+from geneleak.metrics import auc, rank_agreement, stratified_auc
+from geneleak.probes import PROBES, folds, out_of_fold_scores, reduce
+from geneleak.pubmed import publication_dates
+from geneleak.sources import ensembl, goa, ncbi, ontology
 
 OUT_DIR = RESULTS_DIR / "go_ladder"
 CIRCULAR_CODES = {"IEP", "HEP", "IPI"}

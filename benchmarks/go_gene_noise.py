@@ -23,10 +23,10 @@ from go_ladder import OUT_DIR, build_context, build_cutoff
 from scipy.stats import kendalltau
 from temporal_dose_response import win_rates
 
-from leakage import models as registry
-from leakage.noise import N_BOOT, summary
-from leakage.probes import folds, out_of_fold_scores, reduce
-from leakage.sources import goa
+from geneleak import models as registry
+from geneleak.noise import N_BOOT, summary
+from geneleak.probes import folds, out_of_fold_scores, reduce
+from geneleak.sources import goa
 
 
 def compute(args, aspect: str) -> pd.DataFrame:

@@ -5,7 +5,7 @@ from pathlib import Path
 
 import requests
 
-from leakage import RAW_DIR
+from geneleak import RAW_DIR
 
 GO_BASIC_URL = "https://purl.obolibrary.org/obo/go/go-basic.obo"
 GO_DIR = RAW_DIR / "go"

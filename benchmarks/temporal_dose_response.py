@@ -35,10 +35,10 @@ import pandas as pd
 from go_ladder import NAMESPACES, build_context, build_cutoff
 from scipy.stats import kendalltau
 
-from leakage import RESULTS_DIR
-from leakage import models as registry
-from leakage.probes import PROBES, folds, out_of_fold_scores, reduce
-from leakage.sources import goa
+from geneleak import RESULTS_DIR
+from geneleak import models as registry
+from geneleak.probes import PROBES, folds, out_of_fold_scores, reduce
+from geneleak.sources import goa
 
 OUT_DIR = RESULTS_DIR / "dose_response"
 LEVELS = np.round(np.linspace(0, 1, 21), 2)

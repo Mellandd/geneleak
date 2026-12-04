@@ -78,7 +78,7 @@ step leakage-profile -- "${PY[@]}" benchmarks/leakage_profile.py
 step published -- "${PY[@]}" benchmarks/published_rankings.py
 step unified -- "${PY[@]}" benchmarks/unified_analysis.py
 
-# Released controlled splits (splits/), rebuilt with leakage.splits and checked against the runs.
+# Released controlled splits (splits/), rebuilt with geneleak.splits and checked against the runs.
 step export-splits -- "${PY[@]}" benchmarks/export_splits.py
 
 # Figures and supplementary tables of the paper (results/figures, results/tables)

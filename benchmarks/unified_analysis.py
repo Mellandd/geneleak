@@ -3,7 +3,7 @@
 Every benchmark script compares the ranking of the 43 embeddings under the usual evaluation
 with the ranking under each controlled one (Kendall tau) and tests the change against the
 agreement expected between two noisy rankings, one with a usual-side and one with a
-controlled-side bootstrap error (leakage.noise, two-sample null: terms or tasks, then genes, drawn
+controlled-side bootstrap error (geneleak.noise, two-sample null: terms or tasks, then genes, drawn
 with replacement; 1000 replicates; one-sided p). Two bounds are kept as sensitivity checks: both
 errors of controlled size (replicate pairs, conservative) and the earlier criterion (controlled
 ranking against its own replicates, anti-conservative).
@@ -40,7 +40,7 @@ import numpy as np
 import pandas as pd
 from scipy.stats import spearmanr
 
-from leakage import RESULTS_DIR
+from geneleak import RESULTS_DIR
 
 OUT_DIR = RESULTS_DIR / "unified"
 COLUMNS = [

@@ -4,7 +4,7 @@ A change of ranking between the usual and the controlled evaluation counts only 
 than the change between two independent draws of the controlled benchmark itself. Re-drawing
 follows how the benchmark was sampled: its terms or tasks with replacement, then its genes with
 replacement within each. Pair tasks have one task; their genes are drawn and a pair is weighted
-by the product of its two genes' draws (leakage.pairs.gene_bootstrap_weights); per-query-gene
+by the product of its two genes' draws (geneleak.pairs.gene_bootstrap_weights); per-query-gene
 evaluation draws query genes.
 
 Null distributions. Under "both protocols estimate the same ranking", the observed
@@ -50,7 +50,7 @@ def win_rates(
 
     Without strata, every positive weighs 1 and the weighted mean is the AUROC. With strata, a
     positive is compared with the negatives of its stratum and weighs their number, so the
-    weighted mean is leakage.metrics.stratified_auc.
+    weighted mean is geneleak.metrics.stratified_auc.
     """
     pos_idx = np.flatnonzero(pos)
     if strata is None:

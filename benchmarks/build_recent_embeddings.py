@@ -1,4 +1,4 @@
-"""Build the recent gene embeddings of leakage.models.RECENT on the 11,355 intersect genes.
+"""Build the recent gene embeddings of geneleak.models.RECENT on the 11,355 intersect genes.
 
   QWEN3-SUMMARY  NCBI Gene summary of each gene (the input of GenePT), Qwen3-Embedding-0.6B
   QWEN3-GENERIF  mean of the gene's GeneRIF embeddings (all years) from generif_causal.py
@@ -27,8 +27,8 @@ import numpy as np
 import pandas as pd
 import requests
 
-from leakage import INTERIM_DIR, RAW_DIR, RESULTS_DIR, models
-from leakage.sources import ncbi, zhong
+from geneleak import INTERIM_DIR, RAW_DIR, RESULTS_DIR, models
+from geneleak.sources import ncbi, zhong
 
 ESUMMARY = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi"
 UNIPROT = (

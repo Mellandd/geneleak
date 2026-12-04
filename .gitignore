@@ -21,4 +21,4 @@ results/**/*.parquet
 .ipynb_checkpoints/
 .vscode/
 .idea/
-.leakage-public
+.geneleak-public

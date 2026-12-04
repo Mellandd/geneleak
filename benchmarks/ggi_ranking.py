@@ -34,10 +34,10 @@ import pandas as pd
 from scipy.stats import kendalltau
 from sklearn.metrics import roc_auc_score
 
-from leakage import RAW_DIR, RESULTS_DIR
-from leakage import models as registry
-from leakage.noise import N_BOOT, summary
-from leakage.pairs import (
+from geneleak import RAW_DIR, RESULTS_DIR
+from geneleak import models as registry
+from geneleak.noise import N_BOOT, summary
+from geneleak.pairs import (
     PROBES,
     auroc_table,
     degree_matched_negatives,
@@ -46,8 +46,8 @@ from leakage.pairs import (
     occurrence_scores,
     popularity_scores,
 )
-from leakage.probes import reduce
-from leakage.sources import goa, ncbi
+from geneleak.probes import reduce
+from geneleak.sources import goa, ncbi
 
 GGI_DIR = RAW_DIR / "gene2vec_ggi"
 OUT_DIR = RESULTS_DIR / "ggi_ranking"

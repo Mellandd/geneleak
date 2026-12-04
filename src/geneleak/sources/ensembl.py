@@ -6,7 +6,7 @@ import numpy as np
 import pandas as pd
 import requests
 
-from leakage import RAW_DIR
+from geneleak import RAW_DIR
 
 BIOMART_URL = "https://www.ensembl.org/biomart/martservice"
 ENSEMBL_DIR = RAW_DIR / "ensembl"

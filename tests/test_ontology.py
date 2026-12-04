@@ -1,4 +1,4 @@
-from leakage.sources.ontology import read_obo
+from geneleak.sources.ontology import read_obo
 
 OBO = """format-version: 1.2
 

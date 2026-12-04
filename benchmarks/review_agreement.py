@@ -11,7 +11,7 @@ types (A-D), plus kappa on a coarser three-way coding (controlled = yes/partial,
 
 import pandas as pd
 
-from leakage import PROJECT_ROOT, RESULTS_DIR
+from geneleak import PROJECT_ROOT, RESULTS_DIR
 
 REVIEW = PROJECT_ROOT / "docs" / "review"
 CODES = ["yes", "partial", "no", "na", "unknown"]

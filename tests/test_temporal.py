@@ -2,9 +2,9 @@ import gzip
 
 import pandas as pd
 
-from leakage.evidence import EXPERIMENTAL
-from leakage.sources.goa import read_gaf
-from leakage.temporal import added_pairs, classify_by_publication
+from geneleak.evidence import EXPERIMENTAL
+from geneleak.sources.goa import read_gaf
+from geneleak.temporal import added_pairs, classify_by_publication
 
 HEADER = "!gaf-version: 2.2\n"
 
