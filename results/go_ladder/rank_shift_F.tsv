@@ -1,0 +1,259 @@
+cutoff	probe	model	family	rank_standard	rank_temporal_ann	rank_temporal_pub
+204	ridge	AAC	sequence	30	26	22
+204	ridge	ALBERT	sequence	9	13	11
+204	ridge	APAAC	sequence	28	29	23
+204	ridge	BERT-BFD	sequence	12	14	10
+204	ridge	BERT-PFAM	sequence	17	18	12
+204	ridge	BIOCONCEPTVEC-CBOW	text	15	5	16
+204	ridge	BIOCONCEPTVEC-FASTTEXT	text	11	3	15
+204	ridge	BIOCONCEPTVEC-GLOVE	text	23	20	35
+204	ridge	BIOCONCEPTVEC-SKIP-GRAM	text	14	4	17
+204	ridge	BLAST	sequence	27	36	26
+204	ridge	CPC-PROT	sequence	24	30	21
+204	ridge	ESM2	sequence	3	7	6
+204	ridge	ESMB1	sequence	4	6	2
+204	ridge	ESMC-600M	sequence	7	8	3
+204	ridge	FROGS-ARCHS4	expression (bulk)	43	43	43
+204	ridge	GENE2VEC	expression (bulk)	35	39	39
+204	ridge	GENEPT-ADA	text	6	10	18
+204	ridge	GENEPT-MODEL3	text	1	1	9
+204	ridge	GF-12L30M	expression (single cell)	37	40	36
+204	ridge	GF-12L95M	expression (single cell)	38	37	40
+204	ridge	GF-12L95MCANCER	expression (single cell)	36	31	34
+204	ridge	GF-20L95M	expression (single cell)	39	34	29
+204	ridge	GF-6L30M	expression (single cell)	40	41	41
+204	ridge	GF-V2-104M	expression (single cell)	32	32	31
+204	ridge	GF-V2-316M	expression (single cell)	34	28	27
+204	ridge	HMMER	sequence	19	21	14
+204	ridge	KSEP	sequence	18	17	13
+204	ridge	LEARNED-VEC	sequence	26	25	25
+204	ridge	MASHUP	ppi	21	33	37
+204	ridge	MUT2VEC	mixed	25	24	30
+204	ridge	NODE2VEC	ppi	20	19	19
+204	ridge	PFAM	sequence	41	42	32
+204	ridge	PPI-RAW	ppi	22	22	28
+204	ridge	PROTVEC	sequence	29	23	20
+204	ridge	QWEN3-GENERIF	text	13	16	24
+204	ridge	QWEN3-SUMMARY	text	2	2	1
+204	ridge	SCGPT-HUMAN	expression (single cell)	31	27	38
+204	ridge	SCGPT-PANCANCER	expression (single cell)	33	35	42
+204	ridge	SEQVEC	sequence	8	11	7
+204	ridge	T5	sequence	5	9	8
+204	ridge	TCGA-EMBEDDING	expression (bulk)	42	38	33
+204	ridge	UNIREP	sequence	16	15	5
+204	ridge	XLNET	sequence	10	12	4
+214	ridge	AAC	sequence	30	35	31
+214	ridge	ALBERT	sequence	9	10	4
+214	ridge	APAAC	sequence	24	38	29
+214	ridge	BERT-BFD	sequence	10	15	12
+214	ridge	BERT-PFAM	sequence	17	20	17
+214	ridge	BIOCONCEPTVEC-CBOW	text	15	8	7
+214	ridge	BIOCONCEPTVEC-FASTTEXT	text	12	5	3
+214	ridge	BIOCONCEPTVEC-GLOVE	text	23	27	34
+214	ridge	BIOCONCEPTVEC-SKIP-GRAM	text	14	6	5
+214	ridge	BLAST	sequence	27	28	22
+214	ridge	CPC-PROT	sequence	26	37	37
+214	ridge	ESM2	sequence	3	3	8
+214	ridge	ESMB1	sequence	4	4	6
+214	ridge	ESMC-600M	sequence	6	11	2
+214	ridge	FROGS-ARCHS4	expression (bulk)	43	43	43
+214	ridge	GENE2VEC	expression (bulk)	41	40	28
+214	ridge	GENEPT-ADA	text	5	14	15
+214	ridge	GENEPT-MODEL3	text	1	1	11
+214	ridge	GF-12L30M	expression (single cell)	35	33	33
+214	ridge	GF-12L95M	expression (single cell)	39	29	36
+214	ridge	GF-12L95MCANCER	expression (single cell)	36	23	26
+214	ridge	GF-20L95M	expression (single cell)	38	22	21
+214	ridge	GF-6L30M	expression (single cell)	37	36	39
+214	ridge	GF-V2-104M	expression (single cell)	32	26	23
+214	ridge	GF-V2-316M	expression (single cell)	34	25	25
+214	ridge	HMMER	sequence	18	18	9
+214	ridge	KSEP	sequence	19	17	20
+214	ridge	LEARNED-VEC	sequence	25	41	42
+214	ridge	MASHUP	ppi	22	21	30
+214	ridge	MUT2VEC	mixed	28	32	24
+214	ridge	NODE2VEC	ppi	20	24	14
+214	ridge	PFAM	sequence	40	42	27
+214	ridge	PPI-RAW	ppi	21	16	19
+214	ridge	PROTVEC	sequence	29	39	41
+214	ridge	QWEN3-GENERIF	text	13	19	32
+214	ridge	QWEN3-SUMMARY	text	2	2	1
+214	ridge	SCGPT-HUMAN	expression (single cell)	31	31	40
+214	ridge	SCGPT-PANCANCER	expression (single cell)	33	30	38
+214	ridge	SEQVEC	sequence	8	9	16
+214	ridge	T5	sequence	7	7	10
+214	ridge	TCGA-EMBEDDING	expression (bulk)	42	34	35
+214	ridge	UNIREP	sequence	16	13	18
+214	ridge	XLNET	sequence	11	12	13
+221	ridge	AAC	sequence	39	40	19
+221	ridge	ALBERT	sequence	7	11	3
+221	ridge	APAAC	sequence	27	35	21
+221	ridge	BERT-BFD	sequence	15	7	13
+221	ridge	BERT-PFAM	sequence	17	29	15
+221	ridge	BIOCONCEPTVEC-CBOW	text	14	9	8
+221	ridge	BIOCONCEPTVEC-FASTTEXT	text	11	10	6
+221	ridge	BIOCONCEPTVEC-GLOVE	text	23	34	34
+221	ridge	BIOCONCEPTVEC-SKIP-GRAM	text	12	3	5
+221	ridge	BLAST	sequence	31	36	29
+221	ridge	CPC-PROT	sequence	33	41	28
+221	ridge	ESM2	sequence	4	6	18
+221	ridge	ESMB1	sequence	5	8	11
+221	ridge	ESMC-600M	sequence	6	5	1
+221	ridge	FROGS-ARCHS4	expression (bulk)	43	42	32
+221	ridge	GENE2VEC	expression (bulk)	40	24	20
+221	ridge	GENEPT-ADA	text	3	12	22
+221	ridge	GENEPT-MODEL3	text	1	2	7
+221	ridge	GF-12L30M	expression (single cell)	34	32	41
+221	ridge	GF-12L95M	expression (single cell)	35	21	39
+221	ridge	GF-12L95MCANCER	expression (single cell)	36	16	33
+221	ridge	GF-20L95M	expression (single cell)	38	22	23
+221	ridge	GF-6L30M	expression (single cell)	37	27	38
+221	ridge	GF-V2-104M	expression (single cell)	28	19	25
+221	ridge	GF-V2-316M	expression (single cell)	32	23	30
+221	ridge	HMMER	sequence	19	31	10
+221	ridge	KSEP	sequence	21	28	31
+221	ridge	LEARNED-VEC	sequence	29	39	26
+221	ridge	MASHUP	ppi	22	38	43
+221	ridge	MUT2VEC	mixed	24	33	24
+221	ridge	NODE2VEC	ppi	20	26	16
+221	ridge	PFAM	sequence	41	43	37
+221	ridge	PPI-RAW	ppi	18	17	12
+221	ridge	PROTVEC	sequence	26	37	27
+221	ridge	QWEN3-GENERIF	text	10	15	36
+221	ridge	QWEN3-SUMMARY	text	2	1	2
+221	ridge	SCGPT-HUMAN	expression (single cell)	25	25	42
+221	ridge	SCGPT-PANCANCER	expression (single cell)	30	18	35
+221	ridge	SEQVEC	sequence	8	13	14
+221	ridge	T5	sequence	9	4	9
+221	ridge	TCGA-EMBEDDING	expression (bulk)	42	30	40
+221	ridge	UNIREP	sequence	16	20	17
+221	ridge	XLNET	sequence	13	14	4
+204	knn	AAC	sequence	30	30	23
+204	knn	ALBERT	sequence	11	13	8
+204	knn	APAAC	sequence	29	26	17
+204	knn	BERT-BFD	sequence	16	14	9
+204	knn	BERT-PFAM	sequence	18	12	7
+204	knn	BIOCONCEPTVEC-CBOW	text	8	5	18
+204	knn	BIOCONCEPTVEC-FASTTEXT	text	6	3	14
+204	knn	BIOCONCEPTVEC-GLOVE	text	24	23	37
+204	knn	BIOCONCEPTVEC-SKIP-GRAM	text	9	6	12
+204	knn	BLAST	sequence	23	25	27
+204	knn	CPC-PROT	sequence	28	27	24
+204	knn	ESM2	sequence	7	10	10
+204	knn	ESMB1	sequence	5	8	6
+204	knn	ESMC-600M	sequence	14	16	13
+204	knn	FROGS-ARCHS4	expression (bulk)	43	43	42
+204	knn	GENE2VEC	expression (bulk)	35	35	30
+204	knn	GENEPT-ADA	text	3	9	15
+204	knn	GENEPT-MODEL3	text	1	2	11
+204	knn	GF-12L30M	expression (single cell)	37	38	41
+204	knn	GF-12L95M	expression (single cell)	39	41	40
+204	knn	GF-12L95MCANCER	expression (single cell)	36	36	39
+204	knn	GF-20L95M	expression (single cell)	41	39	35
+204	knn	GF-6L30M	expression (single cell)	42	42	43
+204	knn	GF-V2-104M	expression (single cell)	38	37	36
+204	knn	GF-V2-316M	expression (single cell)	40	40	38
+204	knn	HMMER	sequence	17	20	16
+204	knn	KSEP	sequence	20	19	19
+204	knn	LEARNED-VEC	sequence	26	28	26
+204	knn	MASHUP	ppi	15	17	21
+204	knn	MUT2VEC	mixed	31	31	34
+204	knn	NODE2VEC	ppi	22	21	25
+204	knn	PFAM	sequence	21	24	28
+204	knn	PPI-RAW	ppi	25	22	20
+204	knn	PROTVEC	sequence	27	29	29
+204	knn	QWEN3-GENERIF	text	13	18	22
+204	knn	QWEN3-SUMMARY	text	2	1	2
+204	knn	SCGPT-HUMAN	expression (single cell)	32	32	31
+204	knn	SCGPT-PANCANCER	expression (single cell)	33	33	33
+204	knn	SEQVEC	sequence	10	7	1
+204	knn	T5	sequence	4	4	3
+204	knn	TCGA-EMBEDDING	expression (bulk)	34	34	32
+204	knn	UNIREP	sequence	19	11	4
+204	knn	XLNET	sequence	12	15	5
+214	knn	AAC	sequence	28	30	25
+214	knn	ALBERT	sequence	15	11	13
+214	knn	APAAC	sequence	27	26	23
+214	knn	BERT-BFD	sequence	12	9	7
+214	knn	BERT-PFAM	sequence	18	18	9
+214	knn	BIOCONCEPTVEC-CBOW	text	8	8	19
+214	knn	BIOCONCEPTVEC-FASTTEXT	text	7	6	10
+214	knn	BIOCONCEPTVEC-GLOVE	text	24	36	37
+214	knn	BIOCONCEPTVEC-SKIP-GRAM	text	10	2	11
+214	knn	BLAST	sequence	23	27	33
+214	knn	CPC-PROT	sequence	30	21	28
+214	knn	ESM2	sequence	6	13	16
+214	knn	ESMB1	sequence	5	10	4
+214	knn	ESMC-600M	sequence	11	14	6
+214	knn	FROGS-ARCHS4	expression (bulk)	39	43	32
+214	knn	GENE2VEC	expression (bulk)	35	32	26
+214	knn	GENEPT-ADA	text	3	15	14
+214	knn	GENEPT-MODEL3	text	1	4	12
+214	knn	GF-12L30M	expression (single cell)	36	40	43
+214	knn	GF-12L95M	expression (single cell)	40	41	40
+214	knn	GF-12L95MCANCER	expression (single cell)	37	39	42
+214	knn	GF-20L95M	expression (single cell)	43	42	41
+214	knn	GF-6L30M	expression (single cell)	38	38	39
+214	knn	GF-V2-104M	expression (single cell)	41	33	36
+214	knn	GF-V2-316M	expression (single cell)	42	37	35
+214	knn	HMMER	sequence	17	19	5
+214	knn	KSEP	sequence	19	20	30
+214	knn	LEARNED-VEC	sequence	26	24	27
+214	knn	MASHUP	ppi	16	7	8
+214	knn	MUT2VEC	mixed	31	35	29
+214	knn	NODE2VEC	ppi	21	23	21
+214	knn	PFAM	sequence	22	34	38
+214	knn	PPI-RAW	ppi	25	25	20
+214	knn	PROTVEC	sequence	29	29	34
+214	knn	QWEN3-GENERIF	text	14	17	17
+214	knn	QWEN3-SUMMARY	text	2	1	1
+214	knn	SCGPT-HUMAN	expression (single cell)	32	22	22
+214	knn	SCGPT-PANCANCER	expression (single cell)	33	31	24
+214	knn	SEQVEC	sequence	9	5	3
+214	knn	T5	sequence	4	3	2
+214	knn	TCGA-EMBEDDING	expression (bulk)	34	28	31
+214	knn	UNIREP	sequence	20	16	15
+214	knn	XLNET	sequence	13	12	18
+221	knn	AAC	sequence	27	33	25
+221	knn	ALBERT	sequence	15	13	13
+221	knn	APAAC	sequence	29	36	28
+221	knn	BERT-BFD	sequence	12	12	16
+221	knn	BERT-PFAM	sequence	19	14	2
+221	knn	BIOCONCEPTVEC-CBOW	text	5	8	12
+221	knn	BIOCONCEPTVEC-FASTTEXT	text	4	6	11
+221	knn	BIOCONCEPTVEC-GLOVE	text	23	39	43
+221	knn	BIOCONCEPTVEC-SKIP-GRAM	text	6	2	8
+221	knn	BLAST	sequence	25	34	37
+221	knn	CPC-PROT	sequence	31	28	20
+221	knn	ESM2	sequence	10	15	17
+221	knn	ESMB1	sequence	8	9	9
+221	knn	ESMC-600M	sequence	11	7	5
+221	knn	FROGS-ARCHS4	expression (bulk)	41	41	21
+221	knn	GENE2VEC	expression (bulk)	35	31	24
+221	knn	GENEPT-ADA	text	3	11	7
+221	knn	GENEPT-MODEL3	text	1	4	15
+221	knn	GF-12L30M	expression (single cell)	37	35	40
+221	knn	GF-12L95M	expression (single cell)	40	37	35
+221	knn	GF-12L95MCANCER	expression (single cell)	36	32	41
+221	knn	GF-20L95M	expression (single cell)	43	43	34
+221	knn	GF-6L30M	expression (single cell)	38	29	33
+221	knn	GF-V2-104M	expression (single cell)	39	38	38
+221	knn	GF-V2-316M	expression (single cell)	42	42	36
+221	knn	HMMER	sequence	17	20	6
+221	knn	KSEP	sequence	18	27	27
+221	knn	LEARNED-VEC	sequence	26	30	32
+221	knn	MASHUP	ppi	13	17	31
+221	knn	MUT2VEC	mixed	30	23	23
+221	knn	NODE2VEC	ppi	21	22	22
+221	knn	PFAM	sequence	22	26	39
+221	knn	PPI-RAW	ppi	24	25	18
+221	knn	PROTVEC	sequence	28	40	42
+221	knn	QWEN3-GENERIF	text	9	16	30
+221	knn	QWEN3-SUMMARY	text	2	1	1
+221	knn	SCGPT-HUMAN	expression (single cell)	32	19	29
+221	knn	SCGPT-PANCANCER	expression (single cell)	33	24	19
+221	knn	SEQVEC	sequence	14	5	4
+221	knn	T5	sequence	7	3	3
+221	knn	TCGA-EMBEDDING	expression (bulk)	34	21	26
+221	knn	UNIREP	sequence	20	18	14
+221	knn	XLNET	sequence	16	10	10

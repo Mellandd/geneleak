@@ -1,0 +1,14 @@
+go_id	name	n_pos	n_new	n_new_post	n_circular_only
+GO:0005684	U2-type spliceosomal complex	50	13	6	12
+GO:0005769	early endosome	171	16	6	0
+GO:0010008	endosome membrane	227	24	6	0
+GO:0005765	lysosomal membrane	229	36	11	0
+GO:0043235	signaling receptor complex	251	41	5	69
+GO:0005929	cilium	277	52	6	0
+GO:0000785	chromatin	332	23	9	4
+GO:1990234	transferase complex	459	59	8	86
+GO:0098796	membrane protein complex	564	107	11	109
+GO:0005794	Golgi apparatus	571	39	5	1
+GO:0140513	nuclear protein-containing complex	627	52	5	105
+GO:0031410	cytoplasmic vesicle	684	29	7	0
+GO:0098588	bounding membrane of organelle	724	75	16	0

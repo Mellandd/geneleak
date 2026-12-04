@@ -1,0 +1,97 @@
+encoder	probe	contrast	rung	mean	lo	hi
+pubmedbert	ridge	new - old	standard	0.0055	0.0042	0.0068
+pubmedbert	ridge	new - old	temporal-pre	0.0042	0.0007	0.0079
+pubmedbert	ridge	new - old	temporal-pub	0.0434	0.0352	0.0517
+pubmedbert	ridge	new - old	pub - pre	0.0392	0.0311	0.0482
+pubmedbert	ridge	new-size - old	standard	-0.0004	-0.0018	0.0011
+pubmedbert	ridge	new-size - old	temporal-pre	-0.0040	-0.0074	0.0001
+pubmedbert	ridge	new-size - old	temporal-pub	0.0323	0.0221	0.0430
+pubmedbert	ridge	new-size - old	pub - pre	0.0363	0.0248	0.0476
+pubmedbert	ridge	new - new-size	standard	0.0059	0.0049	0.0069
+pubmedbert	ridge	new - new-size	temporal-pre	0.0081	0.0052	0.0112
+pubmedbert	ridge	new - new-size	temporal-pub	0.0110	0.0038	0.0183
+pubmedbert	ridge	new - new-size	pub - pre	0.0029	-0.0045	0.0109
+pubmedbert	ridge	new - new-noevid	standard	0.0026	0.0020	0.0032
+pubmedbert	ridge	new - new-noevid	temporal-pre	0.0010	0.0002	0.0020
+pubmedbert	ridge	new - new-noevid	temporal-pub	0.0291	0.0236	0.0348
+pubmedbert	ridge	new - new-noevid	pub - pre	0.0281	0.0228	0.0341
+pubmedbert	logistic	new - old	standard	0.0058	0.0044	0.0074
+pubmedbert	logistic	new - old	temporal-pre	0.0065	0.0029	0.0106
+pubmedbert	logistic	new - old	temporal-pub	0.0393	0.0323	0.0464
+pubmedbert	logistic	new - old	pub - pre	0.0328	0.0243	0.0411
+pubmedbert	logistic	new-size - old	standard	-0.0004	-0.0020	0.0014
+pubmedbert	logistic	new-size - old	temporal-pre	-0.0026	-0.0068	0.0021
+pubmedbert	logistic	new-size - old	temporal-pub	0.0252	0.0158	0.0347
+pubmedbert	logistic	new-size - old	pub - pre	0.0279	0.0178	0.0390
+pubmedbert	logistic	new - new-size	standard	0.0062	0.0051	0.0073
+pubmedbert	logistic	new - new-size	temporal-pre	0.0091	0.0068	0.0116
+pubmedbert	logistic	new - new-size	temporal-pub	0.0140	0.0072	0.0210
+pubmedbert	logistic	new - new-size	pub - pre	0.0049	-0.0021	0.0128
+pubmedbert	logistic	new - new-noevid	standard	0.0027	0.0021	0.0034
+pubmedbert	logistic	new - new-noevid	temporal-pre	0.0012	0.0004	0.0020
+pubmedbert	logistic	new - new-noevid	temporal-pub	0.0275	0.0225	0.0326
+pubmedbert	logistic	new - new-noevid	pub - pre	0.0263	0.0211	0.0316
+pubmedbert	knn	new - old	standard	0.0067	0.0046	0.0091
+pubmedbert	knn	new - old	temporal-pre	0.0011	-0.0038	0.0059
+pubmedbert	knn	new - old	temporal-pub	0.0265	0.0161	0.0371
+pubmedbert	knn	new - old	pub - pre	0.0255	0.0136	0.0374
+pubmedbert	knn	new-size - old	standard	0.0027	0.0007	0.0049
+pubmedbert	knn	new-size - old	temporal-pre	0.0012	-0.0056	0.0087
+pubmedbert	knn	new-size - old	temporal-pub	0.0174	0.0064	0.0287
+pubmedbert	knn	new-size - old	pub - pre	0.0161	0.0030	0.0299
+pubmedbert	knn	new - new-size	standard	0.0040	0.0023	0.0056
+pubmedbert	knn	new - new-size	temporal-pre	-0.0002	-0.0056	0.0052
+pubmedbert	knn	new - new-size	temporal-pub	0.0092	0.0012	0.0174
+pubmedbert	knn	new - new-size	pub - pre	0.0094	-0.0002	0.0195
+pubmedbert	knn	new - new-noevid	standard	0.0033	0.0025	0.0041
+pubmedbert	knn	new - new-noevid	temporal-pre	0.0018	0.0001	0.0037
+pubmedbert	knn	new - new-noevid	temporal-pub	0.0241	0.0172	0.0313
+pubmedbert	knn	new - new-noevid	pub - pre	0.0223	0.0152	0.0299
+qwen3	ridge	new - old	standard	0.0066	0.0050	0.0082
+qwen3	ridge	new - old	temporal-pre	0.0028	-0.0009	0.0072
+qwen3	ridge	new - old	temporal-pub	0.0484	0.0404	0.0568
+qwen3	ridge	new - old	pub - pre	0.0455	0.0369	0.0545
+qwen3	ridge	new-size - old	standard	0.0004	-0.0013	0.0023
+qwen3	ridge	new-size - old	temporal-pre	-0.0031	-0.0077	0.0021
+qwen3	ridge	new-size - old	temporal-pub	0.0376	0.0294	0.0463
+qwen3	ridge	new-size - old	pub - pre	0.0407	0.0308	0.0505
+qwen3	ridge	new - new-size	standard	0.0061	0.0051	0.0073
+qwen3	ridge	new - new-size	temporal-pre	0.0059	0.0033	0.0083
+qwen3	ridge	new - new-size	temporal-pub	0.0108	0.0044	0.0178
+qwen3	ridge	new - new-size	pub - pre	0.0049	-0.0027	0.0122
+qwen3	ridge	new - new-noevid	standard	0.0024	0.0019	0.0030
+qwen3	ridge	new - new-noevid	temporal-pre	0.0009	0.0002	0.0017
+qwen3	ridge	new - new-noevid	temporal-pub	0.0272	0.0218	0.0333
+qwen3	ridge	new - new-noevid	pub - pre	0.0263	0.0211	0.0321
+qwen3	logistic	new - old	standard	0.0067	0.0051	0.0084
+qwen3	logistic	new - old	temporal-pre	0.0044	0.0008	0.0091
+qwen3	logistic	new - old	temporal-pub	0.0429	0.0355	0.0499
+qwen3	logistic	new - old	pub - pre	0.0385	0.0300	0.0470
+qwen3	logistic	new-size - old	standard	0.0004	-0.0014	0.0023
+qwen3	logistic	new-size - old	temporal-pre	-0.0015	-0.0061	0.0035
+qwen3	logistic	new-size - old	temporal-pub	0.0305	0.0219	0.0388
+qwen3	logistic	new-size - old	pub - pre	0.0321	0.0226	0.0421
+qwen3	logistic	new - new-size	standard	0.0062	0.0051	0.0074
+qwen3	logistic	new - new-size	temporal-pre	0.0060	0.0032	0.0087
+qwen3	logistic	new - new-size	temporal-pub	0.0124	0.0059	0.0196
+qwen3	logistic	new - new-size	pub - pre	0.0064	-0.0009	0.0142
+qwen3	logistic	new - new-noevid	standard	0.0024	0.0018	0.0030
+qwen3	logistic	new - new-noevid	temporal-pre	0.0006	0.0001	0.0011
+qwen3	logistic	new - new-noevid	temporal-pub	0.0245	0.0201	0.0287
+qwen3	logistic	new - new-noevid	pub - pre	0.0240	0.0195	0.0284
+qwen3	knn	new - old	standard	0.0060	0.0038	0.0085
+qwen3	knn	new - old	temporal-pre	-0.0006	-0.0057	0.0050
+qwen3	knn	new - old	temporal-pub	0.0382	0.0277	0.0491
+qwen3	knn	new - old	pub - pre	0.0389	0.0270	0.0510
+qwen3	knn	new-size - old	standard	0.0024	-0.0001	0.0048
+qwen3	knn	new-size - old	temporal-pre	-0.0024	-0.0085	0.0033
+qwen3	knn	new-size - old	temporal-pub	0.0271	0.0158	0.0378
+qwen3	knn	new-size - old	pub - pre	0.0295	0.0176	0.0421
+qwen3	knn	new - new-size	standard	0.0037	0.0015	0.0059
+qwen3	knn	new - new-size	temporal-pre	0.0018	-0.0028	0.0066
+qwen3	knn	new - new-size	temporal-pub	0.0112	0.0013	0.0205
+qwen3	knn	new - new-size	pub - pre	0.0094	-0.0019	0.0202
+qwen3	knn	new - new-noevid	standard	0.0023	0.0014	0.0033
+qwen3	knn	new - new-noevid	temporal-pre	-0.0003	-0.0016	0.0012
+qwen3	knn	new - new-noevid	temporal-pub	0.0286	0.0217	0.0364
+qwen3	knn	new - new-noevid	pub - pre	0.0289	0.0217	0.0367

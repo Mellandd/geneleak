@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Downloaded and derived inputs (reproducible from the scripts)
+data/raw/*
+data/interim/*
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+
+# Large or binary outputs of the analyses; summary tables in results/ are committed
+results/logs/
+results/**/*.npz
+results/**/*.pkl
+results/**/*.parquet
+
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.leakage-public

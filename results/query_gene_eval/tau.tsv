@@ -1,0 +1,4 @@
+task	split	n_queries	tau_vs_standard	tau_lo	tau_hi	noise_median	noise_q05	p_noise	n_boot	null_median	null_q05	p_pairs	n_pairs	above_chance	two_median	two_q05	p_two
+sl	folds	8	0.174	-0.014	0.411	0.702	0.152	0.092	1000	0.442	0.001	0.293	500	0.116	0.477	0.072	0.167
+ng	folds	84	0.422	0.287	0.537	0.772	0.588	0.002	1000	0.674	0.451	0.034	500	0.651	0.635	0.426	0.049
+ng	temporal	64	0.050	-0.141	0.404	0.623	0.262	0.003	1000	0.493	0.043	0.054	500	0.419	0.543	0.167	0.022

@@ -1,0 +1,83 @@
+go_id	name	n_pos	n_new	n_new_post	n_circular_only
+GO:0070534	protein K63-linked ubiquitination	35	11	6	0
+GO:0062208	positive regulation of pattern recognition receptor signaling pathway	42	19	14	0
+GO:0007193	adenylate cyclase-inhibiting G protein-coupled receptor signaling pathway	50	19	5	0
+GO:0140374	antiviral innate immune response	58	33	9	2
+GO:0050684	regulation of mRNA processing	64	14	5	0
+GO:0039531	regulation of cytoplasmic pattern recognition receptor signaling pathway	66	33	22	0
+GO:0006401	RNA catabolic process	69	19	7	0
+GO:0072659	protein localization to plasma membrane	70	11	5	0
+GO:0008033	tRNA processing	72	7	5	0
+GO:0016241	regulation of macroautophagy	75	23	7	0
+GO:0016236	macroautophagy	84	17	6	0
+GO:0006366	transcription by RNA polymerase II	103	33	5	0
+GO:0007188	adenylate cyclase-modulating G protein-coupled receptor signaling pathway	109	25	5	1
+GO:0050821	protein stabilization	111	11	6	2
+GO:0022411	cellular component disassembly	112	21	6	0
+GO:0051259	protein complex oligomerization	116	15	6	14
+GO:0000209	protein polyubiquitination	118	19	7	0
+GO:0051607	defense response to virus	118	17	8	5
+GO:0050727	regulation of inflammatory response	121	15	5	2
+GO:0019216	regulation of lipid metabolic process	122	23	7	0
+GO:0062012	regulation of small molecule metabolic process	135	22	5	0
+GO:1903311	regulation of mRNA metabolic process	135	19	6	1
+GO:0043161	proteasome-mediated ubiquitin-dependent protein catabolic process	143	36	7	0
+GO:0030003	intracellular monoatomic cation homeostasis	148	18	6	0
+GO:0045089	positive regulation of innate immune response	152	37	14	0
+GO:0009895	negative regulation of catabolic process	156	22	5	1
+GO:0097435	supramolecular fiber organization	157	19	5	0
+GO:0060341	regulation of cellular localization	163	15	5	0
+GO:0043254	regulation of protein-containing complex assembly	166	12	7	1
+GO:0051668	localization within membrane	166	18	5	0
+GO:0006338	chromatin remodeling	171	39	5	1
+GO:0032102	negative regulation of response to external stimulus	171	25	5	2
+GO:0019221	cytokine-mediated signaling pathway	174	27	5	3
+GO:0061024	membrane organization	192	20	10	0
+GO:0071705	nitrogen compound transport	196	12	6	0
+GO:0010638	positive regulation of organelle organization	206	23	6	0
+GO:0044089	positive regulation of cellular component biogenesis	206	22	6	0
+GO:0045087	innate immune response	211	29	11	8
+GO:0002683	negative regulation of immune system process	213	41	14	1
+GO:0043068	positive regulation of programmed cell death	224	18	7	0
+GO:0009896	positive regulation of catabolic process	231	23	7	2
+GO:0033365	protein localization to organelle	237	35	9	3
+GO:0006396	RNA processing	265	19	5	0
+GO:0051129	negative regulation of cellular component organization	265	29	8	1
+GO:0016192	vesicle-mediated transport	280	16	5	1
+GO:0070925	organelle assembly	282	44	7	0
+GO:0051050	positive regulation of transport	292	21	6	1
+GO:0048468	cell development	294	21	5	25
+GO:0030163	protein catabolic process	301	66	10	1
+GO:0006974	DNA damage response	312	26	6	4
+GO:0019637	organophosphate metabolic process	313	22	7	0
+GO:0043069	negative regulation of programmed cell death	321	23	5	0
+GO:0046907	intracellular transport	322	22	6	0
+GO:1902532	negative regulation of intracellular signal transduction	330	98	13	0
+GO:0032880	regulation of protein localization	341	50	8	0
+GO:0031347	regulation of defense response	361	71	24	3
+GO:0042592	homeostatic process	378	33	8	4
+GO:0010629	negative regulation of gene expression	394	35	6	3
+GO:0002684	positive regulation of immune system process	407	44	15	1
+GO:0065003	protein-containing complex assembly	409	44	7	21
+GO:0044087	regulation of cellular component biogenesis	412	43	11	0
+GO:0051130	positive regulation of cellular component organization	416	38	10	0
+GO:0043207	response to external biotic stimulus	433	34	12	32
+GO:0033043	regulation of organelle organization	454	39	10	1
+GO:1902533	positive regulation of intracellular signal transduction	548	101	21	8
+GO:0002376	immune system process	591	48	15	14
+GO:0033036	macromolecule localization	602	53	14	6
+GO:0033554	cellular response to stress	636	59	11	13
+GO:0043412	macromolecule modification	670	16	5	1
+GO:0090304	nucleic acid metabolic process	684	50	14	0
+GO:0070887	cellular response to chemical stimulus	689	62	7	36
+GO:0051246	regulation of protein metabolic process	696	50	7	8
+GO:0010467	gene expression	722	88	16	2
+GO:0032879	regulation of localization	734	73	11	2
+GO:0009056	catabolic process	753	104	19	1
+GO:0048585	negative regulation of response to stimulus	770	119	17	2
+GO:0044085	cellular component biogenesis	869	85	13	20
+GO:0009890	negative regulation of biosynthetic process	870	47	5	1
+GO:0065008	regulation of biological quality	890	48	14	7
+GO:0006996	organelle organization	902	109	17	2
+GO:0048856	anatomical structure development	957	31	7	137
+GO:0051239	regulation of multicellular organismal process	966	39	6	2

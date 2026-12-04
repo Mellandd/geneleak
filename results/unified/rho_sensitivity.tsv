@@ -1,0 +1,4 @@
+variant	spearman_rho	p
+main (degree-matched negatives for pairs, direct shortcut)	0.8857	0.0188
+per-query-gene evaluation for SL and NG	0.8857	0.0188
+shortcut in either direction	0.7143	0.1108

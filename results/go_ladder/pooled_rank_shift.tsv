@@ -1,0 +1,259 @@
+model	standard	temporal-pub	cutoff	probe	family
+NODE2VEC	12.0	13.0	204	ridge	ppi
+ESM2	8.0	4.0	204	ridge	sequence
+MUT2VEC	22.0	39.0	204	ridge	mixed
+GENE2VEC	33.0	31.0	204	ridge	expression (bulk)
+TCGA-EMBEDDING	37.0	33.0	204	ridge	expression (bulk)
+BLAST	41.0	40.0	204	ridge	sequence
+HMMER	26.0	27.0	204	ridge	sequence
+KSEP	23.0	20.0	204	ridge	sequence
+PFAM	43.0	43.0	204	ridge	sequence
+APAAC	39.0	36.0	204	ridge	sequence
+AAC	40.0	37.0	204	ridge	sequence
+ESMB1	9.0	3.0	204	ridge	sequence
+ALBERT	13.0	11.0	204	ridge	sequence
+T5	10.0	8.0	204	ridge	sequence
+BERT-BFD	14.0	12.0	204	ridge	sequence
+XLNET	15.0	14.0	204	ridge	sequence
+BERT-PFAM	20.0	21.0	204	ridge	sequence
+CPC-PROT	36.0	32.0	204	ridge	sequence
+SEQVEC	17.0	16.0	204	ridge	sequence
+LEARNED-VEC	35.0	35.0	204	ridge	sequence
+PROTVEC	38.0	34.0	204	ridge	sequence
+UNIREP	18.0	15.0	204	ridge	sequence
+GENEPT-ADA	6.0	17.0	204	ridge	text
+GENEPT-MODEL3	1.0	2.0	204	ridge	text
+MASHUP	19.0	41.0	204	ridge	ppi
+SCGPT-HUMAN	24.0	19.0	204	ridge	expression (single cell)
+SCGPT-PANCANCER	25.0	24.0	204	ridge	expression (single cell)
+BIOCONCEPTVEC-CBOW	7.0	9.0	204	ridge	text
+BIOCONCEPTVEC-SKIP-GRAM	5.0	10.0	204	ridge	text
+BIOCONCEPTVEC-GLOVE	21.0	38.0	204	ridge	text
+BIOCONCEPTVEC-FASTTEXT	3.0	7.0	204	ridge	text
+FROGS-ARCHS4	42.0	42.0	204	ridge	expression (bulk)
+GF-6L30M	32.0	26.0	204	ridge	expression (single cell)
+GF-12L30M	34.0	28.0	204	ridge	expression (single cell)
+GF-12L95M	31.0	29.0	204	ridge	expression (single cell)
+GF-12L95MCANCER	29.0	30.0	204	ridge	expression (single cell)
+GF-20L95M	30.0	25.0	204	ridge	expression (single cell)
+PPI-RAW	16.0	18.0	204	ridge	ppi
+QWEN3-SUMMARY	2.0	1.0	204	ridge	text
+QWEN3-GENERIF	4.0	5.0	204	ridge	text
+ESMC-600M	11.0	6.0	204	ridge	sequence
+GF-V2-104M	28.0	23.0	204	ridge	expression (single cell)
+GF-V2-316M	27.0	22.0	204	ridge	expression (single cell)
+NODE2VEC	11.0	12.0	204	knn	ppi
+ESM2	12.0	6.0	204	knn	sequence
+MUT2VEC	24.0	33.0	204	knn	mixed
+GENE2VEC	35.0	34.0	204	knn	expression (bulk)
+TCGA-EMBEDDING	34.0	26.0	204	knn	expression (bulk)
+BLAST	26.0	25.0	204	knn	sequence
+HMMER	23.0	23.0	204	knn	sequence
+KSEP	20.0	15.0	204	knn	sequence
+PFAM	25.0	31.0	204	knn	sequence
+APAAC	33.0	32.0	204	knn	sequence
+AAC	30.0	30.0	204	knn	sequence
+ESMB1	10.0	3.0	204	knn	sequence
+ALBERT	13.0	13.0	204	knn	sequence
+T5	9.0	4.0	204	knn	sequence
+BERT-BFD	17.0	10.0	204	knn	sequence
+XLNET	16.0	17.0	204	knn	sequence
+BERT-PFAM	19.0	21.0	204	knn	sequence
+CPC-PROT	32.0	27.0	204	knn	sequence
+SEQVEC	14.0	9.0	204	knn	sequence
+LEARNED-VEC	28.0	29.0	204	knn	sequence
+PROTVEC	31.0	28.0	204	knn	sequence
+UNIREP	22.0	16.0	204	knn	sequence
+GENEPT-ADA	6.0	14.0	204	knn	text
+GENEPT-MODEL3	1.0	2.0	204	knn	text
+MASHUP	8.0	20.0	204	knn	ppi
+SCGPT-HUMAN	27.0	22.0	204	knn	expression (single cell)
+SCGPT-PANCANCER	29.0	24.0	204	knn	expression (single cell)
+BIOCONCEPTVEC-CBOW	4.0	11.0	204	knn	text
+BIOCONCEPTVEC-SKIP-GRAM	5.0	5.0	204	knn	text
+BIOCONCEPTVEC-GLOVE	21.0	36.0	204	knn	text
+BIOCONCEPTVEC-FASTTEXT	3.0	7.0	204	knn	text
+FROGS-ARCHS4	38.0	37.0	204	knn	expression (bulk)
+GF-6L30M	42.0	42.0	204	knn	expression (single cell)
+GF-12L30M	37.0	35.0	204	knn	expression (single cell)
+GF-12L95M	40.0	40.0	204	knn	expression (single cell)
+GF-12L95MCANCER	36.0	38.0	204	knn	expression (single cell)
+GF-20L95M	43.0	43.0	204	knn	expression (single cell)
+PPI-RAW	18.0	19.0	204	knn	ppi
+QWEN3-SUMMARY	2.0	1.0	204	knn	text
+QWEN3-GENERIF	7.0	8.0	204	knn	text
+ESMC-600M	15.0	18.0	204	knn	sequence
+GF-V2-104M	39.0	39.0	204	knn	expression (single cell)
+GF-V2-316M	41.0	41.0	204	knn	expression (single cell)
+NODE2VEC	12.0	11.0	214	ridge	ppi
+ESM2	8.0	5.0	214	ridge	sequence
+MUT2VEC	20.0	34.0	214	ridge	mixed
+GENE2VEC	34.0	29.0	214	ridge	expression (bulk)
+TCGA-EMBEDDING	38.0	36.0	214	ridge	expression (bulk)
+BLAST	37.0	33.0	214	ridge	sequence
+HMMER	24.0	19.0	214	ridge	sequence
+KSEP	23.0	24.0	214	ridge	sequence
+PFAM	42.0	42.0	214	ridge	sequence
+APAAC	40.0	37.0	214	ridge	sequence
+AAC	41.0	39.0	214	ridge	sequence
+ESMB1	9.0	2.0	214	ridge	sequence
+ALBERT	14.0	13.0	214	ridge	sequence
+T5	10.0	4.0	214	ridge	sequence
+BERT-BFD	15.0	16.0	214	ridge	sequence
+XLNET	16.0	14.0	214	ridge	sequence
+BERT-PFAM	22.0	21.0	214	ridge	sequence
+CPC-PROT	36.0	32.0	214	ridge	sequence
+SEQVEC	17.0	9.0	214	ridge	sequence
+LEARNED-VEC	35.0	38.0	214	ridge	sequence
+PROTVEC	39.0	40.0	214	ridge	sequence
+UNIREP	18.0	15.0	214	ridge	sequence
+GENEPT-ADA	6.0	18.0	214	ridge	text
+GENEPT-MODEL3	1.0	6.0	214	ridge	text
+MASHUP	21.0	41.0	214	ridge	ppi
+SCGPT-HUMAN	25.0	23.0	214	ridge	expression (single cell)
+SCGPT-PANCANCER	26.0	25.0	214	ridge	expression (single cell)
+BIOCONCEPTVEC-CBOW	7.0	10.0	214	ridge	text
+BIOCONCEPTVEC-SKIP-GRAM	5.0	12.0	214	ridge	text
+BIOCONCEPTVEC-GLOVE	19.0	35.0	214	ridge	text
+BIOCONCEPTVEC-FASTTEXT	4.0	8.0	214	ridge	text
+FROGS-ARCHS4	43.0	43.0	214	ridge	expression (bulk)
+GF-6L30M	32.0	31.0	214	ridge	expression (single cell)
+GF-12L30M	33.0	28.0	214	ridge	expression (single cell)
+GF-12L95M	31.0	27.0	214	ridge	expression (single cell)
+GF-12L95MCANCER	29.0	30.0	214	ridge	expression (single cell)
+GF-20L95M	30.0	26.0	214	ridge	expression (single cell)
+PPI-RAW	13.0	17.0	214	ridge	ppi
+QWEN3-SUMMARY	2.0	1.0	214	ridge	text
+QWEN3-GENERIF	3.0	3.0	214	ridge	text
+ESMC-600M	11.0	7.0	214	ridge	sequence
+GF-V2-104M	27.0	20.0	214	ridge	expression (single cell)
+GF-V2-316M	28.0	22.0	214	ridge	expression (single cell)
+NODE2VEC	11.0	9.0	214	knn	ppi
+ESM2	12.0	4.0	214	knn	sequence
+MUT2VEC	24.0	33.0	214	knn	mixed
+GENE2VEC	35.0	31.0	214	knn	expression (bulk)
+TCGA-EMBEDDING	34.0	26.0	214	knn	expression (bulk)
+BLAST	26.0	24.0	214	knn	sequence
+HMMER	21.0	12.0	214	knn	sequence
+KSEP	22.0	22.0	214	knn	sequence
+PFAM	25.0	34.0	214	knn	sequence
+APAAC	32.0	32.0	214	knn	sequence
+AAC	31.0	30.0	214	knn	sequence
+ESMB1	9.0	2.0	214	knn	sequence
+ALBERT	17.0	13.0	214	knn	sequence
+T5	10.0	3.0	214	knn	sequence
+BERT-BFD	16.0	11.0	214	knn	sequence
+XLNET	18.0	19.0	214	knn	sequence
+BERT-PFAM	20.0	20.0	214	knn	sequence
+CPC-PROT	33.0	29.0	214	knn	sequence
+SEQVEC	15.0	7.0	214	knn	sequence
+LEARNED-VEC	28.0	28.0	214	knn	sequence
+PROTVEC	30.0	27.0	214	knn	sequence
+UNIREP	23.0	17.0	214	knn	sequence
+GENEPT-ADA	6.0	14.0	214	knn	text
+GENEPT-MODEL3	1.0	5.0	214	knn	text
+MASHUP	8.0	21.0	214	knn	ppi
+SCGPT-HUMAN	27.0	25.0	214	knn	expression (single cell)
+SCGPT-PANCANCER	29.0	23.0	214	knn	expression (single cell)
+BIOCONCEPTVEC-CBOW	3.0	18.0	214	knn	text
+BIOCONCEPTVEC-SKIP-GRAM	5.0	6.0	214	knn	text
+BIOCONCEPTVEC-GLOVE	19.0	37.0	214	knn	text
+BIOCONCEPTVEC-FASTTEXT	4.0	15.0	214	knn	text
+FROGS-ARCHS4	38.0	39.0	214	knn	expression (bulk)
+GF-6L30M	41.0	40.0	214	knn	expression (single cell)
+GF-12L30M	37.0	35.0	214	knn	expression (single cell)
+GF-12L95M	39.0	42.0	214	knn	expression (single cell)
+GF-12L95MCANCER	36.0	43.0	214	knn	expression (single cell)
+GF-20L95M	43.0	41.0	214	knn	expression (single cell)
+PPI-RAW	13.0	16.0	214	knn	ppi
+QWEN3-SUMMARY	2.0	1.0	214	knn	text
+QWEN3-GENERIF	7.0	10.0	214	knn	text
+ESMC-600M	14.0	8.0	214	knn	sequence
+GF-V2-104M	40.0	36.0	214	knn	expression (single cell)
+GF-V2-316M	42.0	38.0	214	knn	expression (single cell)
+NODE2VEC	13.0	19.0	221	ridge	ppi
+ESM2	8.0	11.0	221	ridge	sequence
+MUT2VEC	18.0	29.0	221	ridge	mixed
+GENE2VEC	32.0	16.0	221	ridge	expression (bulk)
+TCGA-EMBEDDING	35.0	32.0	221	ridge	expression (bulk)
+BLAST	36.0	35.0	221	ridge	sequence
+HMMER	25.0	23.0	221	ridge	sequence
+KSEP	24.0	34.0	221	ridge	sequence
+PFAM	43.0	43.0	221	ridge	sequence
+APAAC	40.0	37.0	221	ridge	sequence
+AAC	41.0	42.0	221	ridge	sequence
+ESMB1	9.0	10.0	221	ridge	sequence
+ALBERT	14.0	17.0	221	ridge	sequence
+T5	10.0	7.0	221	ridge	sequence
+BERT-BFD	16.0	30.0	221	ridge	sequence
+XLNET	15.0	20.0	221	ridge	sequence
+BERT-PFAM	22.0	31.0	221	ridge	sequence
+CPC-PROT	39.0	40.0	221	ridge	sequence
+SEQVEC	17.0	13.0	221	ridge	sequence
+LEARNED-VEC	37.0	38.0	221	ridge	sequence
+PROTVEC	38.0	39.0	221	ridge	sequence
+UNIREP	20.0	21.0	221	ridge	sequence
+GENEPT-ADA	5.0	28.0	221	ridge	text
+GENEPT-MODEL3	1.0	5.0	221	ridge	text
+MASHUP	21.0	36.0	221	ridge	ppi
+SCGPT-HUMAN	23.0	15.0	221	ridge	expression (single cell)
+SCGPT-PANCANCER	26.0	27.0	221	ridge	expression (single cell)
+BIOCONCEPTVEC-CBOW	7.0	6.0	221	ridge	text
+BIOCONCEPTVEC-SKIP-GRAM	6.0	3.0	221	ridge	text
+BIOCONCEPTVEC-GLOVE	19.0	33.0	221	ridge	text
+BIOCONCEPTVEC-FASTTEXT	4.0	2.0	221	ridge	text
+FROGS-ARCHS4	42.0	41.0	221	ridge	expression (bulk)
+GF-6L30M	34.0	25.0	221	ridge	expression (single cell)
+GF-12L30M	33.0	26.0	221	ridge	expression (single cell)
+GF-12L95M	31.0	22.0	221	ridge	expression (single cell)
+GF-12L95MCANCER	29.0	24.0	221	ridge	expression (single cell)
+GF-20L95M	30.0	12.0	221	ridge	expression (single cell)
+PPI-RAW	12.0	18.0	221	ridge	ppi
+QWEN3-SUMMARY	2.0	1.0	221	ridge	text
+QWEN3-GENERIF	3.0	4.0	221	ridge	text
+ESMC-600M	11.0	8.0	221	ridge	sequence
+GF-V2-104M	27.0	9.0	221	ridge	expression (single cell)
+GF-V2-316M	28.0	14.0	221	ridge	expression (single cell)
+NODE2VEC	10.0	24.0	221	knn	ppi
+ESM2	12.0	9.0	221	knn	sequence
+MUT2VEC	24.0	32.0	221	knn	mixed
+GENE2VEC	35.0	20.0	221	knn	expression (bulk)
+TCGA-EMBEDDING	33.0	23.0	221	knn	expression (bulk)
+BLAST	26.0	21.0	221	knn	sequence
+HMMER	21.0	8.0	221	knn	sequence
+KSEP	20.0	22.0	221	knn	sequence
+PFAM	25.0	33.0	221	knn	sequence
+APAAC	32.0	31.0	221	knn	sequence
+AAC	31.0	35.0	221	knn	sequence
+ESMB1	11.0	4.0	221	knn	sequence
+ALBERT	16.0	26.0	221	knn	sequence
+T5	9.0	2.0	221	knn	sequence
+BERT-BFD	15.0	17.0	221	knn	sequence
+XLNET	18.0	18.0	221	knn	sequence
+BERT-PFAM	22.0	13.0	221	knn	sequence
+CPC-PROT	34.0	30.0	221	knn	sequence
+SEQVEC	14.0	5.0	221	knn	sequence
+LEARNED-VEC	29.0	29.0	221	knn	sequence
+PROTVEC	30.0	28.0	221	knn	sequence
+UNIREP	23.0	7.0	221	knn	sequence
+GENEPT-ADA	5.0	10.0	221	knn	text
+GENEPT-MODEL3	1.0	3.0	221	knn	text
+MASHUP	8.0	27.0	221	knn	ppi
+SCGPT-HUMAN	27.0	25.0	221	knn	expression (single cell)
+SCGPT-PANCANCER	28.0	16.0	221	knn	expression (single cell)
+BIOCONCEPTVEC-CBOW	3.0	19.0	221	knn	text
+BIOCONCEPTVEC-SKIP-GRAM	4.0	6.0	221	knn	text
+BIOCONCEPTVEC-GLOVE	19.0	42.0	221	knn	text
+BIOCONCEPTVEC-FASTTEXT	6.0	11.0	221	knn	text
+FROGS-ARCHS4	40.0	36.0	221	knn	expression (bulk)
+GF-6L30M	42.0	34.0	221	knn	expression (single cell)
+GF-12L30M	37.0	40.0	221	knn	expression (single cell)
+GF-12L95M	38.0	39.0	221	knn	expression (single cell)
+GF-12L95MCANCER	36.0	38.0	221	knn	expression (single cell)
+GF-20L95M	43.0	41.0	221	knn	expression (single cell)
+PPI-RAW	13.0	14.0	221	knn	ppi
+QWEN3-SUMMARY	2.0	1.0	221	knn	text
+QWEN3-GENERIF	7.0	15.0	221	knn	text
+ESMC-600M	17.0	12.0	221	knn	sequence
+GF-V2-104M	39.0	37.0	221	knn	expression (single cell)
+GF-V2-316M	41.0	43.0	221	knn	expression (single cell)

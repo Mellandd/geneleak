@@ -1,0 +1,826 @@
+model	family	probe	setting	auroc	kind
+OCCURRENCE (test set)	baseline	baseline	standard	0.9045	standard
+POPULARITY (gene2pubmed)	baseline	baseline	standard	0.6998	standard
+OCCURRENCE (test set)	baseline	baseline	matched0	0.5373	matched
+POPULARITY (gene2pubmed)	baseline	baseline	matched0	0.5065	matched
+OCCURRENCE (test set)	baseline	baseline	matched1	0.5368	matched
+POPULARITY (gene2pubmed)	baseline	baseline	matched1	0.5070	matched
+OCCURRENCE (test set)	baseline	baseline	matched2	0.5366	matched
+POPULARITY (gene2pubmed)	baseline	baseline	matched2	0.5064	matched
+NODE2VEC	ppi	pair	standard	0.7424	standard
+NODE2VEC	ppi	pair	transfer0	0.5620	transfer
+NODE2VEC	ppi	pair	transfer1	0.5623	transfer
+NODE2VEC	ppi	pair	transfer2	0.5618	transfer
+NODE2VEC	ppi	pair	matched0	0.6365	matched
+NODE2VEC	ppi	pair	matched1	0.6416	matched
+NODE2VEC	ppi	pair	matched2	0.6417	matched
+NODE2VEC	ppi	additive	standard	0.7258	standard
+NODE2VEC	ppi	additive	transfer0	0.5092	transfer
+NODE2VEC	ppi	additive	transfer1	0.5090	transfer
+NODE2VEC	ppi	additive	transfer2	0.5079	transfer
+NODE2VEC	ppi	additive	matched0	0.5039	matched
+NODE2VEC	ppi	cosine	standard	0.6208	standard
+NODE2VEC	ppi	cosine	transfer0	0.6260	transfer
+NODE2VEC	ppi	cosine	transfer1	0.6333	transfer
+NODE2VEC	ppi	cosine	transfer2	0.6334	transfer
+NODE2VEC	ppi	cosine	matched0	0.6260	matched
+NODE2VEC	ppi	cosine	matched1	0.6333	matched
+NODE2VEC	ppi	cosine	matched2	0.6334	matched
+ESM2	sequence	pair	standard	0.7404	standard
+ESM2	sequence	pair	transfer0	0.5615	transfer
+ESM2	sequence	pair	transfer1	0.5607	transfer
+ESM2	sequence	pair	transfer2	0.5628	transfer
+ESM2	sequence	pair	matched0	0.6619	matched
+ESM2	sequence	pair	matched1	0.6614	matched
+ESM2	sequence	pair	matched2	0.6626	matched
+ESM2	sequence	additive	standard	0.7367	standard
+ESM2	sequence	additive	transfer0	0.5059	transfer
+ESM2	sequence	additive	transfer1	0.5065	transfer
+ESM2	sequence	additive	transfer2	0.5068	transfer
+ESM2	sequence	additive	matched0	0.5068	matched
+ESM2	sequence	cosine	standard	0.6121	standard
+ESM2	sequence	cosine	transfer0	0.6283	transfer
+ESM2	sequence	cosine	transfer1	0.6337	transfer
+ESM2	sequence	cosine	transfer2	0.6320	transfer
+ESM2	sequence	cosine	matched0	0.6283	matched
+ESM2	sequence	cosine	matched1	0.6337	matched
+ESM2	sequence	cosine	matched2	0.6320	matched
+MUT2VEC	mixed	pair	standard	0.7194	standard
+MUT2VEC	mixed	pair	transfer0	0.5490	transfer
+MUT2VEC	mixed	pair	transfer1	0.5462	transfer
+MUT2VEC	mixed	pair	transfer2	0.5486	transfer
+MUT2VEC	mixed	pair	matched0	0.6268	matched
+MUT2VEC	mixed	pair	matched1	0.6263	matched
+MUT2VEC	mixed	pair	matched2	0.6288	matched
+MUT2VEC	mixed	additive	standard	0.7318	standard
+MUT2VEC	mixed	additive	transfer0	0.5118	transfer
+MUT2VEC	mixed	additive	transfer1	0.5102	transfer
+MUT2VEC	mixed	additive	transfer2	0.5113	transfer
+MUT2VEC	mixed	additive	matched0	0.5077	matched
+MUT2VEC	mixed	cosine	standard	0.6037	standard
+MUT2VEC	mixed	cosine	transfer0	0.5947	transfer
+MUT2VEC	mixed	cosine	transfer1	0.5983	transfer
+MUT2VEC	mixed	cosine	transfer2	0.5997	transfer
+MUT2VEC	mixed	cosine	matched0	0.5947	matched
+MUT2VEC	mixed	cosine	matched1	0.5983	matched
+MUT2VEC	mixed	cosine	matched2	0.5997	matched
+GENE2VEC	expression (bulk)	pair	standard	0.6549	standard
+GENE2VEC	expression (bulk)	pair	transfer0	0.5316	transfer
+GENE2VEC	expression (bulk)	pair	transfer1	0.5311	transfer
+GENE2VEC	expression (bulk)	pair	transfer2	0.5308	transfer
+GENE2VEC	expression (bulk)	pair	matched0	0.6009	matched
+GENE2VEC	expression (bulk)	pair	matched1	0.5990	matched
+GENE2VEC	expression (bulk)	pair	matched2	0.5995	matched
+GENE2VEC	expression (bulk)	additive	standard	0.6508	standard
+GENE2VEC	expression (bulk)	additive	transfer0	0.5049	transfer
+GENE2VEC	expression (bulk)	additive	transfer1	0.5052	transfer
+GENE2VEC	expression (bulk)	additive	transfer2	0.5054	transfer
+GENE2VEC	expression (bulk)	additive	matched0	0.5057	matched
+GENE2VEC	expression (bulk)	cosine	standard	0.5732	standard
+GENE2VEC	expression (bulk)	cosine	transfer0	0.5873	transfer
+GENE2VEC	expression (bulk)	cosine	transfer1	0.5839	transfer
+GENE2VEC	expression (bulk)	cosine	transfer2	0.5876	transfer
+GENE2VEC	expression (bulk)	cosine	matched0	0.5873	matched
+GENE2VEC	expression (bulk)	cosine	matched1	0.5839	matched
+GENE2VEC	expression (bulk)	cosine	matched2	0.5876	matched
+TCGA-EMBEDDING	expression (bulk)	pair	standard	0.6671	standard
+TCGA-EMBEDDING	expression (bulk)	pair	transfer0	0.5340	transfer
+TCGA-EMBEDDING	expression (bulk)	pair	transfer1	0.5334	transfer
+TCGA-EMBEDDING	expression (bulk)	pair	transfer2	0.5325	transfer
+TCGA-EMBEDDING	expression (bulk)	pair	matched0	0.5946	matched
+TCGA-EMBEDDING	expression (bulk)	pair	matched1	0.5912	matched
+TCGA-EMBEDDING	expression (bulk)	pair	matched2	0.5915	matched
+TCGA-EMBEDDING	expression (bulk)	additive	standard	0.6524	standard
+TCGA-EMBEDDING	expression (bulk)	additive	transfer0	0.5038	transfer
+TCGA-EMBEDDING	expression (bulk)	additive	transfer1	0.5027	transfer
+TCGA-EMBEDDING	expression (bulk)	additive	transfer2	0.5035	transfer
+TCGA-EMBEDDING	expression (bulk)	additive	matched0	0.5022	matched
+TCGA-EMBEDDING	expression (bulk)	cosine	standard	0.5603	standard
+TCGA-EMBEDDING	expression (bulk)	cosine	transfer0	0.5870	transfer
+TCGA-EMBEDDING	expression (bulk)	cosine	transfer1	0.5838	transfer
+TCGA-EMBEDDING	expression (bulk)	cosine	transfer2	0.5853	transfer
+TCGA-EMBEDDING	expression (bulk)	cosine	matched0	0.5870	matched
+TCGA-EMBEDDING	expression (bulk)	cosine	matched1	0.5838	matched
+TCGA-EMBEDDING	expression (bulk)	cosine	matched2	0.5853	matched
+BLAST	sequence	pair	standard	0.6872	standard
+BLAST	sequence	pair	transfer0	0.5106	transfer
+BLAST	sequence	pair	transfer1	0.5072	transfer
+BLAST	sequence	pair	transfer2	0.5088	transfer
+BLAST	sequence	pair	matched0	0.5554	matched
+BLAST	sequence	pair	matched1	0.5588	matched
+BLAST	sequence	pair	matched2	0.5520	matched
+BLAST	sequence	additive	standard	0.6738	standard
+BLAST	sequence	additive	transfer0	0.4966	transfer
+BLAST	sequence	additive	transfer1	0.4951	transfer
+BLAST	sequence	additive	transfer2	0.4956	transfer
+BLAST	sequence	additive	matched0	0.5080	matched
+BLAST	sequence	cosine	standard	0.4528	standard
+BLAST	sequence	cosine	transfer0	0.5479	transfer
+BLAST	sequence	cosine	transfer1	0.5491	transfer
+BLAST	sequence	cosine	transfer2	0.5479	transfer
+BLAST	sequence	cosine	matched0	0.5479	matched
+BLAST	sequence	cosine	matched1	0.5491	matched
+BLAST	sequence	cosine	matched2	0.5479	matched
+HMMER	sequence	pair	standard	0.7230	standard
+HMMER	sequence	pair	transfer0	0.5337	transfer
+HMMER	sequence	pair	transfer1	0.5302	transfer
+HMMER	sequence	pair	transfer2	0.5314	transfer
+HMMER	sequence	pair	matched0	0.5864	matched
+HMMER	sequence	pair	matched1	0.5889	matched
+HMMER	sequence	pair	matched2	0.5860	matched
+HMMER	sequence	additive	standard	0.7153	standard
+HMMER	sequence	additive	transfer0	0.5044	transfer
+HMMER	sequence	additive	transfer1	0.5033	transfer
+HMMER	sequence	additive	transfer2	0.5024	transfer
+HMMER	sequence	additive	matched0	0.5028	matched
+HMMER	sequence	cosine	standard	0.4704	standard
+HMMER	sequence	cosine	transfer0	0.5795	transfer
+HMMER	sequence	cosine	transfer1	0.5767	transfer
+HMMER	sequence	cosine	transfer2	0.5826	transfer
+HMMER	sequence	cosine	matched0	0.5795	matched
+HMMER	sequence	cosine	matched1	0.5767	matched
+HMMER	sequence	cosine	matched2	0.5826	matched
+KSEP	sequence	pair	standard	0.6860	standard
+KSEP	sequence	pair	transfer0	0.5268	transfer
+KSEP	sequence	pair	transfer1	0.5253	transfer
+KSEP	sequence	pair	transfer2	0.5268	transfer
+KSEP	sequence	pair	matched0	0.6123	matched
+KSEP	sequence	pair	matched1	0.6149	matched
+KSEP	sequence	pair	matched2	0.6185	matched
+KSEP	sequence	additive	standard	0.6915	standard
+KSEP	sequence	additive	transfer0	0.5029	transfer
+KSEP	sequence	additive	transfer1	0.5033	transfer
+KSEP	sequence	additive	transfer2	0.5015	transfer
+KSEP	sequence	additive	matched0	0.5052	matched
+KSEP	sequence	cosine	standard	0.5878	standard
+KSEP	sequence	cosine	transfer0	0.5650	transfer
+KSEP	sequence	cosine	transfer1	0.5675	transfer
+KSEP	sequence	cosine	transfer2	0.5687	transfer
+KSEP	sequence	cosine	matched0	0.5650	matched
+KSEP	sequence	cosine	matched1	0.5675	matched
+KSEP	sequence	cosine	matched2	0.5687	matched
+PFAM	sequence	pair	standard	0.6409	standard
+PFAM	sequence	pair	transfer0	0.5071	transfer
+PFAM	sequence	pair	transfer1	0.5076	transfer
+PFAM	sequence	pair	transfer2	0.5074	transfer
+PFAM	sequence	pair	matched0	0.5442	matched
+PFAM	sequence	pair	matched1	0.5476	matched
+PFAM	sequence	pair	matched2	0.5494	matched
+PFAM	sequence	additive	standard	0.6200	standard
+PFAM	sequence	additive	transfer0	0.4947	transfer
+PFAM	sequence	additive	transfer1	0.4972	transfer
+PFAM	sequence	additive	transfer2	0.4950	transfer
+PFAM	sequence	additive	matched0	0.5041	matched
+PFAM	sequence	cosine	standard	0.5502	standard
+PFAM	sequence	cosine	transfer0	0.5383	transfer
+PFAM	sequence	cosine	transfer1	0.5386	transfer
+PFAM	sequence	cosine	transfer2	0.5425	transfer
+PFAM	sequence	cosine	matched0	0.5383	matched
+PFAM	sequence	cosine	matched1	0.5386	matched
+PFAM	sequence	cosine	matched2	0.5425	matched
+APAAC	sequence	pair	standard	0.6437	standard
+APAAC	sequence	pair	transfer0	0.5201	transfer
+APAAC	sequence	pair	transfer1	0.5230	transfer
+APAAC	sequence	pair	transfer2	0.5218	transfer
+APAAC	sequence	pair	matched0	0.5759	matched
+APAAC	sequence	pair	matched1	0.5830	matched
+APAAC	sequence	pair	matched2	0.5847	matched
+APAAC	sequence	additive	standard	0.6332	standard
+APAAC	sequence	additive	transfer0	0.4986	transfer
+APAAC	sequence	additive	transfer1	0.4993	transfer
+APAAC	sequence	additive	transfer2	0.4987	transfer
+APAAC	sequence	additive	matched0	0.4990	matched
+APAAC	sequence	cosine	standard	0.5723	standard
+APAAC	sequence	cosine	transfer0	0.5740	transfer
+APAAC	sequence	cosine	transfer1	0.5732	transfer
+APAAC	sequence	cosine	transfer2	0.5747	transfer
+APAAC	sequence	cosine	matched0	0.5740	matched
+APAAC	sequence	cosine	matched1	0.5732	matched
+APAAC	sequence	cosine	matched2	0.5747	matched
+AAC	sequence	pair	standard	0.6202	standard
+AAC	sequence	pair	transfer0	0.5462	transfer
+AAC	sequence	pair	transfer1	0.5458	transfer
+AAC	sequence	pair	transfer2	0.5459	transfer
+AAC	sequence	pair	matched0	0.6030	matched
+AAC	sequence	pair	matched1	0.6021	matched
+AAC	sequence	pair	matched2	0.5984	matched
+AAC	sequence	additive	standard	0.6035	standard
+AAC	sequence	additive	transfer0	0.5025	transfer
+AAC	sequence	additive	transfer1	0.5029	transfer
+AAC	sequence	additive	transfer2	0.5031	transfer
+AAC	sequence	additive	matched0	0.5059	matched
+AAC	sequence	cosine	standard	0.5790	standard
+AAC	sequence	cosine	transfer0	0.5976	transfer
+AAC	sequence	cosine	transfer1	0.5939	transfer
+AAC	sequence	cosine	transfer2	0.5927	transfer
+AAC	sequence	cosine	matched0	0.5976	matched
+AAC	sequence	cosine	matched1	0.5939	matched
+AAC	sequence	cosine	matched2	0.5927	matched
+ESMB1	sequence	pair	standard	0.7236	standard
+ESMB1	sequence	pair	transfer0	0.5635	transfer
+ESMB1	sequence	pair	transfer1	0.5652	transfer
+ESMB1	sequence	pair	transfer2	0.5644	transfer
+ESMB1	sequence	pair	matched0	0.6608	matched
+ESMB1	sequence	pair	matched1	0.6595	matched
+ESMB1	sequence	pair	matched2	0.6589	matched
+ESMB1	sequence	additive	standard	0.7223	standard
+ESMB1	sequence	additive	transfer0	0.5129	transfer
+ESMB1	sequence	additive	transfer1	0.5129	transfer
+ESMB1	sequence	additive	transfer2	0.5121	transfer
+ESMB1	sequence	additive	matched0	0.5066	matched
+ESMB1	sequence	cosine	standard	0.6226	standard
+ESMB1	sequence	cosine	transfer0	0.6433	transfer
+ESMB1	sequence	cosine	transfer1	0.6448	transfer
+ESMB1	sequence	cosine	transfer2	0.6378	transfer
+ESMB1	sequence	cosine	matched0	0.6433	matched
+ESMB1	sequence	cosine	matched1	0.6448	matched
+ESMB1	sequence	cosine	matched2	0.6378	matched
+ALBERT	sequence	pair	standard	0.7227	standard
+ALBERT	sequence	pair	transfer0	0.5480	transfer
+ALBERT	sequence	pair	transfer1	0.5450	transfer
+ALBERT	sequence	pair	transfer2	0.5478	transfer
+ALBERT	sequence	pair	matched0	0.6386	matched
+ALBERT	sequence	pair	matched1	0.6335	matched
+ALBERT	sequence	pair	matched2	0.6383	matched
+ALBERT	sequence	additive	standard	0.7345	standard
+ALBERT	sequence	additive	transfer0	0.5081	transfer
+ALBERT	sequence	additive	transfer1	0.5079	transfer
+ALBERT	sequence	additive	transfer2	0.5085	transfer
+ALBERT	sequence	additive	matched0	0.5095	matched
+ALBERT	sequence	cosine	standard	0.5992	standard
+ALBERT	sequence	cosine	transfer0	0.6122	transfer
+ALBERT	sequence	cosine	transfer1	0.6093	transfer
+ALBERT	sequence	cosine	transfer2	0.6127	transfer
+ALBERT	sequence	cosine	matched0	0.6122	matched
+ALBERT	sequence	cosine	matched1	0.6093	matched
+ALBERT	sequence	cosine	matched2	0.6127	matched
+T5	sequence	pair	standard	0.7508	standard
+T5	sequence	pair	transfer0	0.5657	transfer
+T5	sequence	pair	transfer1	0.5658	transfer
+T5	sequence	pair	transfer2	0.5644	transfer
+T5	sequence	pair	matched0	0.6632	matched
+T5	sequence	pair	matched1	0.6600	matched
+T5	sequence	pair	matched2	0.6654	matched
+T5	sequence	additive	standard	0.7389	standard
+T5	sequence	additive	transfer0	0.5128	transfer
+T5	sequence	additive	transfer1	0.5131	transfer
+T5	sequence	additive	transfer2	0.5119	transfer
+T5	sequence	additive	matched0	0.5065	matched
+T5	sequence	cosine	standard	0.6279	standard
+T5	sequence	cosine	transfer0	0.6430	transfer
+T5	sequence	cosine	transfer1	0.6407	transfer
+T5	sequence	cosine	transfer2	0.6404	transfer
+T5	sequence	cosine	matched0	0.6430	matched
+T5	sequence	cosine	matched1	0.6407	matched
+T5	sequence	cosine	matched2	0.6404	matched
+BERT-BFD	sequence	pair	standard	0.6923	standard
+BERT-BFD	sequence	pair	transfer0	0.5525	transfer
+BERT-BFD	sequence	pair	transfer1	0.5510	transfer
+BERT-BFD	sequence	pair	transfer2	0.5515	transfer
+BERT-BFD	sequence	pair	matched0	0.6492	matched
+BERT-BFD	sequence	pair	matched1	0.6463	matched
+BERT-BFD	sequence	pair	matched2	0.6485	matched
+BERT-BFD	sequence	additive	standard	0.7001	standard
+BERT-BFD	sequence	additive	transfer0	0.5081	transfer
+BERT-BFD	sequence	additive	transfer1	0.5076	transfer
+BERT-BFD	sequence	additive	transfer2	0.5070	transfer
+BERT-BFD	sequence	additive	matched0	0.5046	matched
+BERT-BFD	sequence	cosine	standard	0.6209	standard
+BERT-BFD	sequence	cosine	transfer0	0.6360	transfer
+BERT-BFD	sequence	cosine	transfer1	0.6361	transfer
+BERT-BFD	sequence	cosine	transfer2	0.6385	transfer
+BERT-BFD	sequence	cosine	matched0	0.6360	matched
+BERT-BFD	sequence	cosine	matched1	0.6361	matched
+BERT-BFD	sequence	cosine	matched2	0.6385	matched
+XLNET	sequence	pair	standard	0.7216	standard
+XLNET	sequence	pair	transfer0	0.5506	transfer
+XLNET	sequence	pair	transfer1	0.5473	transfer
+XLNET	sequence	pair	transfer2	0.5491	transfer
+XLNET	sequence	pair	matched0	0.6377	matched
+XLNET	sequence	pair	matched1	0.6379	matched
+XLNET	sequence	pair	matched2	0.6383	matched
+XLNET	sequence	additive	standard	0.7209	standard
+XLNET	sequence	additive	transfer0	0.5105	transfer
+XLNET	sequence	additive	transfer1	0.5095	transfer
+XLNET	sequence	additive	transfer2	0.5084	transfer
+XLNET	sequence	additive	matched0	0.5087	matched
+XLNET	sequence	cosine	standard	0.5922	standard
+XLNET	sequence	cosine	transfer0	0.6079	transfer
+XLNET	sequence	cosine	transfer1	0.6049	transfer
+XLNET	sequence	cosine	transfer2	0.6067	transfer
+XLNET	sequence	cosine	matched0	0.6079	matched
+XLNET	sequence	cosine	matched1	0.6049	matched
+XLNET	sequence	cosine	matched2	0.6067	matched
+BERT-PFAM	sequence	pair	standard	0.6821	standard
+BERT-PFAM	sequence	pair	transfer0	0.5441	transfer
+BERT-PFAM	sequence	pair	transfer1	0.5405	transfer
+BERT-PFAM	sequence	pair	transfer2	0.5427	transfer
+BERT-PFAM	sequence	pair	matched0	0.6300	matched
+BERT-PFAM	sequence	pair	matched1	0.6262	matched
+BERT-PFAM	sequence	pair	matched2	0.6286	matched
+BERT-PFAM	sequence	additive	standard	0.6934	standard
+BERT-PFAM	sequence	additive	transfer0	0.5080	transfer
+BERT-PFAM	sequence	additive	transfer1	0.5069	transfer
+BERT-PFAM	sequence	additive	transfer2	0.5061	transfer
+BERT-PFAM	sequence	additive	matched0	0.5035	matched
+BERT-PFAM	sequence	cosine	standard	0.6150	standard
+BERT-PFAM	sequence	cosine	transfer0	0.6293	transfer
+BERT-PFAM	sequence	cosine	transfer1	0.6235	transfer
+BERT-PFAM	sequence	cosine	transfer2	0.6251	transfer
+BERT-PFAM	sequence	cosine	matched0	0.6293	matched
+BERT-PFAM	sequence	cosine	matched1	0.6235	matched
+BERT-PFAM	sequence	cosine	matched2	0.6251	matched
+CPC-PROT	sequence	pair	standard	0.6096	standard
+CPC-PROT	sequence	pair	transfer0	0.5487	transfer
+CPC-PROT	sequence	pair	transfer1	0.5480	transfer
+CPC-PROT	sequence	pair	transfer2	0.5458	transfer
+CPC-PROT	sequence	pair	matched0	0.6221	matched
+CPC-PROT	sequence	pair	matched1	0.6189	matched
+CPC-PROT	sequence	pair	matched2	0.6173	matched
+CPC-PROT	sequence	additive	standard	0.5921	standard
+CPC-PROT	sequence	additive	transfer0	0.5081	transfer
+CPC-PROT	sequence	additive	transfer1	0.5069	transfer
+CPC-PROT	sequence	additive	transfer2	0.5070	transfer
+CPC-PROT	sequence	additive	matched0	0.5056	matched
+CPC-PROT	sequence	cosine	standard	0.5931	standard
+CPC-PROT	sequence	cosine	transfer0	0.6169	transfer
+CPC-PROT	sequence	cosine	transfer1	0.6136	transfer
+CPC-PROT	sequence	cosine	transfer2	0.6082	transfer
+CPC-PROT	sequence	cosine	matched0	0.6169	matched
+CPC-PROT	sequence	cosine	matched1	0.6136	matched
+CPC-PROT	sequence	cosine	matched2	0.6082	matched
+SEQVEC	sequence	pair	standard	0.7102	standard
+SEQVEC	sequence	pair	transfer0	0.5629	transfer
+SEQVEC	sequence	pair	transfer1	0.5584	transfer
+SEQVEC	sequence	pair	transfer2	0.5563	transfer
+SEQVEC	sequence	pair	matched0	0.6506	matched
+SEQVEC	sequence	pair	matched1	0.6483	matched
+SEQVEC	sequence	pair	matched2	0.6498	matched
+SEQVEC	sequence	additive	standard	0.7062	standard
+SEQVEC	sequence	additive	transfer0	0.5106	transfer
+SEQVEC	sequence	additive	transfer1	0.5102	transfer
+SEQVEC	sequence	additive	transfer2	0.5082	transfer
+SEQVEC	sequence	additive	matched0	0.5072	matched
+SEQVEC	sequence	cosine	standard	0.6059	standard
+SEQVEC	sequence	cosine	transfer0	0.6243	transfer
+SEQVEC	sequence	cosine	transfer1	0.6227	transfer
+SEQVEC	sequence	cosine	transfer2	0.6247	transfer
+SEQVEC	sequence	cosine	matched0	0.6243	matched
+SEQVEC	sequence	cosine	matched1	0.6227	matched
+SEQVEC	sequence	cosine	matched2	0.6247	matched
+LEARNED-VEC	sequence	pair	standard	0.6468	standard
+LEARNED-VEC	sequence	pair	transfer0	0.5542	transfer
+LEARNED-VEC	sequence	pair	transfer1	0.5535	transfer
+LEARNED-VEC	sequence	pair	transfer2	0.5521	transfer
+LEARNED-VEC	sequence	pair	matched0	0.6096	matched
+LEARNED-VEC	sequence	pair	matched1	0.6086	matched
+LEARNED-VEC	sequence	pair	matched2	0.6032	matched
+LEARNED-VEC	sequence	additive	standard	0.6320	standard
+LEARNED-VEC	sequence	additive	transfer0	0.5069	transfer
+LEARNED-VEC	sequence	additive	transfer1	0.5075	transfer
+LEARNED-VEC	sequence	additive	transfer2	0.5064	transfer
+LEARNED-VEC	sequence	additive	matched0	0.5066	matched
+LEARNED-VEC	sequence	cosine	standard	0.5764	standard
+LEARNED-VEC	sequence	cosine	transfer0	0.5977	transfer
+LEARNED-VEC	sequence	cosine	transfer1	0.5987	transfer
+LEARNED-VEC	sequence	cosine	transfer2	0.5929	transfer
+LEARNED-VEC	sequence	cosine	matched0	0.5977	matched
+LEARNED-VEC	sequence	cosine	matched1	0.5987	matched
+LEARNED-VEC	sequence	cosine	matched2	0.5929	matched
+PROTVEC	sequence	pair	standard	0.6639	standard
+PROTVEC	sequence	pair	transfer0	0.5479	transfer
+PROTVEC	sequence	pair	transfer1	0.5473	transfer
+PROTVEC	sequence	pair	transfer2	0.5456	transfer
+PROTVEC	sequence	pair	matched0	0.6071	matched
+PROTVEC	sequence	pair	matched1	0.6061	matched
+PROTVEC	sequence	pair	matched2	0.6103	matched
+PROTVEC	sequence	additive	standard	0.6333	standard
+PROTVEC	sequence	additive	transfer0	0.5027	transfer
+PROTVEC	sequence	additive	transfer1	0.5030	transfer
+PROTVEC	sequence	additive	transfer2	0.5027	transfer
+PROTVEC	sequence	additive	matched0	0.5021	matched
+PROTVEC	sequence	cosine	standard	0.5819	standard
+PROTVEC	sequence	cosine	transfer0	0.5623	transfer
+PROTVEC	sequence	cosine	transfer1	0.5624	transfer
+PROTVEC	sequence	cosine	transfer2	0.5644	transfer
+PROTVEC	sequence	cosine	matched0	0.5623	matched
+PROTVEC	sequence	cosine	matched1	0.5624	matched
+PROTVEC	sequence	cosine	matched2	0.5644	matched
+UNIREP	sequence	pair	standard	0.7047	standard
+UNIREP	sequence	pair	transfer0	0.5490	transfer
+UNIREP	sequence	pair	transfer1	0.5474	transfer
+UNIREP	sequence	pair	transfer2	0.5470	transfer
+UNIREP	sequence	pair	matched0	0.6455	matched
+UNIREP	sequence	pair	matched1	0.6435	matched
+UNIREP	sequence	pair	matched2	0.6445	matched
+UNIREP	sequence	additive	standard	0.6971	standard
+UNIREP	sequence	additive	transfer0	0.5091	transfer
+UNIREP	sequence	additive	transfer1	0.5084	transfer
+UNIREP	sequence	additive	transfer2	0.5079	transfer
+UNIREP	sequence	additive	matched0	0.5090	matched
+UNIREP	sequence	cosine	standard	0.6084	standard
+UNIREP	sequence	cosine	transfer0	0.6200	transfer
+UNIREP	sequence	cosine	transfer1	0.6158	transfer
+UNIREP	sequence	cosine	transfer2	0.6168	transfer
+UNIREP	sequence	cosine	matched0	0.6200	matched
+UNIREP	sequence	cosine	matched1	0.6158	matched
+UNIREP	sequence	cosine	matched2	0.6168	matched
+GENEPT-ADA	text	pair	standard	0.7902	standard
+GENEPT-ADA	text	pair	transfer0	0.6128	transfer
+GENEPT-ADA	text	pair	transfer1	0.6088	transfer
+GENEPT-ADA	text	pair	transfer2	0.6109	transfer
+GENEPT-ADA	text	pair	matched0	0.7145	matched
+GENEPT-ADA	text	pair	matched1	0.7110	matched
+GENEPT-ADA	text	pair	matched2	0.7135	matched
+GENEPT-ADA	text	additive	standard	0.7593	standard
+GENEPT-ADA	text	additive	transfer0	0.5114	transfer
+GENEPT-ADA	text	additive	transfer1	0.5108	transfer
+GENEPT-ADA	text	additive	transfer2	0.5114	transfer
+GENEPT-ADA	text	additive	matched0	0.5052	matched
+GENEPT-ADA	text	cosine	standard	0.6959	standard
+GENEPT-ADA	text	cosine	transfer0	0.6967	transfer
+GENEPT-ADA	text	cosine	transfer1	0.6895	transfer
+GENEPT-ADA	text	cosine	transfer2	0.6954	transfer
+GENEPT-ADA	text	cosine	matched0	0.6967	matched
+GENEPT-ADA	text	cosine	matched1	0.6895	matched
+GENEPT-ADA	text	cosine	matched2	0.6954	matched
+GENEPT-MODEL3	text	pair	standard	0.8066	standard
+GENEPT-MODEL3	text	pair	transfer0	0.6199	transfer
+GENEPT-MODEL3	text	pair	transfer1	0.6197	transfer
+GENEPT-MODEL3	text	pair	transfer2	0.6189	transfer
+GENEPT-MODEL3	text	pair	matched0	0.7293	matched
+GENEPT-MODEL3	text	pair	matched1	0.7282	matched
+GENEPT-MODEL3	text	pair	matched2	0.7296	matched
+GENEPT-MODEL3	text	additive	standard	0.7731	standard
+GENEPT-MODEL3	text	additive	transfer0	0.5087	transfer
+GENEPT-MODEL3	text	additive	transfer1	0.5075	transfer
+GENEPT-MODEL3	text	additive	transfer2	0.5065	transfer
+GENEPT-MODEL3	text	additive	matched0	0.5036	matched
+GENEPT-MODEL3	text	cosine	standard	0.7144	standard
+GENEPT-MODEL3	text	cosine	transfer0	0.7100	transfer
+GENEPT-MODEL3	text	cosine	transfer1	0.7060	transfer
+GENEPT-MODEL3	text	cosine	transfer2	0.7095	transfer
+GENEPT-MODEL3	text	cosine	matched0	0.7100	matched
+GENEPT-MODEL3	text	cosine	matched1	0.7060	matched
+GENEPT-MODEL3	text	cosine	matched2	0.7095	matched
+MASHUP	ppi	pair	standard	0.6953	standard
+MASHUP	ppi	pair	transfer0	0.5322	transfer
+MASHUP	ppi	pair	transfer1	0.5328	transfer
+MASHUP	ppi	pair	transfer2	0.5304	transfer
+MASHUP	ppi	pair	matched0	0.5979	matched
+MASHUP	ppi	pair	matched1	0.5952	matched
+MASHUP	ppi	pair	matched2	0.5899	matched
+MASHUP	ppi	additive	standard	0.6843	standard
+MASHUP	ppi	additive	transfer0	0.5084	transfer
+MASHUP	ppi	additive	transfer1	0.5078	transfer
+MASHUP	ppi	additive	transfer2	0.5077	transfer
+MASHUP	ppi	additive	matched0	0.5077	matched
+MASHUP	ppi	cosine	standard	0.5468	standard
+MASHUP	ppi	cosine	transfer0	0.5572	transfer
+MASHUP	ppi	cosine	transfer1	0.5535	transfer
+MASHUP	ppi	cosine	transfer2	0.5557	transfer
+MASHUP	ppi	cosine	matched0	0.5572	matched
+MASHUP	ppi	cosine	matched1	0.5535	matched
+MASHUP	ppi	cosine	matched2	0.5557	matched
+SCGPT-HUMAN	expression (single cell)	pair	standard	0.6439	standard
+SCGPT-HUMAN	expression (single cell)	pair	transfer0	0.5272	transfer
+SCGPT-HUMAN	expression (single cell)	pair	transfer1	0.5256	transfer
+SCGPT-HUMAN	expression (single cell)	pair	transfer2	0.5281	transfer
+SCGPT-HUMAN	expression (single cell)	pair	matched0	0.5937	matched
+SCGPT-HUMAN	expression (single cell)	pair	matched1	0.5927	matched
+SCGPT-HUMAN	expression (single cell)	pair	matched2	0.5921	matched
+SCGPT-HUMAN	expression (single cell)	additive	standard	0.6560	standard
+SCGPT-HUMAN	expression (single cell)	additive	transfer0	0.5051	transfer
+SCGPT-HUMAN	expression (single cell)	additive	transfer1	0.5053	transfer
+SCGPT-HUMAN	expression (single cell)	additive	transfer2	0.5057	transfer
+SCGPT-HUMAN	expression (single cell)	additive	matched0	0.5041	matched
+SCGPT-HUMAN	expression (single cell)	cosine	standard	0.5812	standard
+SCGPT-HUMAN	expression (single cell)	cosine	transfer0	0.5671	transfer
+SCGPT-HUMAN	expression (single cell)	cosine	transfer1	0.5672	transfer
+SCGPT-HUMAN	expression (single cell)	cosine	transfer2	0.5685	transfer
+SCGPT-HUMAN	expression (single cell)	cosine	matched0	0.5671	matched
+SCGPT-HUMAN	expression (single cell)	cosine	matched1	0.5672	matched
+SCGPT-HUMAN	expression (single cell)	cosine	matched2	0.5685	matched
+SCGPT-PANCANCER	expression (single cell)	pair	standard	0.6344	standard
+SCGPT-PANCANCER	expression (single cell)	pair	transfer0	0.5204	transfer
+SCGPT-PANCANCER	expression (single cell)	pair	transfer1	0.5212	transfer
+SCGPT-PANCANCER	expression (single cell)	pair	transfer2	0.5229	transfer
+SCGPT-PANCANCER	expression (single cell)	pair	matched0	0.5770	matched
+SCGPT-PANCANCER	expression (single cell)	pair	matched1	0.5684	matched
+SCGPT-PANCANCER	expression (single cell)	pair	matched2	0.5730	matched
+SCGPT-PANCANCER	expression (single cell)	additive	standard	0.6584	standard
+SCGPT-PANCANCER	expression (single cell)	additive	transfer0	0.5071	transfer
+SCGPT-PANCANCER	expression (single cell)	additive	transfer1	0.5069	transfer
+SCGPT-PANCANCER	expression (single cell)	additive	transfer2	0.5075	transfer
+SCGPT-PANCANCER	expression (single cell)	additive	matched0	0.5011	matched
+SCGPT-PANCANCER	expression (single cell)	cosine	standard	0.5642	standard
+SCGPT-PANCANCER	expression (single cell)	cosine	transfer0	0.5647	transfer
+SCGPT-PANCANCER	expression (single cell)	cosine	transfer1	0.5644	transfer
+SCGPT-PANCANCER	expression (single cell)	cosine	transfer2	0.5690	transfer
+SCGPT-PANCANCER	expression (single cell)	cosine	matched0	0.5647	matched
+SCGPT-PANCANCER	expression (single cell)	cosine	matched1	0.5644	matched
+SCGPT-PANCANCER	expression (single cell)	cosine	matched2	0.5690	matched
+BIOCONCEPTVEC-CBOW	text	pair	standard	0.7832	standard
+BIOCONCEPTVEC-CBOW	text	pair	transfer0	0.5889	transfer
+BIOCONCEPTVEC-CBOW	text	pair	transfer1	0.5862	transfer
+BIOCONCEPTVEC-CBOW	text	pair	transfer2	0.5867	transfer
+BIOCONCEPTVEC-CBOW	text	pair	matched0	0.6826	matched
+BIOCONCEPTVEC-CBOW	text	pair	matched1	0.6804	matched
+BIOCONCEPTVEC-CBOW	text	pair	matched2	0.6804	matched
+BIOCONCEPTVEC-CBOW	text	additive	standard	0.7347	standard
+BIOCONCEPTVEC-CBOW	text	additive	transfer0	0.5078	transfer
+BIOCONCEPTVEC-CBOW	text	additive	transfer1	0.5063	transfer
+BIOCONCEPTVEC-CBOW	text	additive	transfer2	0.5055	transfer
+BIOCONCEPTVEC-CBOW	text	additive	matched0	0.5041	matched
+BIOCONCEPTVEC-CBOW	text	cosine	standard	0.6917	standard
+BIOCONCEPTVEC-CBOW	text	cosine	transfer0	0.6549	transfer
+BIOCONCEPTVEC-CBOW	text	cosine	transfer1	0.6508	transfer
+BIOCONCEPTVEC-CBOW	text	cosine	transfer2	0.6514	transfer
+BIOCONCEPTVEC-CBOW	text	cosine	matched0	0.6549	matched
+BIOCONCEPTVEC-CBOW	text	cosine	matched1	0.6508	matched
+BIOCONCEPTVEC-CBOW	text	cosine	matched2	0.6514	matched
+BIOCONCEPTVEC-SKIP-GRAM	text	pair	standard	0.8028	standard
+BIOCONCEPTVEC-SKIP-GRAM	text	pair	transfer0	0.6114	transfer
+BIOCONCEPTVEC-SKIP-GRAM	text	pair	transfer1	0.6070	transfer
+BIOCONCEPTVEC-SKIP-GRAM	text	pair	transfer2	0.6079	transfer
+BIOCONCEPTVEC-SKIP-GRAM	text	pair	matched0	0.7080	matched
+BIOCONCEPTVEC-SKIP-GRAM	text	pair	matched1	0.7029	matched
+BIOCONCEPTVEC-SKIP-GRAM	text	pair	matched2	0.7037	matched
+BIOCONCEPTVEC-SKIP-GRAM	text	additive	standard	0.7448	standard
+BIOCONCEPTVEC-SKIP-GRAM	text	additive	transfer0	0.5137	transfer
+BIOCONCEPTVEC-SKIP-GRAM	text	additive	transfer1	0.5112	transfer
+BIOCONCEPTVEC-SKIP-GRAM	text	additive	transfer2	0.5124	transfer
+BIOCONCEPTVEC-SKIP-GRAM	text	additive	matched0	0.5018	matched
+BIOCONCEPTVEC-SKIP-GRAM	text	cosine	standard	0.7171	standard
+BIOCONCEPTVEC-SKIP-GRAM	text	cosine	transfer0	0.6847	transfer
+BIOCONCEPTVEC-SKIP-GRAM	text	cosine	transfer1	0.6827	transfer
+BIOCONCEPTVEC-SKIP-GRAM	text	cosine	transfer2	0.6788	transfer
+BIOCONCEPTVEC-SKIP-GRAM	text	cosine	matched0	0.6847	matched
+BIOCONCEPTVEC-SKIP-GRAM	text	cosine	matched1	0.6827	matched
+BIOCONCEPTVEC-SKIP-GRAM	text	cosine	matched2	0.6788	matched
+BIOCONCEPTVEC-GLOVE	text	pair	standard	0.7063	standard
+BIOCONCEPTVEC-GLOVE	text	pair	transfer0	0.5332	transfer
+BIOCONCEPTVEC-GLOVE	text	pair	transfer1	0.5346	transfer
+BIOCONCEPTVEC-GLOVE	text	pair	transfer2	0.5335	transfer
+BIOCONCEPTVEC-GLOVE	text	pair	matched0	0.5986	matched
+BIOCONCEPTVEC-GLOVE	text	pair	matched1	0.6027	matched
+BIOCONCEPTVEC-GLOVE	text	pair	matched2	0.5958	matched
+BIOCONCEPTVEC-GLOVE	text	additive	standard	0.6879	standard
+BIOCONCEPTVEC-GLOVE	text	additive	transfer0	0.5081	transfer
+BIOCONCEPTVEC-GLOVE	text	additive	transfer1	0.5079	transfer
+BIOCONCEPTVEC-GLOVE	text	additive	transfer2	0.5065	transfer
+BIOCONCEPTVEC-GLOVE	text	additive	matched0	0.5067	matched
+BIOCONCEPTVEC-GLOVE	text	cosine	standard	0.6118	standard
+BIOCONCEPTVEC-GLOVE	text	cosine	transfer0	0.5829	transfer
+BIOCONCEPTVEC-GLOVE	text	cosine	transfer1	0.5846	transfer
+BIOCONCEPTVEC-GLOVE	text	cosine	transfer2	0.5827	transfer
+BIOCONCEPTVEC-GLOVE	text	cosine	matched0	0.5829	matched
+BIOCONCEPTVEC-GLOVE	text	cosine	matched1	0.5846	matched
+BIOCONCEPTVEC-GLOVE	text	cosine	matched2	0.5827	matched
+BIOCONCEPTVEC-FASTTEXT	text	pair	standard	0.7960	standard
+BIOCONCEPTVEC-FASTTEXT	text	pair	transfer0	0.6108	transfer
+BIOCONCEPTVEC-FASTTEXT	text	pair	transfer1	0.6073	transfer
+BIOCONCEPTVEC-FASTTEXT	text	pair	transfer2	0.6075	transfer
+BIOCONCEPTVEC-FASTTEXT	text	pair	matched0	0.7034	matched
+BIOCONCEPTVEC-FASTTEXT	text	pair	matched1	0.6998	matched
+BIOCONCEPTVEC-FASTTEXT	text	pair	matched2	0.6997	matched
+BIOCONCEPTVEC-FASTTEXT	text	additive	standard	0.7478	standard
+BIOCONCEPTVEC-FASTTEXT	text	additive	transfer0	0.5128	transfer
+BIOCONCEPTVEC-FASTTEXT	text	additive	transfer1	0.5102	transfer
+BIOCONCEPTVEC-FASTTEXT	text	additive	transfer2	0.5111	transfer
+BIOCONCEPTVEC-FASTTEXT	text	additive	matched0	0.5042	matched
+BIOCONCEPTVEC-FASTTEXT	text	cosine	standard	0.7173	standard
+BIOCONCEPTVEC-FASTTEXT	text	cosine	transfer0	0.6796	transfer
+BIOCONCEPTVEC-FASTTEXT	text	cosine	transfer1	0.6771	transfer
+BIOCONCEPTVEC-FASTTEXT	text	cosine	transfer2	0.6770	transfer
+BIOCONCEPTVEC-FASTTEXT	text	cosine	matched0	0.6796	matched
+BIOCONCEPTVEC-FASTTEXT	text	cosine	matched1	0.6771	matched
+BIOCONCEPTVEC-FASTTEXT	text	cosine	matched2	0.6770	matched
+FROGS-ARCHS4	expression (bulk)	pair	standard	0.5803	standard
+FROGS-ARCHS4	expression (bulk)	pair	transfer0	0.5210	transfer
+FROGS-ARCHS4	expression (bulk)	pair	transfer1	0.5205	transfer
+FROGS-ARCHS4	expression (bulk)	pair	transfer2	0.5198	transfer
+FROGS-ARCHS4	expression (bulk)	pair	matched0	0.5578	matched
+FROGS-ARCHS4	expression (bulk)	pair	matched1	0.5545	matched
+FROGS-ARCHS4	expression (bulk)	pair	matched2	0.5506	matched
+FROGS-ARCHS4	expression (bulk)	additive	standard	0.5800	standard
+FROGS-ARCHS4	expression (bulk)	additive	transfer0	0.5074	transfer
+FROGS-ARCHS4	expression (bulk)	additive	transfer1	0.5057	transfer
+FROGS-ARCHS4	expression (bulk)	additive	transfer2	0.5061	transfer
+FROGS-ARCHS4	expression (bulk)	additive	matched0	0.5032	matched
+FROGS-ARCHS4	expression (bulk)	cosine	standard	0.5574	standard
+FROGS-ARCHS4	expression (bulk)	cosine	transfer0	0.5596	transfer
+FROGS-ARCHS4	expression (bulk)	cosine	transfer1	0.5588	transfer
+FROGS-ARCHS4	expression (bulk)	cosine	transfer2	0.5530	transfer
+FROGS-ARCHS4	expression (bulk)	cosine	matched0	0.5596	matched
+FROGS-ARCHS4	expression (bulk)	cosine	matched1	0.5588	matched
+FROGS-ARCHS4	expression (bulk)	cosine	matched2	0.5530	matched
+GF-6L30M	expression (single cell)	pair	standard	0.6552	standard
+GF-6L30M	expression (single cell)	pair	transfer0	0.5353	transfer
+GF-6L30M	expression (single cell)	pair	transfer1	0.5306	transfer
+GF-6L30M	expression (single cell)	pair	transfer2	0.5313	transfer
+GF-6L30M	expression (single cell)	pair	matched0	0.5992	matched
+GF-6L30M	expression (single cell)	pair	matched1	0.5916	matched
+GF-6L30M	expression (single cell)	pair	matched2	0.5914	matched
+GF-6L30M	expression (single cell)	additive	standard	0.6527	standard
+GF-6L30M	expression (single cell)	additive	transfer0	0.5040	transfer
+GF-6L30M	expression (single cell)	additive	transfer1	0.5042	transfer
+GF-6L30M	expression (single cell)	additive	transfer2	0.5051	transfer
+GF-6L30M	expression (single cell)	additive	matched0	0.5034	matched
+GF-6L30M	expression (single cell)	cosine	standard	0.5665	standard
+GF-6L30M	expression (single cell)	cosine	transfer0	0.5716	transfer
+GF-6L30M	expression (single cell)	cosine	transfer1	0.5576	transfer
+GF-6L30M	expression (single cell)	cosine	transfer2	0.5658	transfer
+GF-6L30M	expression (single cell)	cosine	matched0	0.5716	matched
+GF-6L30M	expression (single cell)	cosine	matched1	0.5576	matched
+GF-6L30M	expression (single cell)	cosine	matched2	0.5658	matched
+GF-12L30M	expression (single cell)	pair	standard	0.6522	standard
+GF-12L30M	expression (single cell)	pair	transfer0	0.5237	transfer
+GF-12L30M	expression (single cell)	pair	transfer1	0.5240	transfer
+GF-12L30M	expression (single cell)	pair	transfer2	0.5239	transfer
+GF-12L30M	expression (single cell)	pair	matched0	0.5806	matched
+GF-12L30M	expression (single cell)	pair	matched1	0.5800	matched
+GF-12L30M	expression (single cell)	pair	matched2	0.5800	matched
+GF-12L30M	expression (single cell)	additive	standard	0.6650	standard
+GF-12L30M	expression (single cell)	additive	transfer0	0.5058	transfer
+GF-12L30M	expression (single cell)	additive	transfer1	0.5067	transfer
+GF-12L30M	expression (single cell)	additive	transfer2	0.5065	transfer
+GF-12L30M	expression (single cell)	additive	matched0	0.5070	matched
+GF-12L30M	expression (single cell)	cosine	standard	0.5671	standard
+GF-12L30M	expression (single cell)	cosine	transfer0	0.5719	transfer
+GF-12L30M	expression (single cell)	cosine	transfer1	0.5676	transfer
+GF-12L30M	expression (single cell)	cosine	transfer2	0.5696	transfer
+GF-12L30M	expression (single cell)	cosine	matched0	0.5719	matched
+GF-12L30M	expression (single cell)	cosine	matched1	0.5676	matched
+GF-12L30M	expression (single cell)	cosine	matched2	0.5696	matched
+GF-12L95M	expression (single cell)	pair	standard	0.6161	standard
+GF-12L95M	expression (single cell)	pair	transfer0	0.5173	transfer
+GF-12L95M	expression (single cell)	pair	transfer1	0.5179	transfer
+GF-12L95M	expression (single cell)	pair	transfer2	0.5177	transfer
+GF-12L95M	expression (single cell)	pair	matched0	0.5720	matched
+GF-12L95M	expression (single cell)	pair	matched1	0.5726	matched
+GF-12L95M	expression (single cell)	pair	matched2	0.5707	matched
+GF-12L95M	expression (single cell)	additive	standard	0.6231	standard
+GF-12L95M	expression (single cell)	additive	transfer0	0.5000	transfer
+GF-12L95M	expression (single cell)	additive	transfer1	0.5019	transfer
+GF-12L95M	expression (single cell)	additive	transfer2	0.5010	transfer
+GF-12L95M	expression (single cell)	additive	matched0	0.5044	matched
+GF-12L95M	expression (single cell)	cosine	standard	0.5650	standard
+GF-12L95M	expression (single cell)	cosine	transfer0	0.5641	transfer
+GF-12L95M	expression (single cell)	cosine	transfer1	0.5618	transfer
+GF-12L95M	expression (single cell)	cosine	transfer2	0.5687	transfer
+GF-12L95M	expression (single cell)	cosine	matched0	0.5641	matched
+GF-12L95M	expression (single cell)	cosine	matched1	0.5618	matched
+GF-12L95M	expression (single cell)	cosine	matched2	0.5687	matched
+GF-12L95MCANCER	expression (single cell)	pair	standard	0.6114	standard
+GF-12L95MCANCER	expression (single cell)	pair	transfer0	0.5165	transfer
+GF-12L95MCANCER	expression (single cell)	pair	transfer1	0.5152	transfer
+GF-12L95MCANCER	expression (single cell)	pair	transfer2	0.5142	transfer
+GF-12L95MCANCER	expression (single cell)	pair	matched0	0.5736	matched
+GF-12L95MCANCER	expression (single cell)	pair	matched1	0.5711	matched
+GF-12L95MCANCER	expression (single cell)	pair	matched2	0.5696	matched
+GF-12L95MCANCER	expression (single cell)	additive	standard	0.6126	standard
+GF-12L95MCANCER	expression (single cell)	additive	transfer0	0.5017	transfer
+GF-12L95MCANCER	expression (single cell)	additive	transfer1	0.5019	transfer
+GF-12L95MCANCER	expression (single cell)	additive	transfer2	0.5012	transfer
+GF-12L95MCANCER	expression (single cell)	additive	matched0	0.5071	matched
+GF-12L95MCANCER	expression (single cell)	cosine	standard	0.5642	standard
+GF-12L95MCANCER	expression (single cell)	cosine	transfer0	0.5705	transfer
+GF-12L95MCANCER	expression (single cell)	cosine	transfer1	0.5702	transfer
+GF-12L95MCANCER	expression (single cell)	cosine	transfer2	0.5755	transfer
+GF-12L95MCANCER	expression (single cell)	cosine	matched0	0.5705	matched
+GF-12L95MCANCER	expression (single cell)	cosine	matched1	0.5702	matched
+GF-12L95MCANCER	expression (single cell)	cosine	matched2	0.5755	matched
+GF-20L95M	expression (single cell)	pair	standard	0.6555	standard
+GF-20L95M	expression (single cell)	pair	transfer0	0.5303	transfer
+GF-20L95M	expression (single cell)	pair	transfer1	0.5314	transfer
+GF-20L95M	expression (single cell)	pair	transfer2	0.5295	transfer
+GF-20L95M	expression (single cell)	pair	matched0	0.5987	matched
+GF-20L95M	expression (single cell)	pair	matched1	0.5966	matched
+GF-20L95M	expression (single cell)	pair	matched2	0.5944	matched
+GF-20L95M	expression (single cell)	additive	standard	0.6445	standard
+GF-20L95M	expression (single cell)	additive	transfer0	0.5046	transfer
+GF-20L95M	expression (single cell)	additive	transfer1	0.5067	transfer
+GF-20L95M	expression (single cell)	additive	transfer2	0.5062	transfer
+GF-20L95M	expression (single cell)	additive	matched0	0.5044	matched
+GF-20L95M	expression (single cell)	cosine	standard	0.5719	standard
+GF-20L95M	expression (single cell)	cosine	transfer0	0.5772	transfer
+GF-20L95M	expression (single cell)	cosine	transfer1	0.5706	transfer
+GF-20L95M	expression (single cell)	cosine	transfer2	0.5742	transfer
+GF-20L95M	expression (single cell)	cosine	matched0	0.5772	matched
+GF-20L95M	expression (single cell)	cosine	matched1	0.5706	matched
+GF-20L95M	expression (single cell)	cosine	matched2	0.5742	matched
+PPI-RAW	ppi	pair	standard	0.6904	standard
+PPI-RAW	ppi	pair	transfer0	0.5329	transfer
+PPI-RAW	ppi	pair	transfer1	0.5338	transfer
+PPI-RAW	ppi	pair	transfer2	0.5323	transfer
+PPI-RAW	ppi	pair	matched0	0.6026	matched
+PPI-RAW	ppi	pair	matched1	0.6010	matched
+PPI-RAW	ppi	pair	matched2	0.6106	matched
+PPI-RAW	ppi	additive	standard	0.6874	standard
+PPI-RAW	ppi	additive	transfer0	0.5038	transfer
+PPI-RAW	ppi	additive	transfer1	0.5034	transfer
+PPI-RAW	ppi	additive	transfer2	0.5023	transfer
+PPI-RAW	ppi	additive	matched0	0.5039	matched
+PPI-RAW	ppi	cosine	standard	0.5456	standard
+PPI-RAW	ppi	cosine	transfer0	0.5973	transfer
+PPI-RAW	ppi	cosine	transfer1	0.5939	transfer
+PPI-RAW	ppi	cosine	transfer2	0.5984	transfer
+PPI-RAW	ppi	cosine	matched0	0.5973	matched
+PPI-RAW	ppi	cosine	matched1	0.5939	matched
+PPI-RAW	ppi	cosine	matched2	0.5984	matched
+QWEN3-SUMMARY	text	pair	standard	0.7973	standard
+QWEN3-SUMMARY	text	pair	transfer0	0.6363	transfer
+QWEN3-SUMMARY	text	pair	transfer1	0.6347	transfer
+QWEN3-SUMMARY	text	pair	transfer2	0.6352	transfer
+QWEN3-SUMMARY	text	pair	matched0	0.7348	matched
+QWEN3-SUMMARY	text	pair	matched1	0.7325	matched
+QWEN3-SUMMARY	text	pair	matched2	0.7360	matched
+QWEN3-SUMMARY	text	additive	standard	0.7515	standard
+QWEN3-SUMMARY	text	additive	transfer0	0.5105	transfer
+QWEN3-SUMMARY	text	additive	transfer1	0.5103	transfer
+QWEN3-SUMMARY	text	additive	transfer2	0.5097	transfer
+QWEN3-SUMMARY	text	additive	matched0	0.5042	matched
+QWEN3-SUMMARY	text	cosine	standard	0.7091	standard
+QWEN3-SUMMARY	text	cosine	transfer0	0.6991	transfer
+QWEN3-SUMMARY	text	cosine	transfer1	0.6993	transfer
+QWEN3-SUMMARY	text	cosine	transfer2	0.7034	transfer
+QWEN3-SUMMARY	text	cosine	matched0	0.6991	matched
+QWEN3-SUMMARY	text	cosine	matched1	0.6993	matched
+QWEN3-SUMMARY	text	cosine	matched2	0.7034	matched
+QWEN3-GENERIF	text	pair	standard	0.7897	standard
+QWEN3-GENERIF	text	pair	transfer0	0.5910	transfer
+QWEN3-GENERIF	text	pair	transfer1	0.5896	transfer
+QWEN3-GENERIF	text	pair	transfer2	0.5897	transfer
+QWEN3-GENERIF	text	pair	matched0	0.6859	matched
+QWEN3-GENERIF	text	pair	matched1	0.6862	matched
+QWEN3-GENERIF	text	pair	matched2	0.6842	matched
+QWEN3-GENERIF	text	additive	standard	0.7392	standard
+QWEN3-GENERIF	text	additive	transfer0	0.5124	transfer
+QWEN3-GENERIF	text	additive	transfer1	0.5102	transfer
+QWEN3-GENERIF	text	additive	transfer2	0.5117	transfer
+QWEN3-GENERIF	text	additive	matched0	0.5042	matched
+QWEN3-GENERIF	text	cosine	standard	0.6773	standard
+QWEN3-GENERIF	text	cosine	transfer0	0.6556	transfer
+QWEN3-GENERIF	text	cosine	transfer1	0.6540	transfer
+QWEN3-GENERIF	text	cosine	transfer2	0.6536	transfer
+QWEN3-GENERIF	text	cosine	matched0	0.6556	matched
+QWEN3-GENERIF	text	cosine	matched1	0.6540	matched
+QWEN3-GENERIF	text	cosine	matched2	0.6536	matched
+ESMC-600M	sequence	pair	standard	0.7241	standard
+ESMC-600M	sequence	pair	transfer0	0.5551	transfer
+ESMC-600M	sequence	pair	transfer1	0.5543	transfer
+ESMC-600M	sequence	pair	transfer2	0.5566	transfer
+ESMC-600M	sequence	pair	matched0	0.6442	matched
+ESMC-600M	sequence	pair	matched1	0.6437	matched
+ESMC-600M	sequence	pair	matched2	0.6454	matched
+ESMC-600M	sequence	additive	standard	0.7222	standard
+ESMC-600M	sequence	additive	transfer0	0.5106	transfer
+ESMC-600M	sequence	additive	transfer1	0.5093	transfer
+ESMC-600M	sequence	additive	transfer2	0.5098	transfer
+ESMC-600M	sequence	additive	matched0	0.5080	matched
+ESMC-600M	sequence	cosine	standard	0.6226	standard
+ESMC-600M	sequence	cosine	transfer0	0.6428	transfer
+ESMC-600M	sequence	cosine	transfer1	0.6403	transfer
+ESMC-600M	sequence	cosine	transfer2	0.6430	transfer
+ESMC-600M	sequence	cosine	matched0	0.6428	matched
+ESMC-600M	sequence	cosine	matched1	0.6403	matched
+ESMC-600M	sequence	cosine	matched2	0.6430	matched
+GF-V2-104M	expression (single cell)	pair	standard	0.6422	standard
+GF-V2-104M	expression (single cell)	pair	transfer0	0.5261	transfer
+GF-V2-104M	expression (single cell)	pair	transfer1	0.5256	transfer
+GF-V2-104M	expression (single cell)	pair	transfer2	0.5279	transfer
+GF-V2-104M	expression (single cell)	pair	matched0	0.5944	matched
+GF-V2-104M	expression (single cell)	pair	matched1	0.5943	matched
+GF-V2-104M	expression (single cell)	pair	matched2	0.5951	matched
+GF-V2-104M	expression (single cell)	additive	standard	0.6433	standard
+GF-V2-104M	expression (single cell)	additive	transfer0	0.5059	transfer
+GF-V2-104M	expression (single cell)	additive	transfer1	0.5059	transfer
+GF-V2-104M	expression (single cell)	additive	transfer2	0.5072	transfer
+GF-V2-104M	expression (single cell)	additive	matched0	0.5068	matched
+GF-V2-104M	expression (single cell)	cosine	standard	0.5841	standard
+GF-V2-104M	expression (single cell)	cosine	transfer0	0.5856	transfer
+GF-V2-104M	expression (single cell)	cosine	transfer1	0.5857	transfer
+GF-V2-104M	expression (single cell)	cosine	transfer2	0.5851	transfer
+GF-V2-104M	expression (single cell)	cosine	matched0	0.5856	matched
+GF-V2-104M	expression (single cell)	cosine	matched1	0.5857	matched
+GF-V2-104M	expression (single cell)	cosine	matched2	0.5851	matched
+GF-V2-316M	expression (single cell)	pair	standard	0.6600	standard
+GF-V2-316M	expression (single cell)	pair	transfer0	0.5308	transfer
+GF-V2-316M	expression (single cell)	pair	transfer1	0.5278	transfer
+GF-V2-316M	expression (single cell)	pair	transfer2	0.5299	transfer
+GF-V2-316M	expression (single cell)	pair	matched0	0.6045	matched
+GF-V2-316M	expression (single cell)	pair	matched1	0.5976	matched
+GF-V2-316M	expression (single cell)	pair	matched2	0.5969	matched
+GF-V2-316M	expression (single cell)	additive	standard	0.6612	standard
+GF-V2-316M	expression (single cell)	additive	transfer0	0.5043	transfer
+GF-V2-316M	expression (single cell)	additive	transfer1	0.5038	transfer
+GF-V2-316M	expression (single cell)	additive	transfer2	0.5061	transfer
+GF-V2-316M	expression (single cell)	additive	matched0	0.5055	matched
+GF-V2-316M	expression (single cell)	cosine	standard	0.5851	standard
+GF-V2-316M	expression (single cell)	cosine	transfer0	0.5895	transfer
+GF-V2-316M	expression (single cell)	cosine	transfer1	0.5874	transfer
+GF-V2-316M	expression (single cell)	cosine	transfer2	0.5871	transfer
+GF-V2-316M	expression (single cell)	cosine	matched0	0.5895	matched
+GF-V2-316M	expression (single cell)	cosine	matched1	0.5874	matched
+GF-V2-316M	expression (single cell)	cosine	matched2	0.5871	matched

@@ -1,0 +1,132 @@
+model	family	probe	matched	standard	transfer
+AAC	sequence	additive	0.5059	0.6035	0.5028
+AAC	sequence	cosine	0.5947	0.5790	0.5947
+AAC	sequence	pair	0.6011	0.6202	0.5460
+ALBERT	sequence	additive	0.5095	0.7345	0.5082
+ALBERT	sequence	cosine	0.6114	0.5992	0.6114
+ALBERT	sequence	pair	0.6368	0.7227	0.5469
+APAAC	sequence	additive	0.4990	0.6332	0.4989
+APAAC	sequence	cosine	0.5740	0.5723	0.5740
+APAAC	sequence	pair	0.5812	0.6437	0.5216
+BERT-BFD	sequence	additive	0.5046	0.7001	0.5076
+BERT-BFD	sequence	cosine	0.6369	0.6209	0.6369
+BERT-BFD	sequence	pair	0.6480	0.6923	0.5516
+BERT-PFAM	sequence	additive	0.5035	0.6934	0.5070
+BERT-PFAM	sequence	cosine	0.6260	0.6150	0.6260
+BERT-PFAM	sequence	pair	0.6282	0.6821	0.5425
+BIOCONCEPTVEC-CBOW	text	additive	0.5041	0.7347	0.5065
+BIOCONCEPTVEC-CBOW	text	cosine	0.6524	0.6917	0.6524
+BIOCONCEPTVEC-CBOW	text	pair	0.6811	0.7832	0.5873
+BIOCONCEPTVEC-FASTTEXT	text	additive	0.5042	0.7478	0.5113
+BIOCONCEPTVEC-FASTTEXT	text	cosine	0.6779	0.7173	0.6779
+BIOCONCEPTVEC-FASTTEXT	text	pair	0.7010	0.7960	0.6085
+BIOCONCEPTVEC-GLOVE	text	additive	0.5067	0.6879	0.5075
+BIOCONCEPTVEC-GLOVE	text	cosine	0.5834	0.6118	0.5834
+BIOCONCEPTVEC-GLOVE	text	pair	0.5991	0.7063	0.5338
+BIOCONCEPTVEC-SKIP-GRAM	text	additive	0.5018	0.7448	0.5124
+BIOCONCEPTVEC-SKIP-GRAM	text	cosine	0.6821	0.7171	0.6821
+BIOCONCEPTVEC-SKIP-GRAM	text	pair	0.7049	0.8028	0.6088
+BLAST	sequence	additive	0.5080	0.6738	0.4957
+BLAST	sequence	cosine	0.5483	0.4528	0.5483
+BLAST	sequence	pair	0.5554	0.6872	0.5089
+CPC-PROT	sequence	additive	0.5056	0.5921	0.5073
+CPC-PROT	sequence	cosine	0.6129	0.5931	0.6129
+CPC-PROT	sequence	pair	0.6194	0.6096	0.5475
+ESM2	sequence	additive	0.5068	0.7367	0.5064
+ESM2	sequence	cosine	0.6313	0.6121	0.6313
+ESM2	sequence	pair	0.6620	0.7404	0.5616
+ESMB1	sequence	additive	0.5066	0.7223	0.5126
+ESMB1	sequence	cosine	0.6420	0.6226	0.6420
+ESMB1	sequence	pair	0.6597	0.7236	0.5644
+ESMC-600M	sequence	additive	0.5080	0.7222	0.5099
+ESMC-600M	sequence	cosine	0.6420	0.6226	0.6420
+ESMC-600M	sequence	pair	0.6444	0.7241	0.5553
+FROGS-ARCHS4	expression (bulk)	additive	0.5032	0.5800	0.5064
+FROGS-ARCHS4	expression (bulk)	cosine	0.5571	0.5574	0.5571
+FROGS-ARCHS4	expression (bulk)	pair	0.5543	0.5803	0.5204
+GENE2VEC	expression (bulk)	additive	0.5057	0.6508	0.5052
+GENE2VEC	expression (bulk)	cosine	0.5863	0.5732	0.5863
+GENE2VEC	expression (bulk)	pair	0.5998	0.6549	0.5312
+GENEPT-ADA	text	additive	0.5052	0.7593	0.5112
+GENEPT-ADA	text	cosine	0.6938	0.6959	0.6938
+GENEPT-ADA	text	pair	0.7130	0.7902	0.6109
+GENEPT-MODEL3	text	additive	0.5036	0.7731	0.5076
+GENEPT-MODEL3	text	cosine	0.7085	0.7144	0.7085
+GENEPT-MODEL3	text	pair	0.7290	0.8066	0.6195
+GF-12L30M	expression (single cell)	additive	0.5070	0.6650	0.5063
+GF-12L30M	expression (single cell)	cosine	0.5697	0.5671	0.5697
+GF-12L30M	expression (single cell)	pair	0.5802	0.6522	0.5239
+GF-12L95M	expression (single cell)	additive	0.5044	0.6231	0.5010
+GF-12L95M	expression (single cell)	cosine	0.5649	0.5650	0.5649
+GF-12L95M	expression (single cell)	pair	0.5717	0.6161	0.5176
+GF-12L95MCANCER	expression (single cell)	additive	0.5071	0.6126	0.5016
+GF-12L95MCANCER	expression (single cell)	cosine	0.5721	0.5642	0.5721
+GF-12L95MCANCER	expression (single cell)	pair	0.5714	0.6114	0.5153
+GF-20L95M	expression (single cell)	additive	0.5044	0.6445	0.5058
+GF-20L95M	expression (single cell)	cosine	0.5740	0.5719	0.5740
+GF-20L95M	expression (single cell)	pair	0.5966	0.6555	0.5304
+GF-6L30M	expression (single cell)	additive	0.5034	0.6527	0.5044
+GF-6L30M	expression (single cell)	cosine	0.5650	0.5665	0.5650
+GF-6L30M	expression (single cell)	pair	0.5941	0.6552	0.5324
+GF-V2-104M	expression (single cell)	additive	0.5068	0.6433	0.5063
+GF-V2-104M	expression (single cell)	cosine	0.5855	0.5841	0.5855
+GF-V2-104M	expression (single cell)	pair	0.5946	0.6422	0.5266
+GF-V2-316M	expression (single cell)	additive	0.5055	0.6612	0.5047
+GF-V2-316M	expression (single cell)	cosine	0.5880	0.5851	0.5880
+GF-V2-316M	expression (single cell)	pair	0.5997	0.6600	0.5295
+HMMER	sequence	additive	0.5028	0.7153	0.5034
+HMMER	sequence	cosine	0.5796	0.4704	0.5796
+HMMER	sequence	pair	0.5871	0.7230	0.5318
+KSEP	sequence	additive	0.5052	0.6915	0.5026
+KSEP	sequence	cosine	0.5671	0.5878	0.5671
+KSEP	sequence	pair	0.6152	0.6860	0.5263
+LEARNED-VEC	sequence	additive	0.5066	0.6320	0.5069
+LEARNED-VEC	sequence	cosine	0.5965	0.5764	0.5965
+LEARNED-VEC	sequence	pair	0.6071	0.6468	0.5532
+MASHUP	ppi	additive	0.5077	0.6843	0.5080
+MASHUP	ppi	cosine	0.5554	0.5468	0.5554
+MASHUP	ppi	pair	0.5943	0.6953	0.5318
+MUT2VEC	mixed	additive	0.5077	0.7318	0.5111
+MUT2VEC	mixed	cosine	0.5976	0.6037	0.5976
+MUT2VEC	mixed	pair	0.6273	0.7194	0.5479
+NODE2VEC	ppi	additive	0.5039	0.7258	0.5087
+NODE2VEC	ppi	cosine	0.6309	0.6208	0.6309
+NODE2VEC	ppi	pair	0.6399	0.7424	0.5620
+OCCURRENCE (test set)	baseline	baseline	0.5369	0.9045	
+PFAM	sequence	additive	0.5041	0.6200	0.4956
+PFAM	sequence	cosine	0.5398	0.5502	0.5398
+PFAM	sequence	pair	0.5470	0.6409	0.5074
+POPULARITY (gene2pubmed)	baseline	baseline	0.5066	0.6998	
+PPI-RAW	ppi	additive	0.5039	0.6874	0.5032
+PPI-RAW	ppi	cosine	0.5965	0.5456	0.5965
+PPI-RAW	ppi	pair	0.6048	0.6904	0.5330
+PROTVEC	sequence	additive	0.5021	0.6333	0.5028
+PROTVEC	sequence	cosine	0.5630	0.5819	0.5630
+PROTVEC	sequence	pair	0.6078	0.6639	0.5469
+QWEN3-GENERIF	text	additive	0.5042	0.7392	0.5115
+QWEN3-GENERIF	text	cosine	0.6544	0.6773	0.6544
+QWEN3-GENERIF	text	pair	0.6854	0.7897	0.5901
+QWEN3-SUMMARY	text	additive	0.5042	0.7515	0.5102
+QWEN3-SUMMARY	text	cosine	0.7006	0.7091	0.7006
+QWEN3-SUMMARY	text	pair	0.7344	0.7973	0.6354
+SCGPT-HUMAN	expression (single cell)	additive	0.5041	0.6560	0.5053
+SCGPT-HUMAN	expression (single cell)	cosine	0.5676	0.5812	0.5676
+SCGPT-HUMAN	expression (single cell)	pair	0.5928	0.6439	0.5270
+SCGPT-PANCANCER	expression (single cell)	additive	0.5011	0.6584	0.5072
+SCGPT-PANCANCER	expression (single cell)	cosine	0.5660	0.5642	0.5660
+SCGPT-PANCANCER	expression (single cell)	pair	0.5728	0.6344	0.5215
+SEQVEC	sequence	additive	0.5072	0.7062	0.5097
+SEQVEC	sequence	cosine	0.6239	0.6059	0.6239
+SEQVEC	sequence	pair	0.6496	0.7102	0.5592
+T5	sequence	additive	0.5065	0.7389	0.5126
+T5	sequence	cosine	0.6414	0.6279	0.6414
+T5	sequence	pair	0.6629	0.7508	0.5653
+TCGA-EMBEDDING	expression (bulk)	additive	0.5022	0.6524	0.5034
+TCGA-EMBEDDING	expression (bulk)	cosine	0.5854	0.5603	0.5854
+TCGA-EMBEDDING	expression (bulk)	pair	0.5924	0.6671	0.5333
+UNIREP	sequence	additive	0.5090	0.6971	0.5085
+UNIREP	sequence	cosine	0.6176	0.6084	0.6176
+UNIREP	sequence	pair	0.6445	0.7047	0.5478
+XLNET	sequence	additive	0.5087	0.7209	0.5094
+XLNET	sequence	cosine	0.6065	0.5922	0.6065
+XLNET	sequence	pair	0.6380	0.7216	0.5490

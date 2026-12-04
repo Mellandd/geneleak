@@ -1,0 +1,7 @@
+go_id	name	n_pos	n_new	n_new_post	n_circular_only
+GO:0004857	enzyme inhibitor activity	161	32	5	0
+GO:0140098	catalytic activity, acting on RNA	171	14	5	0
+GO:0030674	protein-macromolecule adaptor activity	387	161	16	24
+GO:0044877	protein-containing complex binding	463	19	5	99
+GO:0022857	transmembrane transporter activity	533	13	5	0
+GO:0098772	molecular function regulator activity	873	167	9	7

@@ -1,0 +1,3 @@
+probe	tau	tau_matched_mean	tau_matched_seeds	tau_lo	tau_hi	noise_median	noise_q05	p_noise	n_boot	null_median	null_q05	p_pairs	n_pairs	above_chance	two_median	two_q05	p_two	tau_between_seeds_min
+pair	0.661	0.670	0.661,0.672,0.677	0.526	0.703	0.872	0.803	0.002	1000	0.819	0.747	0.006	500	1.000	0.794	0.721	0.008	0.936
+cosine	0.748	0.748	0.748,0.763,0.734	0.546	0.772	0.866	0.807	0.005	1000	0.810	0.732	0.090	500	1.000	0.821	0.750	0.047	0.938

@@ -1,0 +1,2 @@
+n_terms	n_models	tau	tau_lo	tau_hi	noise_median	noise_q05	p_noise	two_median	two_q05	p_two	pairs_median	p_pairs
+19	38	0.6899	0.4395	0.7212	0.8521	0.7752	0.0015	0.7297	0.5789	0.3128	0.7041	0.4486

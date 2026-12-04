@@ -1,0 +1,29 @@
+go_id	name	n_pos	n_new	n_new_post	n_circular_only
+GO:0015078	proton transmembrane transporter activity	46	22	5	0
+GO:0005319	lipid carrier activity	49	12	6	0
+GO:0035591	signaling adaptor activity	56	30	5	6
+GO:0140101	catalytic activity, acting on a tRNA	91	18	5	0
+GO:0140104	molecular carrier activity	122	58	10	0
+GO:0061630	ubiquitin protein ligase activity	132	27	6	0
+GO:0004857	enzyme inhibitor activity	161	39	7	0
+GO:0005543	phospholipid binding	168	20	6	2
+GO:0005198	structural molecule activity	171	32	8	2
+GO:0030554	adenyl nucleotide binding	182	10	6	0
+GO:0017111	ribonucleoside triphosphate phosphatase activity	207	54	5	0
+GO:0046914	transition metal ion binding	216	17	6	0
+GO:0046873	metal ion transmembrane transporter activity	225	17	5	0
+GO:0140640	catalytic activity, acting on a nucleic acid	282	31	9	0
+GO:0016746	acyltransferase activity	334	28	7	0
+GO:0097367	carbohydrate derivative binding	334	19	8	5
+GO:0030674	protein-macromolecule adaptor activity	387	282	58	24
+GO:0042803	protein homodimerization activity	402	39	6	144
+GO:0140677	molecular function activator activity	457	145	6	4
+GO:0044877	protein-containing complex binding	463	47	9	99
+GO:0043168	anion binding	472	30	9	2
+GO:0030234	enzyme regulator activity	492	107	10	1
+GO:0022857	transmembrane transporter activity	533	29	9	0
+GO:0140110	transcription regulator activity	572	41	5	0
+GO:0003723	RNA binding	817	13	7	3
+GO:0003677	DNA binding	835	16	8	0
+GO:0016787	hydrolase activity	933	81	10	0
+GO:0019899	enzyme binding	1000	50	6	813

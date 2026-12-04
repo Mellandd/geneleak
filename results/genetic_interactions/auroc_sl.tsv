@@ -1,0 +1,699 @@
+task	model	family	probe	setting	kind	auroc
+sl	AAC	sequence	additive	matched0	matched	0.4928
+sl	AAC	sequence	additive	standard	standard	0.5861
+sl	AAC	sequence	additive	temporal	temporal	0.4152
+sl	AAC	sequence	cosine	matched0	matched	0.5102
+sl	AAC	sequence	cosine	matched1	matched	0.4766
+sl	AAC	sequence	cosine	matched2	matched	0.5079
+sl	AAC	sequence	cosine	standard	standard	0.5144
+sl	AAC	sequence	cosine	temporal	temporal	0.5536
+sl	AAC	sequence	pair	matched0	matched	0.5602
+sl	AAC	sequence	pair	matched1	matched	0.5225
+sl	AAC	sequence	pair	matched2	matched	0.5724
+sl	AAC	sequence	pair	standard	standard	0.6439
+sl	AAC	sequence	pair	temporal	temporal	0.6886
+sl	AAC	sequence	svc	matched0	matched	0.5272
+sl	AAC	sequence	svc	standard	standard	0.6957
+sl	AAC	sequence	svc	temporal	temporal	0.5368
+sl	ALBERT	sequence	additive	matched0	matched	0.5248
+sl	ALBERT	sequence	additive	standard	standard	0.7242
+sl	ALBERT	sequence	additive	temporal	temporal	0.7221
+sl	ALBERT	sequence	cosine	matched0	matched	0.5233
+sl	ALBERT	sequence	cosine	matched1	matched	0.4730
+sl	ALBERT	sequence	cosine	matched2	matched	0.4621
+sl	ALBERT	sequence	cosine	standard	standard	0.5278
+sl	ALBERT	sequence	cosine	temporal	temporal	0.4570
+sl	ALBERT	sequence	pair	matched0	matched	0.5913
+sl	ALBERT	sequence	pair	matched1	matched	0.5647
+sl	ALBERT	sequence	pair	matched2	matched	0.5326
+sl	ALBERT	sequence	pair	standard	standard	0.7843
+sl	ALBERT	sequence	pair	temporal	temporal	0.7015
+sl	ALBERT	sequence	svc	matched0	matched	0.5216
+sl	ALBERT	sequence	svc	standard	standard	0.8554
+sl	ALBERT	sequence	svc	temporal	temporal	0.4727
+sl	APAAC	sequence	additive	matched0	matched	0.5566
+sl	APAAC	sequence	additive	standard	standard	0.7392
+sl	APAAC	sequence	additive	temporal	temporal	0.7489
+sl	APAAC	sequence	cosine	matched0	matched	0.5309
+sl	APAAC	sequence	cosine	matched1	matched	0.5325
+sl	APAAC	sequence	cosine	matched2	matched	0.5020
+sl	APAAC	sequence	cosine	standard	standard	0.5263
+sl	APAAC	sequence	cosine	temporal	temporal	0.5658
+sl	APAAC	sequence	pair	matched0	matched	0.4893
+sl	APAAC	sequence	pair	matched1	matched	0.5170
+sl	APAAC	sequence	pair	matched2	matched	0.5017
+sl	APAAC	sequence	pair	standard	standard	0.6749
+sl	APAAC	sequence	pair	temporal	temporal	0.6060
+sl	APAAC	sequence	svc	matched0	matched	0.5325
+sl	APAAC	sequence	svc	standard	standard	0.4521
+sl	APAAC	sequence	svc	temporal	temporal	0.5765
+sl	BERT-BFD	sequence	additive	matched0	matched	0.5102
+sl	BERT-BFD	sequence	additive	standard	standard	0.7786
+sl	BERT-BFD	sequence	additive	temporal	temporal	0.7238
+sl	BERT-BFD	sequence	cosine	matched0	matched	0.5312
+sl	BERT-BFD	sequence	cosine	matched1	matched	0.4629
+sl	BERT-BFD	sequence	cosine	matched2	matched	0.4980
+sl	BERT-BFD	sequence	cosine	standard	standard	0.5467
+sl	BERT-BFD	sequence	cosine	temporal	temporal	0.5312
+sl	BERT-BFD	sequence	pair	matched0	matched	0.5471
+sl	BERT-BFD	sequence	pair	matched1	matched	0.5793
+sl	BERT-BFD	sequence	pair	matched2	matched	0.5760
+sl	BERT-BFD	sequence	pair	standard	standard	0.7423
+sl	BERT-BFD	sequence	pair	temporal	temporal	0.5664
+sl	BERT-BFD	sequence	svc	matched0	matched	0.5459
+sl	BERT-BFD	sequence	svc	standard	standard	0.7803
+sl	BERT-BFD	sequence	svc	temporal	temporal	0.4464
+sl	BERT-PFAM	sequence	additive	matched0	matched	0.5466
+sl	BERT-PFAM	sequence	additive	standard	standard	0.6202
+sl	BERT-PFAM	sequence	additive	temporal	temporal	0.4347
+sl	BERT-PFAM	sequence	cosine	matched0	matched	0.4921
+sl	BERT-PFAM	sequence	cosine	matched1	matched	0.4519
+sl	BERT-PFAM	sequence	cosine	matched2	matched	0.4664
+sl	BERT-PFAM	sequence	cosine	standard	standard	0.5002
+sl	BERT-PFAM	sequence	cosine	temporal	temporal	0.5106
+sl	BERT-PFAM	sequence	pair	matched0	matched	0.5521
+sl	BERT-PFAM	sequence	pair	matched1	matched	0.5233
+sl	BERT-PFAM	sequence	pair	matched2	matched	0.4970
+sl	BERT-PFAM	sequence	pair	standard	standard	0.6886
+sl	BERT-PFAM	sequence	pair	temporal	temporal	0.4576
+sl	BERT-PFAM	sequence	svc	matched0	matched	0.5482
+sl	BERT-PFAM	sequence	svc	standard	standard	0.6876
+sl	BERT-PFAM	sequence	svc	temporal	temporal	0.4682
+sl	BIOCONCEPTVEC-CBOW	text	additive	matched0	matched	0.5437
+sl	BIOCONCEPTVEC-CBOW	text	additive	standard	standard	0.7089
+sl	BIOCONCEPTVEC-CBOW	text	additive	temporal	temporal	0.6858
+sl	BIOCONCEPTVEC-CBOW	text	cosine	matched0	matched	0.5701
+sl	BIOCONCEPTVEC-CBOW	text	cosine	matched1	matched	0.5573
+sl	BIOCONCEPTVEC-CBOW	text	cosine	matched2	matched	0.5563
+sl	BIOCONCEPTVEC-CBOW	text	cosine	standard	standard	0.5993
+sl	BIOCONCEPTVEC-CBOW	text	cosine	temporal	temporal	0.5067
+sl	BIOCONCEPTVEC-CBOW	text	pair	matched0	matched	0.5457
+sl	BIOCONCEPTVEC-CBOW	text	pair	matched1	matched	0.6112
+sl	BIOCONCEPTVEC-CBOW	text	pair	matched2	matched	0.5670
+sl	BIOCONCEPTVEC-CBOW	text	pair	standard	standard	0.7003
+sl	BIOCONCEPTVEC-CBOW	text	pair	temporal	temporal	0.2946
+sl	BIOCONCEPTVEC-CBOW	text	svc	matched0	matched	0.6540
+sl	BIOCONCEPTVEC-CBOW	text	svc	standard	standard	0.7761
+sl	BIOCONCEPTVEC-CBOW	text	svc	temporal	temporal	0.4029
+sl	BIOCONCEPTVEC-FASTTEXT	text	additive	matched0	matched	0.5350
+sl	BIOCONCEPTVEC-FASTTEXT	text	additive	standard	standard	0.7920
+sl	BIOCONCEPTVEC-FASTTEXT	text	additive	temporal	temporal	0.4927
+sl	BIOCONCEPTVEC-FASTTEXT	text	cosine	matched0	matched	0.5623
+sl	BIOCONCEPTVEC-FASTTEXT	text	cosine	matched1	matched	0.5475
+sl	BIOCONCEPTVEC-FASTTEXT	text	cosine	matched2	matched	0.5519
+sl	BIOCONCEPTVEC-FASTTEXT	text	cosine	standard	standard	0.6128
+sl	BIOCONCEPTVEC-FASTTEXT	text	cosine	temporal	temporal	0.4554
+sl	BIOCONCEPTVEC-FASTTEXT	text	pair	matched0	matched	0.4998
+sl	BIOCONCEPTVEC-FASTTEXT	text	pair	matched1	matched	0.4803
+sl	BIOCONCEPTVEC-FASTTEXT	text	pair	matched2	matched	0.5643
+sl	BIOCONCEPTVEC-FASTTEXT	text	pair	standard	standard	0.7991
+sl	BIOCONCEPTVEC-FASTTEXT	text	pair	temporal	temporal	0.4554
+sl	BIOCONCEPTVEC-FASTTEXT	text	svc	matched0	matched	0.5731
+sl	BIOCONCEPTVEC-FASTTEXT	text	svc	standard	standard	0.8567
+sl	BIOCONCEPTVEC-FASTTEXT	text	svc	temporal	temporal	0.3454
+sl	BIOCONCEPTVEC-GLOVE	text	additive	matched0	matched	0.5392
+sl	BIOCONCEPTVEC-GLOVE	text	additive	standard	standard	0.7161
+sl	BIOCONCEPTVEC-GLOVE	text	additive	temporal	temporal	0.7003
+sl	BIOCONCEPTVEC-GLOVE	text	cosine	matched0	matched	0.5604
+sl	BIOCONCEPTVEC-GLOVE	text	cosine	matched1	matched	0.5550
+sl	BIOCONCEPTVEC-GLOVE	text	cosine	matched2	matched	0.5296
+sl	BIOCONCEPTVEC-GLOVE	text	cosine	standard	standard	0.5632
+sl	BIOCONCEPTVEC-GLOVE	text	cosine	temporal	temporal	0.6071
+sl	BIOCONCEPTVEC-GLOVE	text	pair	matched0	matched	0.6185
+sl	BIOCONCEPTVEC-GLOVE	text	pair	matched1	matched	0.5704
+sl	BIOCONCEPTVEC-GLOVE	text	pair	matched2	matched	0.5070
+sl	BIOCONCEPTVEC-GLOVE	text	pair	standard	standard	0.6697
+sl	BIOCONCEPTVEC-GLOVE	text	pair	temporal	temporal	0.6323
+sl	BIOCONCEPTVEC-GLOVE	text	svc	matched0	matched	0.5862
+sl	BIOCONCEPTVEC-GLOVE	text	svc	standard	standard	0.7543
+sl	BIOCONCEPTVEC-GLOVE	text	svc	temporal	temporal	0.5619
+sl	BIOCONCEPTVEC-SKIP-GRAM	text	additive	matched0	matched	0.5688
+sl	BIOCONCEPTVEC-SKIP-GRAM	text	additive	standard	standard	0.8250
+sl	BIOCONCEPTVEC-SKIP-GRAM	text	additive	temporal	temporal	0.5603
+sl	BIOCONCEPTVEC-SKIP-GRAM	text	cosine	matched0	matched	0.5463
+sl	BIOCONCEPTVEC-SKIP-GRAM	text	cosine	matched1	matched	0.5339
+sl	BIOCONCEPTVEC-SKIP-GRAM	text	cosine	matched2	matched	0.5210
+sl	BIOCONCEPTVEC-SKIP-GRAM	text	cosine	standard	standard	0.6182
+sl	BIOCONCEPTVEC-SKIP-GRAM	text	cosine	temporal	temporal	0.4866
+sl	BIOCONCEPTVEC-SKIP-GRAM	text	pair	matched0	matched	0.5200
+sl	BIOCONCEPTVEC-SKIP-GRAM	text	pair	matched1	matched	0.5779
+sl	BIOCONCEPTVEC-SKIP-GRAM	text	pair	matched2	matched	0.5359
+sl	BIOCONCEPTVEC-SKIP-GRAM	text	pair	standard	standard	0.8145
+sl	BIOCONCEPTVEC-SKIP-GRAM	text	pair	temporal	temporal	0.5318
+sl	BIOCONCEPTVEC-SKIP-GRAM	text	svc	matched0	matched	0.6665
+sl	BIOCONCEPTVEC-SKIP-GRAM	text	svc	standard	standard	0.8709
+sl	BIOCONCEPTVEC-SKIP-GRAM	text	svc	temporal	temporal	0.4079
+sl	BLAST	sequence	additive	matched0	matched	0.4393
+sl	BLAST	sequence	additive	standard	standard	0.5878
+sl	BLAST	sequence	additive	temporal	temporal	0.4587
+sl	BLAST	sequence	cosine	matched0	matched	0.3343
+sl	BLAST	sequence	cosine	matched1	matched	0.3475
+sl	BLAST	sequence	cosine	matched2	matched	0.3668
+sl	BLAST	sequence	cosine	standard	standard	0.3067
+sl	BLAST	sequence	cosine	temporal	temporal	0.6261
+sl	BLAST	sequence	pair	matched0	matched	0.4524
+sl	BLAST	sequence	pair	matched1	matched	0.4443
+sl	BLAST	sequence	pair	matched2	matched	0.3882
+sl	BLAST	sequence	pair	standard	standard	0.6144
+sl	BLAST	sequence	pair	temporal	temporal	0.5195
+sl	BLAST	sequence	svc	matched0	matched	0.5461
+sl	BLAST	sequence	svc	standard	standard	0.7336
+sl	BLAST	sequence	svc	temporal	temporal	0.5511
+sl	CPC-PROT	sequence	additive	matched0	matched	0.4439
+sl	CPC-PROT	sequence	additive	standard	standard	0.5889
+sl	CPC-PROT	sequence	additive	temporal	temporal	0.6362
+sl	CPC-PROT	sequence	cosine	matched0	matched	0.5025
+sl	CPC-PROT	sequence	cosine	matched1	matched	0.5048
+sl	CPC-PROT	sequence	cosine	matched2	matched	0.5038
+sl	CPC-PROT	sequence	cosine	standard	standard	0.5345
+sl	CPC-PROT	sequence	cosine	temporal	temporal	0.5631
+sl	CPC-PROT	sequence	pair	matched0	matched	0.4636
+sl	CPC-PROT	sequence	pair	matched1	matched	0.5128
+sl	CPC-PROT	sequence	pair	matched2	matched	0.4971
+sl	CPC-PROT	sequence	pair	standard	standard	0.5988
+sl	CPC-PROT	sequence	pair	temporal	temporal	0.5497
+sl	CPC-PROT	sequence	svc	matched0	matched	0.5505
+sl	CPC-PROT	sequence	svc	standard	standard	0.7293
+sl	CPC-PROT	sequence	svc	temporal	temporal	0.5179
+sl	ESM2	sequence	additive	matched0	matched	0.5042
+sl	ESM2	sequence	additive	standard	standard	0.8193
+sl	ESM2	sequence	additive	temporal	temporal	0.5195
+sl	ESM2	sequence	cosine	matched0	matched	0.5315
+sl	ESM2	sequence	cosine	matched1	matched	0.4965
+sl	ESM2	sequence	cosine	matched2	matched	0.5087
+sl	ESM2	sequence	cosine	standard	standard	0.5689
+sl	ESM2	sequence	cosine	temporal	temporal	0.5379
+sl	ESM2	sequence	pair	matched0	matched	0.4887
+sl	ESM2	sequence	pair	matched1	matched	0.4997
+sl	ESM2	sequence	pair	matched2	matched	0.4988
+sl	ESM2	sequence	pair	standard	standard	0.7640
+sl	ESM2	sequence	pair	temporal	temporal	0.5402
+sl	ESM2	sequence	svc	matched0	matched	0.5526
+sl	ESM2	sequence	svc	standard	standard	0.8181
+sl	ESM2	sequence	svc	temporal	temporal	0.5368
+sl	ESMB1	sequence	additive	matched0	matched	0.5656
+sl	ESMB1	sequence	additive	standard	standard	0.8053
+sl	ESMB1	sequence	additive	temporal	temporal	0.6323
+sl	ESMB1	sequence	cosine	matched0	matched	0.4958
+sl	ESMB1	sequence	cosine	matched1	matched	0.4574
+sl	ESMB1	sequence	cosine	matched2	matched	0.4427
+sl	ESMB1	sequence	cosine	standard	standard	0.5244
+sl	ESMB1	sequence	cosine	temporal	temporal	0.5078
+sl	ESMB1	sequence	pair	matched0	matched	0.4595
+sl	ESMB1	sequence	pair	matched1	matched	0.4620
+sl	ESMB1	sequence	pair	matched2	matched	0.5038
+sl	ESMB1	sequence	pair	standard	standard	0.7390
+sl	ESMB1	sequence	pair	temporal	temporal	0.7550
+sl	ESMB1	sequence	svc	matched0	matched	0.5230
+sl	ESMB1	sequence	svc	standard	standard	0.8797
+sl	ESMB1	sequence	svc	temporal	temporal	0.3862
+sl	ESMC-600M	sequence	additive	matched0	matched	0.5256
+sl	ESMC-600M	sequence	additive	standard	standard	0.7683
+sl	ESMC-600M	sequence	additive	temporal	temporal	0.4699
+sl	ESMC-600M	sequence	cosine	matched0	matched	0.5564
+sl	ESMC-600M	sequence	cosine	matched1	matched	0.4968
+sl	ESMC-600M	sequence	cosine	matched2	matched	0.5357
+sl	ESMC-600M	sequence	cosine	standard	standard	0.5769
+sl	ESMC-600M	sequence	cosine	temporal	temporal	0.5033
+sl	ESMC-600M	sequence	pair	matched0	matched	0.5337
+sl	ESMC-600M	sequence	pair	matched1	matched	0.5138
+sl	ESMC-600M	sequence	pair	matched2	matched	0.5000
+sl	ESMC-600M	sequence	pair	standard	standard	0.7209
+sl	ESMC-600M	sequence	pair	temporal	temporal	0.5379
+sl	ESMC-600M	sequence	svc	matched0	matched	0.5488
+sl	ESMC-600M	sequence	svc	standard	standard	0.8135
+sl	ESMC-600M	sequence	svc	temporal	temporal	0.4727
+sl	FROGS-ARCHS4	expression (bulk)	additive	matched0	matched	0.5233
+sl	FROGS-ARCHS4	expression (bulk)	additive	standard	standard	0.4572
+sl	FROGS-ARCHS4	expression (bulk)	additive	temporal	temporal	0.2422
+sl	FROGS-ARCHS4	expression (bulk)	cosine	matched0	matched	0.4886
+sl	FROGS-ARCHS4	expression (bulk)	cosine	matched1	matched	0.5375
+sl	FROGS-ARCHS4	expression (bulk)	cosine	matched2	matched	0.5116
+sl	FROGS-ARCHS4	expression (bulk)	cosine	standard	standard	0.5354
+sl	FROGS-ARCHS4	expression (bulk)	cosine	temporal	temporal	0.4961
+sl	FROGS-ARCHS4	expression (bulk)	pair	matched0	matched	0.4810
+sl	FROGS-ARCHS4	expression (bulk)	pair	matched1	matched	0.5274
+sl	FROGS-ARCHS4	expression (bulk)	pair	matched2	matched	0.5249
+sl	FROGS-ARCHS4	expression (bulk)	pair	standard	standard	0.4700
+sl	FROGS-ARCHS4	expression (bulk)	pair	temporal	temporal	0.4738
+sl	FROGS-ARCHS4	expression (bulk)	svc	matched0	matched	0.4999
+sl	FROGS-ARCHS4	expression (bulk)	svc	standard	standard	0.4590
+sl	FROGS-ARCHS4	expression (bulk)	svc	temporal	temporal	0.3253
+sl	GENE2VEC	expression (bulk)	additive	matched0	matched	0.4173
+sl	GENE2VEC	expression (bulk)	additive	standard	standard	0.5595
+sl	GENE2VEC	expression (bulk)	additive	temporal	temporal	0.5480
+sl	GENE2VEC	expression (bulk)	cosine	matched0	matched	0.5489
+sl	GENE2VEC	expression (bulk)	cosine	matched1	matched	0.5398
+sl	GENE2VEC	expression (bulk)	cosine	matched2	matched	0.5655
+sl	GENE2VEC	expression (bulk)	cosine	standard	standard	0.6073
+sl	GENE2VEC	expression (bulk)	cosine	temporal	temporal	0.5474
+sl	GENE2VEC	expression (bulk)	pair	matched0	matched	0.4765
+sl	GENE2VEC	expression (bulk)	pair	matched1	matched	0.5264
+sl	GENE2VEC	expression (bulk)	pair	matched2	matched	0.4568
+sl	GENE2VEC	expression (bulk)	pair	standard	standard	0.5179
+sl	GENE2VEC	expression (bulk)	pair	temporal	temporal	0.6161
+sl	GENE2VEC	expression (bulk)	svc	matched0	matched	0.4681
+sl	GENE2VEC	expression (bulk)	svc	standard	standard	0.5331
+sl	GENE2VEC	expression (bulk)	svc	temporal	temporal	0.5569
+sl	GENEPT-ADA	text	additive	matched0	matched	0.5648
+sl	GENEPT-ADA	text	additive	standard	standard	0.7747
+sl	GENEPT-ADA	text	additive	temporal	temporal	0.7121
+sl	GENEPT-ADA	text	cosine	matched0	matched	0.6057
+sl	GENEPT-ADA	text	cosine	matched1	matched	0.5543
+sl	GENEPT-ADA	text	cosine	matched2	matched	0.5894
+sl	GENEPT-ADA	text	cosine	standard	standard	0.6078
+sl	GENEPT-ADA	text	cosine	temporal	temporal	0.5960
+sl	GENEPT-ADA	text	pair	matched0	matched	0.5311
+sl	GENEPT-ADA	text	pair	matched1	matched	0.5428
+sl	GENEPT-ADA	text	pair	matched2	matched	0.4223
+sl	GENEPT-ADA	text	pair	standard	standard	0.7737
+sl	GENEPT-ADA	text	pair	temporal	temporal	0.5999
+sl	GENEPT-ADA	text	svc	matched0	matched	0.5249
+sl	GENEPT-ADA	text	svc	standard	standard	0.8210
+sl	GENEPT-ADA	text	svc	temporal	temporal	0.6211
+sl	GENEPT-MODEL3	text	additive	matched0	matched	0.5343
+sl	GENEPT-MODEL3	text	additive	standard	standard	0.8178
+sl	GENEPT-MODEL3	text	additive	temporal	temporal	0.8058
+sl	GENEPT-MODEL3	text	cosine	matched0	matched	0.5540
+sl	GENEPT-MODEL3	text	cosine	matched1	matched	0.5412
+sl	GENEPT-MODEL3	text	cosine	matched2	matched	0.5465
+sl	GENEPT-MODEL3	text	cosine	standard	standard	0.6248
+sl	GENEPT-MODEL3	text	cosine	temporal	temporal	0.5776
+sl	GENEPT-MODEL3	text	pair	matched0	matched	0.5430
+sl	GENEPT-MODEL3	text	pair	matched1	matched	0.4733
+sl	GENEPT-MODEL3	text	pair	matched2	matched	0.5440
+sl	GENEPT-MODEL3	text	pair	standard	standard	0.8305
+sl	GENEPT-MODEL3	text	pair	temporal	temporal	0.7031
+sl	GENEPT-MODEL3	text	svc	matched0	matched	0.5623
+sl	GENEPT-MODEL3	text	svc	standard	standard	0.8803
+sl	GENEPT-MODEL3	text	svc	temporal	temporal	0.7031
+sl	GF-12L30M	expression (single cell)	additive	matched0	matched	0.4552
+sl	GF-12L30M	expression (single cell)	additive	standard	standard	0.5972
+sl	GF-12L30M	expression (single cell)	additive	temporal	temporal	0.5028
+sl	GF-12L30M	expression (single cell)	cosine	matched0	matched	0.5836
+sl	GF-12L30M	expression (single cell)	cosine	matched1	matched	0.5857
+sl	GF-12L30M	expression (single cell)	cosine	matched2	matched	0.5597
+sl	GF-12L30M	expression (single cell)	cosine	standard	standard	0.5904
+sl	GF-12L30M	expression (single cell)	cosine	temporal	temporal	0.5530
+sl	GF-12L30M	expression (single cell)	pair	matched0	matched	0.4457
+sl	GF-12L30M	expression (single cell)	pair	matched1	matched	0.5396
+sl	GF-12L30M	expression (single cell)	pair	matched2	matched	0.4522
+sl	GF-12L30M	expression (single cell)	pair	standard	standard	0.5916
+sl	GF-12L30M	expression (single cell)	pair	temporal	temporal	0.3666
+sl	GF-12L30M	expression (single cell)	svc	matched0	matched	0.4826
+sl	GF-12L30M	expression (single cell)	svc	standard	standard	0.7287
+sl	GF-12L30M	expression (single cell)	svc	temporal	temporal	0.5352
+sl	GF-12L95M	expression (single cell)	additive	matched0	matched	0.5544
+sl	GF-12L95M	expression (single cell)	additive	standard	standard	0.6475
+sl	GF-12L95M	expression (single cell)	additive	temporal	temporal	0.5273
+sl	GF-12L95M	expression (single cell)	cosine	matched0	matched	0.5993
+sl	GF-12L95M	expression (single cell)	cosine	matched1	matched	0.5600
+sl	GF-12L95M	expression (single cell)	cosine	matched2	matched	0.5885
+sl	GF-12L95M	expression (single cell)	cosine	standard	standard	0.5799
+sl	GF-12L95M	expression (single cell)	cosine	temporal	temporal	0.6311
+sl	GF-12L95M	expression (single cell)	pair	matched0	matched	0.5171
+sl	GF-12L95M	expression (single cell)	pair	matched1	matched	0.5750
+sl	GF-12L95M	expression (single cell)	pair	matched2	matched	0.4661
+sl	GF-12L95M	expression (single cell)	pair	standard	standard	0.6623
+sl	GF-12L95M	expression (single cell)	pair	temporal	temporal	0.4983
+sl	GF-12L95M	expression (single cell)	svc	matched0	matched	0.4908
+sl	GF-12L95M	expression (single cell)	svc	standard	standard	0.6608
+sl	GF-12L95M	expression (single cell)	svc	temporal	temporal	0.5396
+sl	GF-12L95MCANCER	expression (single cell)	additive	matched0	matched	0.5888
+sl	GF-12L95MCANCER	expression (single cell)	additive	standard	standard	0.6472
+sl	GF-12L95MCANCER	expression (single cell)	additive	temporal	temporal	0.4905
+sl	GF-12L95MCANCER	expression (single cell)	cosine	matched0	matched	0.5923
+sl	GF-12L95MCANCER	expression (single cell)	cosine	matched1	matched	0.6135
+sl	GF-12L95MCANCER	expression (single cell)	cosine	matched2	matched	0.5939
+sl	GF-12L95MCANCER	expression (single cell)	cosine	standard	standard	0.5995
+sl	GF-12L95MCANCER	expression (single cell)	cosine	temporal	temporal	0.5586
+sl	GF-12L95MCANCER	expression (single cell)	pair	matched0	matched	0.5107
+sl	GF-12L95MCANCER	expression (single cell)	pair	matched1	matched	0.5231
+sl	GF-12L95MCANCER	expression (single cell)	pair	matched2	matched	0.4839
+sl	GF-12L95MCANCER	expression (single cell)	pair	standard	standard	0.6118
+sl	GF-12L95MCANCER	expression (single cell)	pair	temporal	temporal	0.7305
+sl	GF-12L95MCANCER	expression (single cell)	svc	matched0	matched	0.5084
+sl	GF-12L95MCANCER	expression (single cell)	svc	standard	standard	0.6355
+sl	GF-12L95MCANCER	expression (single cell)	svc	temporal	temporal	0.4448
+sl	GF-20L95M	expression (single cell)	additive	matched0	matched	0.6052
+sl	GF-20L95M	expression (single cell)	additive	standard	standard	0.7119
+sl	GF-20L95M	expression (single cell)	additive	temporal	temporal	0.6323
+sl	GF-20L95M	expression (single cell)	cosine	matched0	matched	0.5099
+sl	GF-20L95M	expression (single cell)	cosine	matched1	matched	0.4624
+sl	GF-20L95M	expression (single cell)	cosine	matched2	matched	0.4965
+sl	GF-20L95M	expression (single cell)	cosine	standard	standard	0.5704
+sl	GF-20L95M	expression (single cell)	cosine	temporal	temporal	0.5173
+sl	GF-20L95M	expression (single cell)	pair	matched0	matched	0.5269
+sl	GF-20L95M	expression (single cell)	pair	matched1	matched	0.4460
+sl	GF-20L95M	expression (single cell)	pair	matched2	matched	0.4836
+sl	GF-20L95M	expression (single cell)	pair	standard	standard	0.5992
+sl	GF-20L95M	expression (single cell)	pair	temporal	temporal	0.4855
+sl	GF-20L95M	expression (single cell)	svc	matched0	matched	0.4403
+sl	GF-20L95M	expression (single cell)	svc	standard	standard	0.6155
+sl	GF-20L95M	expression (single cell)	svc	temporal	temporal	0.4196
+sl	GF-6L30M	expression (single cell)	additive	matched0	matched	0.4781
+sl	GF-6L30M	expression (single cell)	additive	standard	standard	0.6758
+sl	GF-6L30M	expression (single cell)	additive	temporal	temporal	0.2573
+sl	GF-6L30M	expression (single cell)	cosine	matched0	matched	0.6206
+sl	GF-6L30M	expression (single cell)	cosine	matched1	matched	0.6075
+sl	GF-6L30M	expression (single cell)	cosine	matched2	matched	0.5695
+sl	GF-6L30M	expression (single cell)	cosine	standard	standard	0.5983
+sl	GF-6L30M	expression (single cell)	cosine	temporal	temporal	0.5809
+sl	GF-6L30M	expression (single cell)	pair	matched0	matched	0.5485
+sl	GF-6L30M	expression (single cell)	pair	matched1	matched	0.5298
+sl	GF-6L30M	expression (single cell)	pair	matched2	matched	0.5461
+sl	GF-6L30M	expression (single cell)	pair	standard	standard	0.6685
+sl	GF-6L30M	expression (single cell)	pair	temporal	temporal	0.5441
+sl	GF-6L30M	expression (single cell)	svc	matched0	matched	0.5320
+sl	GF-6L30M	expression (single cell)	svc	standard	standard	0.7660
+sl	GF-6L30M	expression (single cell)	svc	temporal	temporal	0.5910
+sl	GF-V2-104M	expression (single cell)	additive	matched0	matched	0.6232
+sl	GF-V2-104M	expression (single cell)	additive	standard	standard	0.6862
+sl	GF-V2-104M	expression (single cell)	additive	temporal	temporal	0.4648
+sl	GF-V2-104M	expression (single cell)	cosine	matched0	matched	0.5225
+sl	GF-V2-104M	expression (single cell)	cosine	matched1	matched	0.5192
+sl	GF-V2-104M	expression (single cell)	cosine	matched2	matched	0.5352
+sl	GF-V2-104M	expression (single cell)	cosine	standard	standard	0.6069
+sl	GF-V2-104M	expression (single cell)	cosine	temporal	temporal	0.5229
+sl	GF-V2-104M	expression (single cell)	pair	matched0	matched	0.4568
+sl	GF-V2-104M	expression (single cell)	pair	matched1	matched	0.5139
+sl	GF-V2-104M	expression (single cell)	pair	matched2	matched	0.4956
+sl	GF-V2-104M	expression (single cell)	pair	standard	standard	0.6020
+sl	GF-V2-104M	expression (single cell)	pair	temporal	temporal	0.5229
+sl	GF-V2-104M	expression (single cell)	svc	matched0	matched	0.4616
+sl	GF-V2-104M	expression (single cell)	svc	standard	standard	0.6565
+sl	GF-V2-104M	expression (single cell)	svc	temporal	temporal	0.4096
+sl	GF-V2-316M	expression (single cell)	additive	matched0	matched	0.5658
+sl	GF-V2-316M	expression (single cell)	additive	standard	standard	0.5377
+sl	GF-V2-316M	expression (single cell)	additive	temporal	temporal	0.5039
+sl	GF-V2-316M	expression (single cell)	cosine	matched0	matched	0.5504
+sl	GF-V2-316M	expression (single cell)	cosine	matched1	matched	0.5054
+sl	GF-V2-316M	expression (single cell)	cosine	matched2	matched	0.5393
+sl	GF-V2-316M	expression (single cell)	cosine	standard	standard	0.5993
+sl	GF-V2-316M	expression (single cell)	cosine	temporal	temporal	0.5536
+sl	GF-V2-316M	expression (single cell)	pair	matched0	matched	0.5087
+sl	GF-V2-316M	expression (single cell)	pair	matched1	matched	0.4179
+sl	GF-V2-316M	expression (single cell)	pair	matched2	matched	0.4687
+sl	GF-V2-316M	expression (single cell)	pair	standard	standard	0.5912
+sl	GF-V2-316M	expression (single cell)	pair	temporal	temporal	0.3544
+sl	GF-V2-316M	expression (single cell)	svc	matched0	matched	0.4899
+sl	GF-V2-316M	expression (single cell)	svc	standard	standard	0.5332
+sl	GF-V2-316M	expression (single cell)	svc	temporal	temporal	0.4766
+sl	HMMER	sequence	additive	matched0	matched	0.4296
+sl	HMMER	sequence	additive	standard	standard	0.6605
+sl	HMMER	sequence	additive	temporal	temporal	0.4453
+sl	HMMER	sequence	cosine	matched0	matched	0.3675
+sl	HMMER	sequence	cosine	matched1	matched	0.3705
+sl	HMMER	sequence	cosine	matched2	matched	0.3911
+sl	HMMER	sequence	cosine	standard	standard	0.3193
+sl	HMMER	sequence	cosine	temporal	temporal	0.6596
+sl	HMMER	sequence	pair	matched0	matched	0.5317
+sl	HMMER	sequence	pair	matched1	matched	0.5372
+sl	HMMER	sequence	pair	matched2	matched	0.5014
+sl	HMMER	sequence	pair	standard	standard	0.6166
+sl	HMMER	sequence	pair	temporal	temporal	0.5022
+sl	HMMER	sequence	svc	matched0	matched	0.6127
+sl	HMMER	sequence	svc	standard	standard	0.7683
+sl	HMMER	sequence	svc	temporal	temporal	0.3951
+sl	KSEP	sequence	additive	matched0	matched	0.4999
+sl	KSEP	sequence	additive	standard	standard	0.6104
+sl	KSEP	sequence	additive	temporal	temporal	0.4927
+sl	KSEP	sequence	cosine	matched0	matched	0.5174
+sl	KSEP	sequence	cosine	matched1	matched	0.5029
+sl	KSEP	sequence	cosine	matched2	matched	0.4787
+sl	KSEP	sequence	cosine	standard	standard	0.5245
+sl	KSEP	sequence	cosine	temporal	temporal	0.4944
+sl	KSEP	sequence	pair	matched0	matched	0.4521
+sl	KSEP	sequence	pair	matched1	matched	0.4778
+sl	KSEP	sequence	pair	matched2	matched	0.4880
+sl	KSEP	sequence	pair	standard	standard	0.6352
+sl	KSEP	sequence	pair	temporal	temporal	0.6055
+sl	KSEP	sequence	svc	matched0	matched	0.5142
+sl	KSEP	sequence	svc	standard	standard	0.6206
+sl	KSEP	sequence	svc	temporal	temporal	0.5982
+sl	LEARNED-VEC	sequence	additive	matched0	matched	0.4793
+sl	LEARNED-VEC	sequence	additive	standard	standard	0.5370
+sl	LEARNED-VEC	sequence	additive	temporal	temporal	0.4537
+sl	LEARNED-VEC	sequence	cosine	matched0	matched	0.5024
+sl	LEARNED-VEC	sequence	cosine	matched1	matched	0.5014
+sl	LEARNED-VEC	sequence	cosine	matched2	matched	0.5105
+sl	LEARNED-VEC	sequence	cosine	standard	standard	0.5217
+sl	LEARNED-VEC	sequence	cosine	temporal	temporal	0.5407
+sl	LEARNED-VEC	sequence	pair	matched0	matched	0.4901
+sl	LEARNED-VEC	sequence	pair	matched1	matched	0.5679
+sl	LEARNED-VEC	sequence	pair	matched2	matched	0.5467
+sl	LEARNED-VEC	sequence	pair	standard	standard	0.6536
+sl	LEARNED-VEC	sequence	pair	temporal	temporal	0.5525
+sl	LEARNED-VEC	sequence	svc	matched0	matched	0.5706
+sl	LEARNED-VEC	sequence	svc	standard	standard	0.6927
+sl	LEARNED-VEC	sequence	svc	temporal	temporal	0.3371
+sl	MASHUP	ppi	additive	matched0	matched	0.5490
+sl	MASHUP	ppi	additive	standard	standard	0.6752
+sl	MASHUP	ppi	additive	temporal	temporal	0.6456
+sl	MASHUP	ppi	cosine	matched0	matched	0.5758
+sl	MASHUP	ppi	cosine	matched1	matched	0.5485
+sl	MASHUP	ppi	cosine	matched2	matched	0.5235
+sl	MASHUP	ppi	cosine	standard	standard	0.5910
+sl	MASHUP	ppi	cosine	temporal	temporal	0.5028
+sl	MASHUP	ppi	pair	matched0	matched	0.4731
+sl	MASHUP	ppi	pair	matched1	matched	0.4867
+sl	MASHUP	ppi	pair	matched2	matched	0.4908
+sl	MASHUP	ppi	pair	standard	standard	0.5901
+sl	MASHUP	ppi	pair	temporal	temporal	0.4961
+sl	MASHUP	ppi	svc	matched0	matched	0.5874
+sl	MASHUP	ppi	svc	standard	standard	0.7665
+sl	MASHUP	ppi	svc	temporal	temporal	0.5748
+sl	MUT2VEC	mixed	additive	matched0	matched	0.4675
+sl	MUT2VEC	mixed	additive	standard	standard	0.6840
+sl	MUT2VEC	mixed	additive	temporal	temporal	0.4079
+sl	MUT2VEC	mixed	cosine	matched0	matched	0.5187
+sl	MUT2VEC	mixed	cosine	matched1	matched	0.4858
+sl	MUT2VEC	mixed	cosine	matched2	matched	0.4951
+sl	MUT2VEC	mixed	cosine	standard	standard	0.5557
+sl	MUT2VEC	mixed	cosine	temporal	temporal	0.4621
+sl	MUT2VEC	mixed	pair	matched0	matched	0.4953
+sl	MUT2VEC	mixed	pair	matched1	matched	0.4994
+sl	MUT2VEC	mixed	pair	matched2	matched	0.4482
+sl	MUT2VEC	mixed	pair	standard	standard	0.6281
+sl	MUT2VEC	mixed	pair	temporal	temporal	0.3337
+sl	MUT2VEC	mixed	svc	matched0	matched	0.6194
+sl	MUT2VEC	mixed	svc	standard	standard	0.6829
+sl	MUT2VEC	mixed	svc	temporal	temporal	0.4057
+sl	NODE2VEC	ppi	additive	matched0	matched	0.4975
+sl	NODE2VEC	ppi	additive	standard	standard	0.7242
+sl	NODE2VEC	ppi	additive	temporal	temporal	0.5413
+sl	NODE2VEC	ppi	cosine	matched0	matched	0.5213
+sl	NODE2VEC	ppi	cosine	matched1	matched	0.5246
+sl	NODE2VEC	ppi	cosine	matched2	matched	0.5345
+sl	NODE2VEC	ppi	cosine	standard	standard	0.5719
+sl	NODE2VEC	ppi	cosine	temporal	temporal	0.5234
+sl	NODE2VEC	ppi	pair	matched0	matched	0.5161
+sl	NODE2VEC	ppi	pair	matched1	matched	0.4666
+sl	NODE2VEC	ppi	pair	matched2	matched	0.5035
+sl	NODE2VEC	ppi	pair	standard	standard	0.7153
+sl	NODE2VEC	ppi	pair	temporal	temporal	0.3979
+sl	NODE2VEC	ppi	svc	matched0	matched	0.5354
+sl	NODE2VEC	ppi	svc	standard	standard	0.7990
+sl	NODE2VEC	ppi	svc	temporal	temporal	0.2416
+sl	OCCURRENCE (test set)	baseline	baseline	matched0	matched	0.7125
+sl	OCCURRENCE (test set)	baseline	baseline	matched1	matched	0.7224
+sl	OCCURRENCE (test set)	baseline	baseline	matched2	matched	0.6983
+sl	OCCURRENCE (test set)	baseline	baseline	standard	standard	0.9127
+sl	OCCURRENCE (test set)	baseline	baseline	temporal	temporal	0.9018
+sl	PFAM	sequence	additive	matched0	matched	0.4857
+sl	PFAM	sequence	additive	standard	standard	0.5230
+sl	PFAM	sequence	additive	temporal	temporal	0.5218
+sl	PFAM	sequence	cosine	matched0	matched	0.5554
+sl	PFAM	sequence	cosine	matched1	matched	0.5359
+sl	PFAM	sequence	cosine	matched2	matched	0.5433
+sl	PFAM	sequence	cosine	standard	standard	0.5555
+sl	PFAM	sequence	cosine	temporal	temporal	0.6127
+sl	PFAM	sequence	pair	matched0	matched	0.5024
+sl	PFAM	sequence	pair	matched1	matched	0.5956
+sl	PFAM	sequence	pair	matched2	matched	0.5507
+sl	PFAM	sequence	pair	standard	standard	0.6131
+sl	PFAM	sequence	pair	temporal	temporal	0.5307
+sl	PFAM	sequence	svc	matched0	matched	0.5384
+sl	PFAM	sequence	svc	standard	standard	0.7752
+sl	PFAM	sequence	svc	temporal	temporal	0.4339
+sl	POPULARITY (gene2pubmed)	baseline	baseline	matched0	matched	0.6056
+sl	POPULARITY (gene2pubmed)	baseline	baseline	matched1	matched	0.6057
+sl	POPULARITY (gene2pubmed)	baseline	baseline	matched2	matched	0.5812
+sl	POPULARITY (gene2pubmed)	baseline	baseline	standard	standard	0.8542
+sl	POPULARITY (gene2pubmed)	baseline	baseline	temporal	temporal	0.3234
+sl	PPI-RAW	ppi	additive	matched0	matched	0.6684
+sl	PPI-RAW	ppi	additive	standard	standard	0.4871
+sl	PPI-RAW	ppi	additive	temporal	temporal	0.6278
+sl	PPI-RAW	ppi	cosine	matched0	matched	0.5159
+sl	PPI-RAW	ppi	cosine	matched1	matched	0.5206
+sl	PPI-RAW	ppi	cosine	matched2	matched	0.5002
+sl	PPI-RAW	ppi	cosine	standard	standard	0.5157
+sl	PPI-RAW	ppi	cosine	temporal	temporal	0.6490
+sl	PPI-RAW	ppi	pair	matched0	matched	0.6013
+sl	PPI-RAW	ppi	pair	matched1	matched	0.4968
+sl	PPI-RAW	ppi	pair	matched2	matched	0.6366
+sl	PPI-RAW	ppi	pair	standard	standard	0.3400
+sl	PPI-RAW	ppi	pair	temporal	temporal	0.6177
+sl	PPI-RAW	ppi	svc	matched0	matched	0.6259
+sl	PPI-RAW	ppi	svc	standard	standard	0.8259
+sl	PPI-RAW	ppi	svc	temporal	temporal	0.4487
+sl	PROTVEC	sequence	additive	matched0	matched	0.5410
+sl	PROTVEC	sequence	additive	standard	standard	0.6694
+sl	PROTVEC	sequence	additive	temporal	temporal	0.6451
+sl	PROTVEC	sequence	cosine	matched0	matched	0.5015
+sl	PROTVEC	sequence	cosine	matched1	matched	0.4991
+sl	PROTVEC	sequence	cosine	matched2	matched	0.4786
+sl	PROTVEC	sequence	cosine	standard	standard	0.5073
+sl	PROTVEC	sequence	cosine	temporal	temporal	0.4927
+sl	PROTVEC	sequence	pair	matched0	matched	0.4708
+sl	PROTVEC	sequence	pair	matched1	matched	0.5026
+sl	PROTVEC	sequence	pair	matched2	matched	0.5189
+sl	PROTVEC	sequence	pair	standard	standard	0.6234
+sl	PROTVEC	sequence	pair	temporal	temporal	0.5898
+sl	PROTVEC	sequence	svc	matched0	matched	0.4970
+sl	PROTVEC	sequence	svc	standard	standard	0.5788
+sl	PROTVEC	sequence	svc	temporal	temporal	0.6032
+sl	QWEN3-GENERIF	text	additive	matched0	matched	0.5589
+sl	QWEN3-GENERIF	text	additive	standard	standard	0.8013
+sl	QWEN3-GENERIF	text	additive	temporal	temporal	0.8119
+sl	QWEN3-GENERIF	text	cosine	matched0	matched	0.5206
+sl	QWEN3-GENERIF	text	cosine	matched1	matched	0.5043
+sl	QWEN3-GENERIF	text	cosine	matched2	matched	0.5566
+sl	QWEN3-GENERIF	text	cosine	standard	standard	0.6138
+sl	QWEN3-GENERIF	text	cosine	temporal	temporal	0.5441
+sl	QWEN3-GENERIF	text	pair	matched0	matched	0.4743
+sl	QWEN3-GENERIF	text	pair	matched1	matched	0.5036
+sl	QWEN3-GENERIF	text	pair	matched2	matched	0.5069
+sl	QWEN3-GENERIF	text	pair	standard	standard	0.7578
+sl	QWEN3-GENERIF	text	pair	temporal	temporal	0.2896
+sl	QWEN3-GENERIF	text	svc	matched0	matched	0.6295
+sl	QWEN3-GENERIF	text	svc	standard	standard	0.8758
+sl	QWEN3-GENERIF	text	svc	temporal	temporal	0.4196
+sl	QWEN3-SUMMARY	text	additive	matched0	matched	0.4911
+sl	QWEN3-SUMMARY	text	additive	standard	standard	0.7242
+sl	QWEN3-SUMMARY	text	additive	temporal	temporal	0.5664
+sl	QWEN3-SUMMARY	text	cosine	matched0	matched	0.5394
+sl	QWEN3-SUMMARY	text	cosine	matched1	matched	0.4924
+sl	QWEN3-SUMMARY	text	cosine	matched2	matched	0.4729
+sl	QWEN3-SUMMARY	text	cosine	standard	standard	0.5592
+sl	QWEN3-SUMMARY	text	cosine	temporal	temporal	0.5965
+sl	QWEN3-SUMMARY	text	pair	matched0	matched	0.4616
+sl	QWEN3-SUMMARY	text	pair	matched1	matched	0.4624
+sl	QWEN3-SUMMARY	text	pair	matched2	matched	0.4564
+sl	QWEN3-SUMMARY	text	pair	standard	standard	0.7520
+sl	QWEN3-SUMMARY	text	pair	temporal	temporal	0.3493
+sl	QWEN3-SUMMARY	text	svc	matched0	matched	0.5428
+sl	QWEN3-SUMMARY	text	svc	standard	standard	0.7956
+sl	QWEN3-SUMMARY	text	svc	temporal	temporal	0.7494
+sl	SCGPT-HUMAN	expression (single cell)	additive	matched0	matched	0.4963
+sl	SCGPT-HUMAN	expression (single cell)	additive	standard	standard	0.5271
+sl	SCGPT-HUMAN	expression (single cell)	additive	temporal	temporal	0.5234
+sl	SCGPT-HUMAN	expression (single cell)	cosine	matched0	matched	0.6184
+sl	SCGPT-HUMAN	expression (single cell)	cosine	matched1	matched	0.6013
+sl	SCGPT-HUMAN	expression (single cell)	cosine	matched2	matched	0.6257
+sl	SCGPT-HUMAN	expression (single cell)	cosine	standard	standard	0.5852
+sl	SCGPT-HUMAN	expression (single cell)	cosine	temporal	temporal	0.5848
+sl	SCGPT-HUMAN	expression (single cell)	pair	matched0	matched	0.5269
+sl	SCGPT-HUMAN	expression (single cell)	pair	matched1	matched	0.5650
+sl	SCGPT-HUMAN	expression (single cell)	pair	matched2	matched	0.5130
+sl	SCGPT-HUMAN	expression (single cell)	pair	standard	standard	0.5558
+sl	SCGPT-HUMAN	expression (single cell)	pair	temporal	temporal	0.5541
+sl	SCGPT-HUMAN	expression (single cell)	svc	matched0	matched	0.5513
+sl	SCGPT-HUMAN	expression (single cell)	svc	standard	standard	0.5713
+sl	SCGPT-HUMAN	expression (single cell)	svc	temporal	temporal	0.2969
+sl	SCGPT-PANCANCER	expression (single cell)	additive	matched0	matched	0.5580
+sl	SCGPT-PANCANCER	expression (single cell)	additive	standard	standard	0.6870
+sl	SCGPT-PANCANCER	expression (single cell)	additive	temporal	temporal	0.7042
+sl	SCGPT-PANCANCER	expression (single cell)	cosine	matched0	matched	0.5703
+sl	SCGPT-PANCANCER	expression (single cell)	cosine	matched1	matched	0.5941
+sl	SCGPT-PANCANCER	expression (single cell)	cosine	matched2	matched	0.5908
+sl	SCGPT-PANCANCER	expression (single cell)	cosine	standard	standard	0.5918
+sl	SCGPT-PANCANCER	expression (single cell)	cosine	temporal	temporal	0.5240
+sl	SCGPT-PANCANCER	expression (single cell)	pair	matched0	matched	0.4166
+sl	SCGPT-PANCANCER	expression (single cell)	pair	matched1	matched	0.4239
+sl	SCGPT-PANCANCER	expression (single cell)	pair	matched2	matched	0.4762
+sl	SCGPT-PANCANCER	expression (single cell)	pair	standard	standard	0.6559
+sl	SCGPT-PANCANCER	expression (single cell)	pair	temporal	temporal	0.6161
+sl	SCGPT-PANCANCER	expression (single cell)	svc	matched0	matched	0.6064
+sl	SCGPT-PANCANCER	expression (single cell)	svc	standard	standard	0.7449
+sl	SCGPT-PANCANCER	expression (single cell)	svc	temporal	temporal	0.2545
+sl	SEQVEC	sequence	additive	matched0	matched	0.5356
+sl	SEQVEC	sequence	additive	standard	standard	0.6706
+sl	SEQVEC	sequence	additive	temporal	temporal	0.7494
+sl	SEQVEC	sequence	cosine	matched0	matched	0.4613
+sl	SEQVEC	sequence	cosine	matched1	matched	0.4195
+sl	SEQVEC	sequence	cosine	matched2	matched	0.4649
+sl	SEQVEC	sequence	cosine	standard	standard	0.4973
+sl	SEQVEC	sequence	cosine	temporal	temporal	0.6099
+sl	SEQVEC	sequence	pair	matched0	matched	0.4791
+sl	SEQVEC	sequence	pair	matched1	matched	0.4319
+sl	SEQVEC	sequence	pair	matched2	matched	0.5020
+sl	SEQVEC	sequence	pair	standard	standard	0.6044
+sl	SEQVEC	sequence	pair	temporal	temporal	0.5915
+sl	SEQVEC	sequence	svc	matched0	matched	0.6026
+sl	SEQVEC	sequence	svc	standard	standard	0.7632
+sl	SEQVEC	sequence	svc	temporal	temporal	0.3013
+sl	T5	sequence	additive	matched0	matched	0.5312
+sl	T5	sequence	additive	standard	standard	0.7475
+sl	T5	sequence	additive	temporal	temporal	0.7243
+sl	T5	sequence	cosine	matched0	matched	0.5370
+sl	T5	sequence	cosine	matched1	matched	0.4957
+sl	T5	sequence	cosine	matched2	matched	0.4927
+sl	T5	sequence	cosine	standard	standard	0.5429
+sl	T5	sequence	cosine	temporal	temporal	0.5234
+sl	T5	sequence	pair	matched0	matched	0.4818
+sl	T5	sequence	pair	matched1	matched	0.5679
+sl	T5	sequence	pair	matched2	matched	0.5715
+sl	T5	sequence	pair	standard	standard	0.7349
+sl	T5	sequence	pair	temporal	temporal	0.7578
+sl	T5	sequence	svc	matched0	matched	0.4947
+sl	T5	sequence	svc	standard	standard	0.8058
+sl	T5	sequence	svc	temporal	temporal	0.3410
+sl	TCGA-EMBEDDING	expression (bulk)	additive	matched0	matched	0.5820
+sl	TCGA-EMBEDDING	expression (bulk)	additive	standard	standard	0.6542
+sl	TCGA-EMBEDDING	expression (bulk)	additive	temporal	temporal	0.5725
+sl	TCGA-EMBEDDING	expression (bulk)	cosine	matched0	matched	0.5030
+sl	TCGA-EMBEDDING	expression (bulk)	cosine	matched1	matched	0.5069
+sl	TCGA-EMBEDDING	expression (bulk)	cosine	matched2	matched	0.4646
+sl	TCGA-EMBEDDING	expression (bulk)	cosine	standard	standard	0.5693
+sl	TCGA-EMBEDDING	expression (bulk)	cosine	temporal	temporal	0.5391
+sl	TCGA-EMBEDDING	expression (bulk)	pair	matched0	matched	0.5232
+sl	TCGA-EMBEDDING	expression (bulk)	pair	matched1	matched	0.5541
+sl	TCGA-EMBEDDING	expression (bulk)	pair	matched2	matched	0.4610
+sl	TCGA-EMBEDDING	expression (bulk)	pair	standard	standard	0.6522
+sl	TCGA-EMBEDDING	expression (bulk)	pair	temporal	temporal	0.5335
+sl	TCGA-EMBEDDING	expression (bulk)	svc	matched0	matched	0.4973
+sl	TCGA-EMBEDDING	expression (bulk)	svc	standard	standard	0.6523
+sl	TCGA-EMBEDDING	expression (bulk)	svc	temporal	temporal	0.5536
+sl	UNIREP	sequence	additive	matched0	matched	0.5183
+sl	UNIREP	sequence	additive	standard	standard	0.7660
+sl	UNIREP	sequence	additive	temporal	temporal	0.3622
+sl	UNIREP	sequence	cosine	matched0	matched	0.4845
+sl	UNIREP	sequence	cosine	matched1	matched	0.4953
+sl	UNIREP	sequence	cosine	matched2	matched	0.4425
+sl	UNIREP	sequence	cosine	standard	standard	0.5019
+sl	UNIREP	sequence	cosine	temporal	temporal	0.4849
+sl	UNIREP	sequence	pair	matched0	matched	0.4924
+sl	UNIREP	sequence	pair	matched1	matched	0.5876
+sl	UNIREP	sequence	pair	matched2	matched	0.5232
+sl	UNIREP	sequence	pair	standard	standard	0.7118
+sl	UNIREP	sequence	pair	temporal	temporal	0.5887
+sl	UNIREP	sequence	svc	matched0	matched	0.5388
+sl	UNIREP	sequence	svc	standard	standard	0.6212
+sl	UNIREP	sequence	svc	temporal	temporal	0.4068
+sl	XLNET	sequence	additive	matched0	matched	0.4884
+sl	XLNET	sequence	additive	standard	standard	0.6759
+sl	XLNET	sequence	additive	temporal	temporal	0.5396
+sl	XLNET	sequence	cosine	matched0	matched	0.4489
+sl	XLNET	sequence	cosine	matched1	matched	0.4177
+sl	XLNET	sequence	cosine	matched2	matched	0.4650
+sl	XLNET	sequence	cosine	standard	standard	0.4767
+sl	XLNET	sequence	cosine	temporal	temporal	0.5787
+sl	XLNET	sequence	pair	matched0	matched	0.4929
+sl	XLNET	sequence	pair	matched1	matched	0.4713
+sl	XLNET	sequence	pair	matched2	matched	0.5837
+sl	XLNET	sequence	pair	standard	standard	0.6851
+sl	XLNET	sequence	pair	temporal	temporal	0.4342
+sl	XLNET	sequence	svc	matched0	matched	0.5542
+sl	XLNET	sequence	svc	standard	standard	0.7398
+sl	XLNET	sequence	svc	temporal	temporal	0.4587

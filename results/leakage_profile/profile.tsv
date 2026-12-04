@@ -1,0 +1,36 @@
+benchmark	statistic	value
+go	B2 homologous positives	0.2555
+go	B3 positives sharing an article	0.4323
+go	B4 redundant terms	0.4471
+go	C1 popularity AUROC	0.6778
+go	C2 multifunctionality AUROC	0.7192
+go	C4 negatives with no experimental annotation	0.3234
+go	C4 negatives in 2021 that are positives in 2026	0.0037
+ggi	B1 test pairs with no gene seen in training	1.0000
+ggi	B2 test positives with a homologous training positive	0.0968
+ggi	C1 popularity AUROC	0.6998
+ggi	C2 multifunctionality AUROC	0.6878
+ggi	C3 test occurrence AUROC	0.9045
+ggi	C3 positives touching the 3 top genes	0.0499
+ggi	B7 test pairs duplicated within_test	0.0024
+ggi	B7 test pairs duplicated in_train	0.0000
+sl	B1 test pairs with no gene seen in training	1.0000
+sl	B2 test positives with a homologous training positive	0.0000
+sl	B3 test positives sharing a study with training	0.3370
+sl	C1 popularity AUROC	0.8542
+sl	C2 multifunctionality AUROC	0.6982
+sl	C3 test occurrence AUROC	0.9127
+sl	C3 positives touching the 3 top genes	0.8518
+sl	B7 test pairs duplicated within_test	0.0000
+sl	B7 test pairs duplicated in_train	0.0000
+sl	A1 test positives published before 2020	0.9765
+ng	B1 test pairs with no gene seen in training	1.0000
+ng	B2 test positives with a homologous training positive	0.0765
+ng	B3 test positives sharing a study with training	0.8433
+ng	C1 popularity AUROC	0.7246
+ng	C2 multifunctionality AUROC	0.6088
+ng	C3 test occurrence AUROC	0.8601
+ng	C3 positives touching the 3 top genes	0.5031
+ng	B7 test pairs duplicated within_test	0.0000
+ng	B7 test pairs duplicated in_train	0.0000
+ng	A1 test positives published before 2020	0.3681

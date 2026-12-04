@@ -1,0 +1,163 @@
+term	name	train_positive	test_positive	test_excluded	annotated	cutoff_date	current_release
+GO:0000209	protein polyubiquitination	80	11	16	121	2021-02-16	237
+GO:0000377	RNA splicing, via transesterification reactions with bulged adenosine as nucleophile	72	5	4	117	2021-02-16	237
+GO:0001817	regulation of cytokine production	307	11	21	285	2021-02-16	237
+GO:0001818	negative regulation of cytokine production	111	7	8	117	2021-02-16	237
+GO:0002376	immune system process	434	27	40	1313	2021-02-16	237
+GO:0002521	leukocyte differentiation	59	5	11	255	2021-02-16	237
+GO:0002683	negative regulation of immune system process	143	26	33	294	2021-02-16	237
+GO:0002684	positive regulation of immune system process	308	23	41	468	2021-02-16	237
+GO:0002757	immune response-activating signaling pathway	69	5	25	241	2021-02-16	237
+GO:0003006	developmental process involved in reproduction	69	14	6	612	2021-02-16	237
+GO:0003008	system process	294	6	14	1022	2021-02-16	237
+GO:0003341	cilium movement	22	5	4	109	2021-02-16	237
+GO:0006163	purine nucleotide metabolic process	74	9	4	159	2021-02-16	237
+GO:0006281	DNA repair	133	6	16	201	2021-02-16	237
+GO:0006338	chromatin remodeling	67	7	80	251	2021-02-16	237
+GO:0006366	transcription by RNA polymerase II	43	6	31	207	2021-02-16	237
+GO:0006396	RNA processing	192	10	14	386	2021-02-16	237
+GO:0006401	RNA catabolic process	43	10	8	118	2021-02-16	237
+GO:0006417	regulation of translation	108	10	15	123	2021-02-16	237
+GO:0006793	phosphorus metabolic process	232	14	25	434	2021-02-16	237
+GO:0006885	regulation of pH	22	6	7	55	2021-02-16	237
+GO:0006897	endocytosis	100	5	13	335	2021-02-16	237
+GO:0006954	inflammatory response	54	5	12	370	2021-02-16	237
+GO:0006979	response to oxidative stress	103	15	12	185	2021-02-16	237
+GO:0006996	organelle organization	722	43	99	1193	2021-02-16	237
+GO:0007010	cytoskeleton organization	294	9	38	576	2021-02-16	237
+GO:0007017	microtubule-based process	189	10	22	396	2021-02-16	237
+GO:0007018	microtubule-based movement	53	6	9	234	2021-02-16	237
+GO:0007033	vacuole organization	36	5	5	58	2021-02-16	237
+GO:0007166	cell surface receptor signaling pathway	451	7	31	1281	2021-02-16	237
+GO:0007188	adenylate cyclase-modulating G protein-coupled receptor signaling pathway	59	9	17	136	2021-02-16	237
+GO:0007193	adenylate cyclase-inhibiting G protein-coupled receptor signaling pathway	23	9	11	53	2021-02-16	237
+GO:0007283	spermatogenesis	21	13	3	399	2021-02-16	237
+GO:0007399	nervous system development	227	6	7	1350	2021-02-16	237
+GO:0008033	tRNA processing	44	5	4	47	2021-02-16	237
+GO:0008283	cell population proliferation	88	5	8	280	2021-02-16	237
+GO:0008654	phospholipid biosynthetic process	50	5	9	144	2021-02-16	237
+GO:0009056	catabolic process	500	30	109	964	2021-02-16	237
+GO:0009636	response to toxic substance	31	6	16	167	2021-02-16	237
+GO:0009653	anatomical structure morphogenesis	310	5	11	1248	2021-02-16	237
+GO:0009895	negative regulation of catabolic process	112	11	33	93	2021-02-16	237
+GO:0009896	positive regulation of catabolic process	178	10	39	179	2021-02-16	237
+GO:0010256	endomembrane system organization	125	8	8	225	2021-02-16	237
+GO:0010467	gene expression	470	30	91	996	2021-02-16	237
+GO:0010506	regulation of autophagy	107	9	29	131	2021-02-16	237
+GO:0010628	positive regulation of gene expression	463	8	60	408	2021-02-16	237
+GO:0010629	negative regulation of gene expression	325	18	48	432	2021-02-16	237
+GO:0010638	positive regulation of organelle organization	171	8	36	133	2021-02-16	237
+GO:0010639	negative regulation of organelle organization	108	5	18	93	2021-02-16	237
+GO:0015748	organophosphate ester transport	43	5	6	66	2021-02-16	237
+GO:0016050	vesicle organization	65	5	6	164	2021-02-16	237
+GO:0016071	mRNA metabolic process	119	8	32	297	2021-02-16	237
+GO:0016192	vesicle-mediated transport	230	6	14	895	2021-02-16	237
+GO:0016236	macroautophagy	47	9	13	89	2021-02-16	237
+GO:0016239	positive regulation of macroautophagy	26	5	15	17	2021-02-16	237
+GO:0016477	cell migration	220	6	16	486	2021-02-16	237
+GO:0016485	protein processing	60	5	7	97	2021-02-16	237
+GO:0019216	regulation of lipid metabolic process	88	7	20	153	2021-02-16	237
+GO:0019221	cytokine-mediated signaling pathway	93	5	14	430	2021-02-16	237
+GO:0022411	cellular component disassembly	67	11	25	175	2021-02-16	237
+GO:0022618	protein-RNA complex assembly	48	10	10	69	2021-02-16	237
+GO:0030003	intracellular monoatomic cation homeostasis	102	8	23	197	2021-02-16	237
+GO:0030111	regulation of Wnt signaling pathway	125	5	4	132	2021-02-16	237
+GO:0030155	regulation of cell adhesion	295	5	24	309	2021-02-16	237
+GO:0030163	protein catabolic process	166	22	74	331	2021-02-16	237
+GO:0030334	regulation of cell migration	399	6	18	299	2021-02-16	237
+GO:0031333	negative regulation of protein-containing complex assembly	45	6	5	53	2021-02-16	237
+GO:0031334	positive regulation of protein-containing complex assembly	79	5	9	74	2021-02-16	237
+GO:0031347	regulation of defense response	236	44	65	467	2021-02-16	237
+GO:0031348	negative regulation of defense response	72	12	23	192	2021-02-16	237
+GO:0032008	positive regulation of TOR signaling	22	9	17	11	2021-02-16	237
+GO:0032479	regulation of type I interferon production	46	9	12	52	2021-02-16	237
+GO:0032879	regulation of localization	647	18	80	808	2021-02-16	237
+GO:0033036	macromolecule localization	477	19	74	979	2021-02-16	237
+GO:0033043	regulation of organelle organization	371	13	65	357	2021-02-16	237
+GO:0033365	protein localization to organelle	179	16	40	203	2021-02-16	237
+GO:0033554	cellular response to stress	520	22	66	625	2021-02-16	237
+GO:0034502	protein localization to chromosome	22	6	8	8	2021-02-16	237
+GO:0034504	protein localization to nucleus	49	5	9	52	2021-02-16	237
+GO:0035556	intracellular signal transduction	363	8	78	1004	2021-02-16	237
+GO:0039531	regulation of cytoplasmic pattern recognition receptor signaling pathway	23	29	17	29	2021-02-16	237
+GO:0042110	T cell activation	37	7	20	179	2021-02-16	237
+GO:0042176	regulation of protein catabolic process	137	14	32	124	2021-02-16	237
+GO:0042254	ribosome biogenesis	49	12	4	140	2021-02-16	237
+GO:0042592	homeostatic process	300	13	46	746	2021-02-16	237
+GO:0042594	response to starvation	62	5	8	131	2021-02-16	237
+GO:0043068	positive regulation of programmed cell death	214	7	18	237	2021-02-16	237
+GO:0043069	negative regulation of programmed cell death	299	6	24	367	2021-02-16	237
+GO:0043161	proteasome-mediated ubiquitin-dependent protein catabolic process	61	19	36	175	2021-02-16	237
+GO:0043207	response to external biotic stimulus	348	19	37	609	2021-02-16	237
+GO:0043412	macromolecule modification	724	8	19	994	2021-02-16	237
+GO:0044085	cellular component biogenesis	646	40	115	1235	2021-02-16	237
+GO:0044087	regulation of cellular component biogenesis	342	18	56	348	2021-02-16	237
+GO:0044089	positive regulation of cellular component biogenesis	176	10	28	192	2021-02-16	237
+GO:0044281	small molecule metabolic process	442	8	18	691	2021-02-16	237
+GO:0044788	host-mediated perturbation of viral process	26	7	6	6	2021-02-16	237
+GO:0045087	innate immune response	131	17	28	428	2021-02-16	237
+GO:0045089	positive regulation of innate immune response	90	21	28	163	2021-02-16	237
+GO:0045321	leukocyte activation	94	8	24	615	2021-02-16	237
+GO:0045824	negative regulation of innate immune response	34	7	10	13	2021-02-16	237
+GO:0045934	negative regulation of nucleobase-containing compound metabolic process	550	5	55	500	2021-02-16	237
+GO:0046496	nicotinamide nucleotide metabolic process	20	6	3	54	2021-02-16	237
+GO:0046907	intracellular transport	255	9	24	588	2021-02-16	237
+GO:0048024	regulation of mRNA splicing, via spliceosome	39	5	4	40	2021-02-16	237
+GO:0048284	organelle fusion	24	6	9	54	2021-02-16	237
+GO:0048285	organelle fission	84	5	7	153	2021-02-16	237
+GO:0048468	cell development	240	13	26	1342	2021-02-16	237
+GO:0048585	negative regulation of response to stimulus	583	37	112	719	2021-02-16	237
+GO:0048646	anatomical structure formation involved in morphogenesis	138	5	10	530	2021-02-16	237
+GO:0048731	system development	513	10	18	2015	2021-02-16	237
+GO:0050727	regulation of inflammatory response	78	9	19	311	2021-02-16	237
+GO:0050728	negative regulation of inflammatory response	32	5	12	182	2021-02-16	237
+GO:0050729	positive regulation of inflammatory response	29	6	14	86	2021-02-16	237
+GO:0050821	protein stabilization	102	7	8	48	2021-02-16	237
+GO:0050854	regulation of antigen receptor-mediated signaling pathway	27	5	12	20	2021-02-16	237
+GO:0050865	regulation of cell activation	158	5	18	318	2021-02-16	237
+GO:0051050	positive regulation of transport	279	7	21	377	2021-02-16	237
+GO:0051129	negative regulation of cellular component organization	216	15	31	294	2021-02-16	237
+GO:0051130	positive regulation of cellular component organization	355	15	53	441	2021-02-16	237
+GO:0051240	positive regulation of multicellular organismal process	493	8	40	776	2021-02-16	237
+GO:0051241	negative regulation of multicellular organismal process	315	13	34	555	2021-02-16	237
+GO:0051247	positive regulation of protein metabolic process	486	7	39	352	2021-02-16	237
+GO:0051248	negative regulation of protein metabolic process	297	8	23	290	2021-02-16	237
+GO:0051254	positive regulation of RNA metabolic process	678	5	49	587	2021-02-16	237
+GO:0051260	protein homooligomerization	67	6	16	70	2021-02-16	237
+GO:0051604	protein maturation	119	11	38	268	2021-02-16	237
+GO:0051607	defense response to virus	69	17	23	97	2021-02-16	237
+GO:0051640	organelle localization	117	6	13	168	2021-02-16	237
+GO:0051656	establishment of organelle localization	43	6	5	151	2021-02-16	237
+GO:0051668	localization within membrane	134	6	24	268	2021-02-16	237
+GO:0051726	regulation of cell cycle	348	5	81	400	2021-02-16	237
+GO:0060271	cilium assembly	91	6	9	123	2021-02-16	237
+GO:0060341	regulation of cellular localization	147	6	13	203	2021-02-16	237
+GO:0061024	membrane organization	151	15	12	391	2021-02-16	237
+GO:0061136	regulation of proteasomal protein catabolic process	59	13	14	66	2021-02-16	237
+GO:0062012	regulation of small molecule metabolic process	100	8	20	149	2021-02-16	237
+GO:0062208	positive regulation of pattern recognition receptor signaling pathway	20	16	10	21	2021-02-16	237
+GO:0065003	protein-containing complex assembly	316	22	75	555	2021-02-16	237
+GO:0065008	regulation of biological quality	800	22	50	1438	2021-02-16	237
+GO:0070887	cellular response to chemical stimulus	569	13	80	887	2021-02-16	237
+GO:0070925	organelle assembly	206	23	36	334	2021-02-16	237
+GO:0070936	protein K48-linked ubiquitination	26	7	17	6	2021-02-16	237
+GO:0071705	nitrogen compound transport	139	10	16	234	2021-02-16	237
+GO:0072594	establishment of protein localization to organelle	62	5	12	164	2021-02-16	237
+GO:0072659	protein localization to plasma membrane	60	5	7	56	2021-02-16	237
+GO:0090304	nucleic acid metabolic process	506	25	48	884	2021-02-16	237
+GO:0090407	organophosphate biosynthetic process	94	9	18	284	2021-02-16	237
+GO:0097435	supramolecular fiber organization	120	8	21	308	2021-02-16	237
+GO:0120035	regulation of plasma membrane bounded cell projection organization	142	5	15	356	2021-02-16	237
+GO:0140694	membraneless organelle assembly	89	14	25	133	2021-02-16	237
+GO:1901137	carbohydrate derivative biosynthetic process	119	10	32	228	2021-02-16	237
+GO:1901224	positive regulation of non-canonical NF-kappaB signal transduction	32	5	4	19	2021-02-16	237
+GO:1901699	cellular response to nitrogen compound	153	5	16	320	2021-02-16	237
+GO:1901701	cellular response to oxygen-containing compound	277	8	32	557	2021-02-16	237
+GO:1902532	negative regulation of intracellular signal transduction	218	28	86	204	2021-02-16	237
+GO:1902533	positive regulation of intracellular signal transduction	402	28	108	346	2021-02-16	237
+GO:1902850	microtubule cytoskeleton organization involved in mitosis	42	5	4	81	2021-02-16	237
+GO:1903047	mitotic cell cycle process	170	8	18	239	2021-02-16	237
+GO:1903311	regulation of mRNA metabolic process	100	12	17	147	2021-02-16	237
+GO:1903530	regulation of secretion by cell	160	5	3	304	2021-02-16	237
+GO:1903828	negative regulation of protein localization	65	7	15	67	2021-02-16	237
+GO:1903829	positive regulation of protein localization	151	5	40	154	2021-02-16	237

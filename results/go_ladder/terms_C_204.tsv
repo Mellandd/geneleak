@@ -1,0 +1,48 @@
+go_id	name	n_pos	n_new	n_new_post	n_circular_only
+GO:0000792	heterochromatin	38	11	5	0
+GO:0005881	cytoplasmic microtubule	41	14	14	0
+GO:0005930	axoneme	46	16	10	0
+GO:0005811	lipid droplet	48	7	7	0
+GO:0005684	U2-type spliceosomal complex	50	13	12	12
+GO:0071013	catalytic step 2 spliceosome	56	9	9	9
+GO:0030027	lamellipodium	61	6	5	0
+GO:0090734	site of DNA damage	64	23	5	0
+GO:0036126	sperm flagellum	66	31	7	0
+GO:0000776	kinetochore	71	20	8	9
+GO:1902554	serine/threonine protein kinase complex	75	20	6	32
+GO:0031901	early endosome membrane	91	28	7	0
+GO:0099503	secretory vesicle	94	12	6	0
+GO:0098562	cytoplasmic side of membrane	106	48	9	2
+GO:0031461	cullin-RING ubiquitin ligase complex	107	25	5	5
+GO:0009925	basal plasma membrane	123	20	6	0
+GO:0031252	cell leading edge	131	9	5	0
+GO:0005759	mitochondrial matrix	142	22	6	0
+GO:0098687	chromosomal region	144	29	10	10
+GO:0005874	microtubule	149	21	13	0
+GO:0061695	transferase complex, transferring phosphorus-containing groups	154	29	8	49
+GO:0016324	apical plasma membrane	174	24	5	0
+GO:0000139	Golgi membrane	181	45	5	0
+GO:1902495	transmembrane transporter complex	190	56	7	42
+GO:0010008	endosome membrane	227	41	9	0
+GO:0005765	lysosomal membrane	229	58	14	0
+GO:0031966	mitochondrial membrane	231	44	6	0
+GO:0043235	signaling receptor complex	251	51	10	69
+GO:1990904	ribonucleoprotein complex	256	20	12	11
+GO:0005929	cilium	277	62	14	0
+GO:0098797	plasma membrane protein complex	282	42	8	53
+GO:0005813	centrosome	316	37	5	3
+GO:0000785	chromatin	332	68	14	4
+GO:0098590	plasma membrane region	407	62	13	0
+GO:0005789	endoplasmic reticulum membrane	423	64	8	3
+GO:0005730	nucleolus	440	89	8	3
+GO:1990234	transferase complex	459	97	22	86
+GO:0140535	intracellular protein-containing complex	462	62	14	52
+GO:0098796	membrane protein complex	564	124	27	109
+GO:0005794	Golgi apparatus	571	57	11	1
+GO:0030054	cell junction	582	39	5	0
+GO:0140513	nuclear protein-containing complex	627	117	31	105
+GO:0099080	supramolecular complex	658	79	23	18
+GO:0031410	cytoplasmic vesicle	684	51	15	0
+GO:0098588	bounding membrane of organelle	724	119	25	0
+GO:0005856	cytoskeleton	808	51	6	10
+GO:0005739	mitochondrion	865	127	78	0

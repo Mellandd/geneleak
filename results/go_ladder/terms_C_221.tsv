@@ -1,0 +1,7 @@
+go_id	name	n_pos	n_new	n_new_post	n_circular_only
+GO:0005684	U2-type spliceosomal complex	50	12	6	12
+GO:0005765	lysosomal membrane	229	23	9	0
+GO:0000785	chromatin	332	19	8	4
+GO:0140513	nuclear protein-containing complex	627	30	5	105
+GO:0098588	bounding membrane of organelle	724	43	9	0
+GO:1902494	catalytic complex	886	123	8	179

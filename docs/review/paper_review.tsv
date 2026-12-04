@@ -1,0 +1,256 @@
+paper	year	type	status	note
+Gene2vec	2019	A1	na	co-expression model, reads no literature
+Gene2vec	2019	A2	na	expression-only input
+Gene2vec	2019	A3	no	GGI labels accept IPI and TAS
+Gene2vec	2019	A4	na	no language model
+Gene2vec	2019	B1	yes	gene-disjoint GGI split
+Gene2vec	2019	B2	no	no gene-family control
+Gene2vec	2019	B3	na	no source studies
+Gene2vec	2019	B4	na	pairs sharing any term
+Gene2vec	2019	B5	na	no graph
+Gene2vec	2019	B6	na	no set comparison
+Gene2vec	2019	B7	no	51 repeated test pairs
+Gene2vec	2019	C1	no	no popularity baseline
+Gene2vec	2019	C2	no	no multifunctionality control
+Gene2vec	2019	C3	no	each gene's frequency in the test set gives AUROC 0.90
+Gene2vec	2019	C4	unknown	does not describe how negative genes are chosen
+Gene2vec	2019	D1	no	MSigDB C2 clustering is used both to choose hyperparameters and to evaluate
+Gene2vec	2019	D2	na	creates the benchmark
+BioConceptVec	2020	A1	no	no temporal control
+BioConceptVec	2020	A2	partial	evaluates with the STRING combined score, which includes mining of the same abstracts; adds an experimental-only set
+BioConceptVec	2020	A3	na	text model
+BioConceptVec	2020	A4	na	own word2vec, no large language model
+BioConceptVec	2020	B1	no	random 70/30 pair split: the same genes in training and test
+BioConceptVec	2020	B2	no	no homology control
+BioConceptVec	2020	B3	na	no source studies
+BioConceptVec	2020	B4	na	no ontology in the pair tasks
+BioConceptVec	2020	B5	na	no graph
+BioConceptVec	2020	B6	na	no set comparison
+BioConceptVec	2020	B7	unknown	not described
+BioConceptVec	2020	C1	no	no popularity baseline
+BioConceptVec	2020	C2	no	no multifunctionality control
+BioConceptVec	2020	C3	unknown	does not describe the negatives
+BioConceptVec	2020	C4	unknown	does not describe the negatives
+BioConceptVec	2020	D1	unknown	not described
+BioConceptVec	2020	D2	na	own tasks
+Mashup	2016	A1	no	no temporal holdout
+Mashup	2016	A2	partial	excludes the STRING text-mining channel but keeps the curated-database one
+Mashup	2016	A3	no	no evidence-code filter
+Mashup	2016	A4	na	no language model
+Mashup	2016	B1	na	gene-level task
+Mashup	2016	B2	no	random 80/20 split
+Mashup	2016	B3	no	does not consider articles shared between positives
+Mashup	2016	B4	yes	removes terms with Jaccard > 0.1 within each level
+Mashup	2016	B5	na	no derived relations in the task
+Mashup	2016	B6	na	no set comparison
+Mashup	2016	B7	na	gene-level task
+Mashup	2016	C1	no	no popularity baseline
+Mashup	2016	C2	no	no multifunctionality control
+Mashup	2016	C3	na	gene-level task
+Mashup	2016	C4	unknown	does not describe the negatives
+Mashup	2016	D1	unknown	not described
+Mashup	2016	D2	na	own tasks
+Geneformer	2023	A1	yes	tests without retraining on later external data
+Geneformer	2023	A2	yes	repeats fine-tuning with cells inside and outside the pretraining corpus
+Geneformer	2023	A3	na	labels not inferred from expression
+Geneformer	2023	A4	na	no language model
+Geneformer	2023	B1	na	gene-level tasks
+Geneformer	2023	B2	no	random folds without grouping transcription-factor families
+Geneformer	2023	B3	na	no source studies
+Geneformer	2023	B4	na	no ontology
+Geneformer	2023	B5	na	no derived relations
+Geneformer	2023	B6	na	no set comparison
+Geneformer	2023	B7	na	gene-level tasks
+Geneformer	2023	C1	no	compares with expression models, not with popularity
+Geneformer	2023	C2	no	no multifunctionality control
+Geneformer	2023	C3	na	gene-level tasks
+Geneformer	2023	C4	na	classes defined in the sources
+Geneformer	2023	D1	unknown	not described
+Geneformer	2023	D2	na	own tasks
+scGPT	2024	A1	na	expression model
+scGPT	2024	A2	no	does not say whether the perturbation data were in pretraining
+scGPT	2024	A3	na	no evidence codes
+scGPT	2024	A4	na	no language model
+scGPT	2024	B1	yes	the perturbation test uses unseen genes
+scGPT	2024	B2	no	no homology control
+scGPT	2024	B3	na	one study per evaluation
+scGPT	2024	B4	na	no ontology as label
+scGPT	2024	B5	na	no derived relations
+scGPT	2024	B6	na	no set comparison
+scGPT	2024	B7	na	no pairs
+scGPT	2024	C1	no	validates the networks with well-known genes (HLA, CD), no baseline
+scGPT	2024	C2	na	no function tasks
+scGPT	2024	C3	na	no pairs with negatives
+scGPT	2024	C4	na	no negatives
+scGPT	2024	D1	unknown	not described
+scGPT	2024	D2	no	reuses the GEARS perturbation data without discussion
+GenePT	2024	A1	no	dismisses leakage because the labels were published after the embedding model
+GenePT	2024	A2	partial	only controls pairs named together in an abstract
+GenePT	2024	A3	na	text model
+GenePT	2024	A4	no	GPT embeddings without control models
+GenePT	2024	B1	yes	gene-disjoint GGI
+GenePT	2024	B2	no	no homology control
+GenePT	2024	B3	na	no source studies
+GenePT	2024	B4	na	no ontology as label
+GenePT	2024	B5	na	no derived relations
+GenePT	2024	B6	na	no set comparison
+GenePT	2024	B7	no	inherits the GGI duplicates
+GenePT	2024	C1	no	only random embeddings as control
+GenePT	2024	C2	no	no multifunctionality control
+GenePT	2024	C3	no	inherits the GGI frequency shortcut
+GenePT	2024	C4	unknown	does not describe the negatives of its other tasks
+GenePT	2024	D1	unknown	not described
+GenePT	2024	D2	no	reuses the 2019 GGI
+GeneCompass	2024	A1	na	expression model
+GeneCompass	2024	A2	partial	deduplicates network labels against its earlier network (PECA), but not other earlier sources
+GeneCompass	2024	A3	na	no evidence codes
+GeneCompass	2024	A4	na	no language model
+GeneCompass	2024	B1	unknown	does not describe the splits
+GeneCompass	2024	B2	unknown	uses gene families as input and does not describe the splits
+GeneCompass	2024	B3	na	no source studies
+GeneCompass	2024	B4	na	no ontology as label
+GeneCompass	2024	B5	na	no derived relations
+GeneCompass	2024	B6	na	no set comparison
+GeneCompass	2024	B7	unknown	not described
+GeneCompass	2024	C1	no	compares with other models, no trivial baseline
+GeneCompass	2024	C2	unknown	not described
+GeneCompass	2024	C3	unknown	does not describe the negatives
+GeneCompass	2024	C4	unknown	does not describe the negatives
+GeneCompass	2024	D1	unknown	does not describe the data used to tune the network threshold
+GeneCompass	2024	D2	no	reuses the Geneformer tasks without discussion
+Zhong et al.	2025	A1	partial	holdout by annotation date, not publication date
+Zhong et al.	2025	A2	no	does not check whether the models' sources contain the labels
+Zhong et al.	2025	A3	no	the experimental filter includes IEP, HEP and IPI
+Zhong et al.	2025	A4	no	v2 removes the v1 caveat about GenePT
+Zhong et al.	2025	B1	yes	gene-disjoint pair tasks
+Zhong et al.	2025	B2	no	no homology control
+Zhong et al.	2025	B3	no	mixes BioGRID screens across folds
+Zhong et al.	2025	B4	yes	reduces terms with the AGR slim
+Zhong et al.	2025	B5	na	no derived relations
+Zhong et al.	2025	B6	partial	removes shared genes in KEGG–GO, not in disease–tissue
+Zhong et al.	2025	B7	yes	deduplicated pairs
+Zhong et al.	2025	C1	no	no popularity baseline
+Zhong et al.	2025	C2	no	no multifunctionality control
+Zhong et al.	2025	C3	no	uniform negatives with hubs (KRAS in 62% of pairs)
+Zhong et al.	2025	C4	yes	negatives among genes annotated to other terms
+Zhong et al.	2025	D1	yes	nested validation
+Zhong et al.	2025	D2	na	new benchmark
+Kan-Tor et al.	2024	A1	no	no temporal control
+Kan-Tor et al.	2024	A2	no	NCBI summaries may contain the label; not analysed
+Kan-Tor et al.	2024	A3	na	no evidence codes
+Kan-Tor et al.	2024	A4	no	language-model embeddings, not controlled
+Kan-Tor et al.	2024	B1	na	gene-level tasks
+Kan-Tor et al.	2024	B2	no	random gene cross-validation
+Kan-Tor et al.	2024	B3	na	no source studies
+Kan-Tor et al.	2024	B4	unknown	does not address label redundancy
+Kan-Tor et al.	2024	B5	na	no derived relations
+Kan-Tor et al.	2024	B6	na	no set comparison
+Kan-Tor et al.	2024	B7	unknown	not described
+Kan-Tor et al.	2024	C1	no	acknowledges literature bias towards popular genes, no baseline
+Kan-Tor et al.	2024	C2	no	no multifunctionality control
+Kan-Tor et al.	2024	C3	na	gene-level tasks
+Kan-Tor et al.	2024	C4	unknown	does not describe the negatives
+Kan-Tor et al.	2024	D1	yes	linear models without hyperparameter tuning
+Kan-Tor et al.	2024	D2	partial	reuses tasks from earlier papers
+GenePT Revisited	2026	A1	no	no temporal control
+GenePT Revisited	2026	A2	no	summaries may describe the GO labels of the GGI; not analysed
+GenePT Revisited	2026	A3	na	text model
+GenePT Revisited	2026	A4	no	encoders trained on web text, no contamination control
+GenePT Revisited	2026	B1	unknown	does not describe the GGI split
+GenePT Revisited	2026	B2	unknown	does not describe the splits
+GenePT Revisited	2026	B3	unknown	not described
+GenePT Revisited	2026	B4	na	no ontology as label
+GenePT Revisited	2026	B5	na	no derived relations
+GenePT Revisited	2026	B6	na	no set comparison
+GenePT Revisited	2026	B7	unknown	not described
+GenePT Revisited	2026	C1	no	only random embeddings as control
+GenePT Revisited	2026	C2	no	GGI is defined by shared GO terms; not controlled
+GenePT Revisited	2026	C3	unknown	does not describe the GGI negatives
+GenePT Revisited	2026	C4	unknown	does not describe the negatives
+GenePT Revisited	2026	D1	partial	PCA is fitted on training data only; the rest of the tuning is not described
+GenePT Revisited	2026	D2	no	reuses the GO-derived GGI of Du et al. (2019)
+Brechtmann et al.	2023	A1	no	only a post-hoc check of five predictions
+Brechtmann et al.	2023	A2	partial	adds a STRING variant without curated databases or text mining
+Brechtmann et al.	2023	A3	unknown	PoPS pathways include GO; not discussed
+Brechtmann et al.	2023	A4	na	no language model
+Brechtmann et al.	2023	B1	na	gene-level tasks
+Brechtmann et al.	2023	B2	no	random gene cross-validation
+Brechtmann et al.	2023	B3	no	acknowledges that older GWAS are in STRING; not controlled
+Brechtmann et al.	2023	B4	unknown	does not address HPO term redundancy
+Brechtmann et al.	2023	B5	unknown	does not discuss whether HPO annotations are inferred from others
+Brechtmann et al.	2023	B6	na	no set comparison
+Brechtmann et al.	2023	B7	na	gene-level tasks
+Brechtmann et al.	2023	C1	partial	stratifies by number of publications, no baseline
+Brechtmann et al.	2023	C2	no	no multifunctionality control
+Brechtmann et al.	2023	C3	na	gene-level tasks
+Brechtmann et al.	2023	C4	no	takes unannotated genes as negatives and acknowledges it
+Brechtmann et al.	2023	D1	yes	nested cross-validation
+Brechtmann et al.	2023	D2	no	reuses the EMOGI splits
+scEval (Liu et al.)	2026	A1	na	expression models
+scEval (Liu et al.)	2026	A2	partial	tabulates whether evaluation data were in pretraining, without excluding them
+scEval (Liu et al.)	2026	A3	na	no GO labels
+scEval (Liu et al.)	2026	A4	na	no gene-level language models
+scEval (Liu et al.)	2026	B1	partial	gene split for function; perturbations seen in the test
+scEval (Liu et al.)	2026	B2	unknown	does not describe how genes are split
+scEval (Liu et al.)	2026	B3	unknown	not described
+scEval (Liu et al.)	2026	B4	na	no ontology as label
+scEval (Liu et al.)	2026	B5	na	no derived relations
+scEval (Liu et al.)	2026	B6	na	no set comparison
+scEval (Liu et al.)	2026	B7	na	gene-level tasks
+scEval (Liu et al.)	2026	C1	no	no popularity baseline
+scEval (Liu et al.)	2026	C2	no	no multifunctionality control
+scEval (Liu et al.)	2026	C3	na	no pairs with negatives
+scEval (Liu et al.)	2026	C4	unknown	not clearly described
+scEval (Liu et al.)	2026	D1	unknown	sweeps hyperparameters without describing the validation set
+scEval (Liu et al.)	2026	D2	no	reuses Geneformer tasks and GEARS data
+scELMo	2026	A1	no	no temporal control
+scELMo	2026	A2	no	GPT-3.5-written descriptions may repeat the label; not checked
+scELMo	2026	A3	na	text model
+scELMo	2026	A4	no	GPT-3.5 embeddings, no contamination control
+scELMo	2026	B1	unknown	does not describe the GEARS split
+scELMo	2026	B2	no	random 80/20 gene split
+scELMo	2026	B3	unknown	not described
+scELMo	2026	B4	na	no ontology as label
+scELMo	2026	B5	na	no derived relations
+scELMo	2026	B6	na	no set comparison
+scELMo	2026	B7	na	gene-level tasks
+scELMo	2026	C1	no	no popularity baseline
+scELMo	2026	C2	no	no multifunctionality control
+scELMo	2026	C3	na	no pairs with negatives
+scELMo	2026	C4	na	no negatives from unannotated genes
+scELMo	2026	D1	unknown	not described
+scELMo	2026	D2	no	reuses Geneformer tasks and public perturbation data
+PRISME	2025	A1	no	no temporal control
+PRISME	2025	A2	no	struc2vec is trained on STRING and the PPI task is labelled with STRING
+PRISME	2025	A3	no	accepts IEP and IPI with expression and network models
+PRISME	2025	A4	no	includes GenePT and BioLinkBERT without control
+PRISME	2025	B1	unknown	does not describe the splits
+PRISME	2025	B2	unknown	does not describe the splits
+PRISME	2025	B3	unknown	not described
+PRISME	2025	B4	no	six overlapping GO terms as separate tasks
+PRISME	2025	B5	na	no derived relations
+PRISME	2025	B6	na	no set comparison
+PRISME	2025	B7	unknown	not described
+PRISME	2025	C1	no	no popularity baseline
+PRISME	2025	C2	no	no multifunctionality control
+PRISME	2025	C3	unknown	does not describe the negatives
+PRISME	2025	C4	unknown	does not describe the negatives
+PRISME	2025	D1	unknown	not described
+PRISME	2025	D2	no	adapts the Gene2vec GGI and tasks of Kan-Tor et al.
+Gualdi et al.	2024	A1	no	no temporal control
+Gualdi et al.	2024	A2	partial	removes the 20% test set from the graph during search, but another experiment uses 100%
+Gualdi et al.	2024	A3	na	no evidence codes
+Gualdi et al.	2024	A4	na	no language model
+Gualdi et al.	2024	B1	no	random pair split: genes and diseases on both sides
+Gualdi et al.	2024	B2	unknown	not discussed
+Gualdi et al.	2024	B3	no	associations from the same article can fall on both sides
+Gualdi et al.	2024	B4	partial	one experiment separates ICD-9 classes
+Gualdi et al.	2024	B5	no	the graph links gene and disease through drugs and phenotypes; not discussed
+Gualdi et al.	2024	B6	na	no set comparison
+Gualdi et al.	2024	B7	unknown	not discussed
+Gualdi et al.	2024	C1	partial	acknowledges bias towards studied genes and stratifies by disease
+Gualdi et al.	2024	C2	no	no multifunctionality control
+Gualdi et al.	2024	C3	no	random negatives; acknowledges that the model learns degree
+Gualdi et al.	2024	C4	unknown	does not define the gene universe
+Gualdi et al.	2024	D1	partial	compares variants on the same test
+Gualdi et al.	2024	D2	na	own split

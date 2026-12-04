@@ -1,0 +1,8 @@
+method	auroc	source
+Test-set occurrence (no labels)	0.903	this audit
+GenePT (Chen & Zou)	0.820	reported
+GGIPNN, best (Du et al.)	0.770	reported
+Popularity, gene2pubmed to 2018	0.734	this audit
+Gene2vec, fixed (Du et al.)	0.720	reported
+Gene2vec, scGPT, Geneformer (GenePT paper)	0.660	reported
+Random embedding (GenePT paper)	0.510	reported

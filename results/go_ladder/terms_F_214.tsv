@@ -1,0 +1,11 @@
+go_id	name	n_pos	n_new	n_new_post	n_circular_only
+GO:1990756	ubiquitin-like ligase-substrate adaptor activity	70	40	5	3
+GO:0140104	molecular carrier activity	122	44	5	0
+GO:0004857	enzyme inhibitor activity	161	39	5	0
+GO:0140098	catalytic activity, acting on RNA	171	22	8	0
+GO:0097367	carbohydrate derivative binding	334	9	5	5
+GO:0030674	protein-macromolecule adaptor activity	387	209	28	24
+GO:0044877	protein-containing complex binding	463	27	7	99
+GO:0022857	transmembrane transporter activity	533	19	6	0
+GO:0003677	DNA binding	835	10	5	0
+GO:0098772	molecular function regulator activity	873	192	14	7

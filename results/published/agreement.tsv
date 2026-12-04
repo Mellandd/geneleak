@@ -1,0 +1,35 @@
+benchmark	variant	probe	evaluation	tau_vs_published	noise_median	noise_q05
+GO	BP 204	ridge	usual	0.792	0.895	0.838
+GO	BP 204	ridge	controlled (publication date)	0.582	0.895	0.838
+GO	BP 204	ridge	controlled (all)	0.568	0.895	0.838
+GO	BP 204	logistic	usual	0.815	0.895	0.838
+GO	BP 204	logistic	controlled (publication date)	0.542	0.895	0.838
+GO	BP 204	logistic	controlled (all)	0.485	0.895	0.838
+GO	BP 204	knn	usual	0.721	0.895	0.838
+GO	BP 204	knn	controlled (publication date)	0.585	0.895	0.838
+GO	BP 204	knn	controlled (all)	0.536	0.895	0.838
+GO	BP 214	ridge	usual	0.804	0.895	0.838
+GO	BP 214	ridge	controlled (publication date)	0.568	0.895	0.838
+GO	BP 214	ridge	controlled (all)	0.590	0.895	0.838
+GO	BP 214	logistic	usual	0.826	0.895	0.838
+GO	BP 214	logistic	controlled (publication date)	0.542	0.895	0.838
+GO	BP 214	logistic	controlled (all)	0.525	0.895	0.838
+GO	BP 214	knn	usual	0.698	0.895	0.838
+GO	BP 214	knn	controlled (publication date)	0.471	0.895	0.838
+GO	BP 214	knn	controlled (all)	0.440	0.895	0.838
+GO	BP 221	ridge	usual	0.812	0.895	0.838
+GO	BP 221	ridge	controlled (publication date)	0.425	0.895	0.838
+GO	BP 221	ridge	controlled (all)	0.471	0.895	0.838
+GO	BP 221	logistic	usual	0.832	0.895	0.838
+GO	BP 221	logistic	controlled (publication date)	0.428	0.895	0.838
+GO	BP 221	logistic	controlled (all)	0.499	0.895	0.838
+GO	BP 221	knn	usual	0.721	0.895	0.838
+GO	BP 221	knn	controlled (publication date)	0.391	0.895	0.838
+GO	BP 221	knn	controlled (all)	0.329	0.895	0.838
+OMIM		ridge	usual	0.821	0.926	0.895
+OMIM		ridge	controlled (all)	0.844	0.926	0.895
+OMIM		knn	usual	0.735	0.926	0.895
+OMIM		knn	controlled (all)	0.800	0.926	0.895
+SL		svc	usual	0.824		
+SL		pair	usual	0.451		
+NG		pair	usual	0.502		

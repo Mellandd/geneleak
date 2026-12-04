@@ -1,0 +1,44 @@
+model	family	homologous	not homologous
+AAC	sequence	0.8159	0.5926
+ALBERT	sequence	0.7348	0.5816
+APAAC	sequence	0.6540	0.5474
+BERT-BFD	sequence	0.8019	0.6176
+BERT-PFAM	sequence	0.7906	0.5983
+BIOCONCEPTVEC-CBOW	text	0.7081	0.5990
+BIOCONCEPTVEC-FASTTEXT	text	0.7936	0.6346
+BIOCONCEPTVEC-GLOVE	text	0.7041	0.5614
+BIOCONCEPTVEC-SKIP-GRAM	text	0.7621	0.6227
+BLAST	sequence	0.9157	0.6253
+CPC-PROT	sequence	0.7225	0.5960
+ESM2	sequence	0.8316	0.6409
+ESMB1	sequence	0.8604	0.6629
+ESMC-600M	sequence	0.7853	0.5690
+FROGS-ARCHS4	expression (bulk)	0.6684	0.5959
+GENE2VEC	expression (bulk)	0.6285	0.5622
+GENEPT-ADA	text	0.7273	0.6582
+GENEPT-MODEL3	text	0.6866	0.5865
+GF-12L30M	expression (single cell)	0.5308	0.5415
+GF-12L95M	expression (single cell)	0.5782	0.5404
+GF-12L95MCANCER	expression (single cell)	0.6096	0.5640
+GF-20L95M	expression (single cell)	0.6214	0.5493
+GF-6L30M	expression (single cell)	0.6428	0.5569
+GF-V2-104M	expression (single cell)	0.6557	0.5097
+GF-V2-316M	expression (single cell)	0.6585	0.5452
+HMMER	sequence	0.8775	0.6247
+KSEP	sequence	0.8323	0.5904
+LEARNED-VEC	sequence	0.7393	0.5425
+MASHUP	ppi	0.6656	0.4976
+MUT2VEC	mixed	0.6853	0.6016
+NODE2VEC	ppi	0.5890	0.5358
+PFAM	sequence	0.7847	0.5685
+PPI-RAW	ppi	0.5231	0.5605
+PROTVEC	sequence	0.6719	0.5401
+QWEN3-GENERIF	text	0.6526	0.6215
+QWEN3-SUMMARY	text	0.6508	0.5864
+SCGPT-HUMAN	expression (single cell)	0.6600	0.5582
+SCGPT-PANCANCER	expression (single cell)	0.6552	0.5642
+SEQVEC	sequence	0.8609	0.6330
+T5	sequence	0.8089	0.6124
+TCGA-EMBEDDING	expression (bulk)	0.5958	0.5805
+UNIREP	sequence	0.7352	0.6082
+XLNET	sequence	0.8634	0.6135
