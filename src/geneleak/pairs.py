@@ -38,7 +38,9 @@ def degree_matched_negatives(positives, reject, rng, max_rounds: int = 200):
                 left.append(np.array([a, b]))
             else:
                 taken.add(key)
-                out.append((a, b))
+                out.append(
+                    (a.item() if hasattr(a, "item") else a, b.item() if hasattr(b, "item") else b)
+                )
         stubs = np.concatenate(left) if left else np.array([], dtype=stubs.dtype)
     return out, len(stubs)
 
@@ -124,7 +126,7 @@ def query_sets(test_pos, candidates, known_train: set, min_pos: int) -> dict:
 
     Per-query evaluation: each query gene is scored against every candidate partner that is not
     a known training pair, and AUROC is computed within the query, so how often a gene appears
-    cannot separate the classes (practice iii of the paper).
+    cannot separate the classes (stage 2 of the paper's workflow).
     """
     partners = defaultdict(set)
     for a, b in test_pos:
@@ -159,3 +161,35 @@ def per_query_auroc(queries: dict, score) -> pd.DataFrame:
             }
         )
     return pd.DataFrame(rows)
+
+
+def per_query_auroc_from_scored(
+    scored_pairs, labels, scores, min_pos: int = 5, directed: bool = False
+) -> pd.DataFrame:
+    """Per-query-gene AUROC directly from already-scored test pairs.
+
+    Groups scored pairs by query gene (both endpoints unless `directed=True`) and computes
+    AUROC for every query with at least `min_pos` positives and at least one negative.
+    """
+    y = np.asarray(labels, dtype=int)
+    s = np.asarray(scores, dtype=float)
+    by_q: dict[str, list[tuple[int, float]]] = defaultdict(list)
+    for (a, b), yi, si in zip(scored_pairs, y, s, strict=True):
+        by_q[a].append((int(yi), float(si)))
+        if not directed and b != a:
+            by_q[b].append((int(yi), float(si)))
+    rows = []
+    for q in sorted(by_q):
+        ys = np.array([v[0] for v in by_q[q]], dtype=int)
+        ss = np.array([v[1] for v in by_q[q]], dtype=float)
+        n_pos = int(ys.sum())
+        if n_pos >= min_pos and n_pos < len(ys):
+            rows.append(
+                {
+                    "query": q,
+                    "n_pos": n_pos,
+                    "n_candidates": len(ys),
+                    "auroc": float(roc_auc_score(ys, ss)),
+                }
+            )
+    return pd.DataFrame(rows, columns=["query", "n_pos", "n_candidates", "auroc"])

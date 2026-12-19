@@ -1,0 +1,5 @@
+task	kind	probe	auroc_min	auroc_median	auroc_mean	auroc_max	auprc_min	auprc_median	auprc_mean	auprc_max	hits10_min	hits10_median	hits10_mean	hits10_max
+ng	folds	mlp	0.4706	0.5282	0.5362	0.6167	0.1823	0.2044	0.2110	0.2583	0.0912	0.1991	0.2144	0.4065
+ng	temporal	mlp	0.4751	0.5205	0.5182	0.5684	0.3492	0.3763	0.3750	0.4102	0.1983	0.3699	0.3836	0.5811
+sl	folds	mlp	0.4648	0.5097	0.5102	0.5914	0.2357	0.2627	0.2670	0.3065	0.0773	0.2723	0.2906	0.5364
+sl	folds	svc	0.4643	0.5004	0.5130	0.6070	0.2262	0.2609	0.2659	0.3260	0.0895	0.2645	0.2601	0.5518

@@ -3,9 +3,9 @@
 from pathlib import Path
 
 import pandas as pd
-import requests
 
 from geneleak import RAW_DIR
+from geneleak.sources._http import download_file
 
 GENE_INFO_URL = (
     "https://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz"
@@ -15,16 +15,7 @@ NCBI_DIR = RAW_DIR / "ncbi"
 
 
 def _download(url: str, dest: Path) -> Path:
-    if not dest.exists():
-        dest.parent.mkdir(parents=True, exist_ok=True)
-        tmp = dest.with_suffix(".part")
-        with requests.get(url, stream=True, timeout=300) as r:
-            r.raise_for_status()
-            with open(tmp, "wb") as f:
-                for chunk in r.iter_content(chunk_size=1 << 20):
-                    f.write(chunk)
-        tmp.rename(dest)
-    return dest
+    return download_file(url, dest, timeout=300)
 
 
 def download_gene_info(dest: Path = NCBI_DIR / "Homo_sapiens.gene_info.gz") -> Path:

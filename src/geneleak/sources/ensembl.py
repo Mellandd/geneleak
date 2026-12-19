@@ -4,9 +4,9 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-import requests
 
 from geneleak import RAW_DIR
+from geneleak.sources._http import download_file
 
 BIOMART_URL = "https://www.ensembl.org/biomart/martservice"
 ENSEMBL_DIR = RAW_DIR / "ensembl"
@@ -22,18 +22,13 @@ COLUMNS = ["gene", "paralog", "subtype", "perc_id", "perc_id_r1"]
 
 
 def download_paralogs(dest: Path = ENSEMBL_DIR / "human_paralogs.tsv") -> Path:
-    if not dest.exists():
-        dest.parent.mkdir(parents=True, exist_ok=True)
-        tmp = dest.with_suffix(".part")
-        with requests.get(
-            BIOMART_URL, params={"query": PARALOG_QUERY}, stream=True, timeout=3600
-        ) as r:
-            r.raise_for_status()
-            with open(tmp, "wb") as f:
-                for chunk in r.iter_content(chunk_size=1 << 20):
-                    f.write(chunk)
-        tmp.rename(dest)
-    return dest
+    return download_file(
+        BIOMART_URL,
+        dest,
+        params={"query": PARALOG_QUERY},
+        timeout=3600,
+        label="Ensembl human paralogues",
+    )
 
 
 def read_paralogs(path: Path, min_identity: float = 30.0) -> pd.DataFrame:

@@ -1,4 +1,4 @@
-"""Leakage statistics, one per type of the taxonomy (tab "Taxonomía" of the project doc).
+"""Leakage statistics, one per measurable type of the taxonomy (Table 1 of the paper).
 
 Each function measures one type of leakage on a benchmark as it is evaluated (its own split and
 negatives), so that the same number can be compared across benchmarks. Gene-level benchmarks
@@ -38,8 +38,14 @@ def homologous_positive_pairs(train_pos, test_pos, paralogs: dict) -> float:
     train = {frozenset(p) for p in train_pos}
     hits = 0
     for a, b in test_pos:
+        key = frozenset((a, b))
         ca, cb = {a} | paralogs.get(a, set()), {b} | paralogs.get(b, set())
-        if any(frozenset((x, y)) in train for x in ca for y in cb if (x, y) != (a, b) and x != y):
+        if any(
+            frozenset((x, y)) in train
+            for x in ca
+            for y in cb
+            if x != y and frozenset((x, y)) != key
+        ):
             hits += 1
     return hits / max(len(test_pos), 1)
 
@@ -122,7 +128,7 @@ def term_auroc(score: np.ndarray, pos: np.ndarray, neg: np.ndarray) -> float:
         p, n = pos[:, j], neg[:, j]
         if p.any() and n.any():
             out.append(roc_auc_score(p[p | n], s[p | n]))
-    return float(np.mean(out))
+    return float(np.mean(out)) if out else np.nan
 
 
 def multifunctionality(direct: dict[str, set[str]], genes, terms, ancestors) -> np.ndarray:

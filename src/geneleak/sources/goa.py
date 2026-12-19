@@ -9,6 +9,7 @@ import pandas as pd
 import requests
 
 from geneleak import RAW_DIR
+from geneleak.sources._http import download_file
 
 ARCHIVE_URL = "https://ftp.ebi.ac.uk/pub/databases/GO/goa/old/HUMAN/"
 GOA_DIR = RAW_DIR / "goa"
@@ -78,17 +79,7 @@ def list_releases() -> list[Release]:
 
 def download(release: Release) -> Path:
     """Download a release into data/raw/goa unless it is already there."""
-    if release.path.exists():
-        return release.path
-    release.path.parent.mkdir(parents=True, exist_ok=True)
-    tmp = release.path.with_suffix(".part")
-    with requests.get(release.url, stream=True, timeout=120) as r:
-        r.raise_for_status()
-        with open(tmp, "wb") as f:
-            for chunk in r.iter_content(chunk_size=1 << 20):
-                f.write(chunk)
-    tmp.rename(release.path)
-    return release.path
+    return download_file(release.url, release.path, timeout=120, label=release.filename)
 
 
 def read_gaf(path: Path, aspect: str | None = None, drop_not: bool = True) -> pd.DataFrame:

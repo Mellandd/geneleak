@@ -198,3 +198,39 @@ def test_cli_end_to_end(tmp_path):
     )
     prof = pd.read_csv(tmp_path / "profile.tsv", sep="\t")
     assert {"B1", "B2", "B7", "C3"} <= set(prof["code"])
+
+
+def test_cli_profile_genes_with_out_of_universe_exclude_and_missing_columns(tmp_path):
+    labels = pd.DataFrame({"gene": ["g0", "g1", "g2"], "term": ["T1", "T1", "T1"]})
+    labels.to_csv(tmp_path / "labels.tsv", sep="\t", index=False)
+    (tmp_path / "universe.txt").write_text("\n".join(f"g{i}" for i in range(10)))
+    # Include an out-of-universe gene in --exclude to verify it is skipped rather than crashing.
+    excl = pd.DataFrame({"gene": ["g3", "g_outside"], "term": ["T1", "T1"]})
+    excl.to_csv(tmp_path / "exclude.tsv", sep="\t", index=False)
+    pop = pd.DataFrame(
+        {"gene": [f"g{i}" for i in range(10)], "n": [100 - i * 10 for i in range(10)]}
+    )
+    pop.to_csv(tmp_path / "pop.tsv", sep="\t", index=False)
+
+    main(
+        [
+            "profile-genes",
+            "--labels",
+            str(tmp_path / "labels.tsv"),
+            "--universe",
+            str(tmp_path / "universe.txt"),
+            "--exclude",
+            str(tmp_path / "exclude.tsv"),
+            "--popularity",
+            str(tmp_path / "pop.tsv"),
+            "-o",
+            str(tmp_path / "gprof.tsv"),
+        ]
+    )
+    gprof = pd.read_csv(tmp_path / "gprof.tsv", sep="\t")
+    assert gprof.loc[gprof["code"] == "C1", "value"].item() == 1.0
+
+    bad = pd.DataFrame({"a": ["g0"], "b": ["g1"]})
+    bad.to_csv(tmp_path / "bad.tsv", sep="\t", index=False)
+    with pytest.raises(SystemExit, match="missing required column"):
+        main(["negatives", "--positives", str(tmp_path / "bad.tsv")])

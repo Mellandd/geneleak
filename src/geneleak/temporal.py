@@ -1,4 +1,4 @@
-"""Temporal holdouts: annotation date versus publication date of the evidence (idea A)."""
+"""Temporal holdouts: annotation date versus publication date of the evidence (type A1)."""
 
 from collections.abc import Collection
 

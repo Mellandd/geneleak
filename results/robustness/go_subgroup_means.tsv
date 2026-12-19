@@ -1,0 +1,145 @@
+aspect	probe	group	n_models	rung	auroc
+BP	ridge	ppi	3	standard	0.7552
+BP	ridge	ppi	3	temporal-pub	0.6465
+BP	ridge	ppi	3	all	0.6298
+BP	ridge	sequence	19	standard	0.7078
+BP	ridge	sequence	19	temporal-pub	0.6387
+BP	ridge	sequence	19	all	0.6264
+BP	ridge	mixed	1	standard	0.7450
+BP	ridge	mixed	1	temporal-pub	0.6087
+BP	ridge	mixed	1	all	0.5890
+BP	ridge	expression (bulk)	3	standard	0.6596
+BP	ridge	expression (bulk)	3	temporal-pub	0.6124
+BP	ridge	expression (bulk)	3	all	0.6030
+BP	ridge	text (post-2021)	4	standard	0.8439
+BP	ridge	text (post-2021)	4	temporal-pub	0.7128
+BP	ridge	text (post-2021)	4	all	0.6986
+BP	ridge	expression (single cell)	9	standard	0.7034
+BP	ridge	expression (single cell)	9	temporal-pub	0.6512
+BP	ridge	expression (single cell)	9	all	0.6345
+BP	ridge	text (pre-2021)	4	standard	0.8075
+BP	ridge	text (pre-2021)	4	temporal-pub	0.6694
+BP	ridge	text (pre-2021)	4	all	0.6537
+BP	ridge	text (all)	8	standard	0.8257
+BP	ridge	text (all)	8	temporal-pub	0.6911
+BP	ridge	text (all)	8	all	0.6761
+BP	knn	ppi	3	standard	0.7514
+BP	knn	ppi	3	temporal-pub	0.6238
+BP	knn	ppi	3	all	0.6125
+BP	knn	sequence	19	standard	0.6969
+BP	knn	sequence	19	temporal-pub	0.6049
+BP	knn	sequence	19	all	0.5938
+BP	knn	mixed	1	standard	0.7077
+BP	knn	mixed	1	temporal-pub	0.5715
+BP	knn	mixed	1	all	0.5539
+BP	knn	expression (bulk)	3	standard	0.6221
+BP	knn	expression (bulk)	3	temporal-pub	0.5739
+BP	knn	expression (bulk)	3	all	0.5651
+BP	knn	text (post-2021)	4	standard	0.8131
+BP	knn	text (post-2021)	4	temporal-pub	0.6559
+BP	knn	text (post-2021)	4	all	0.6412
+BP	knn	expression (single cell)	9	standard	0.6123
+BP	knn	expression (single cell)	9	temporal-pub	0.5600
+BP	knn	expression (single cell)	9	all	0.5482
+BP	knn	text (pre-2021)	4	standard	0.7849
+BP	knn	text (pre-2021)	4	temporal-pub	0.6236
+BP	knn	text (pre-2021)	4	all	0.6026
+BP	knn	text (all)	8	standard	0.7990
+BP	knn	text (all)	8	temporal-pub	0.6397
+BP	knn	text (all)	8	all	0.6219
+MF	ridge	ppi	3	standard	0.7684
+MF	ridge	ppi	3	temporal-pub	0.6246
+MF	ridge	ppi	3	all	0.6064
+MF	ridge	sequence	19	standard	0.7923
+MF	ridge	sequence	19	temporal-pub	0.7026
+MF	ridge	sequence	19	all	0.7030
+MF	ridge	mixed	1	standard	0.7321
+MF	ridge	mixed	1	temporal-pub	0.6089
+MF	ridge	mixed	1	all	0.5902
+MF	ridge	expression (bulk)	3	standard	0.6353
+MF	ridge	expression (bulk)	3	temporal-pub	0.5657
+MF	ridge	expression (bulk)	3	all	0.5435
+MF	ridge	text (post-2021)	4	standard	0.8665
+MF	ridge	text (post-2021)	4	temporal-pub	0.7049
+MF	ridge	text (post-2021)	4	all	0.7017
+MF	ridge	expression (single cell)	9	standard	0.6812
+MF	ridge	expression (single cell)	9	temporal-pub	0.5932
+MF	ridge	expression (single cell)	9	all	0.5677
+MF	ridge	text (pre-2021)	4	standard	0.8142
+MF	ridge	text (pre-2021)	4	temporal-pub	0.6687
+MF	ridge	text (pre-2021)	4	all	0.6655
+MF	ridge	text (all)	8	standard	0.8404
+MF	ridge	text (all)	8	temporal-pub	0.6868
+MF	ridge	text (all)	8	all	0.6836
+MF	knn	ppi	3	standard	0.7741
+MF	knn	ppi	3	temporal-pub	0.6159
+MF	knn	ppi	3	all	0.6239
+MF	knn	sequence	19	standard	0.7876
+MF	knn	sequence	19	temporal-pub	0.6540
+MF	knn	sequence	19	all	0.6598
+MF	knn	mixed	1	standard	0.7083
+MF	knn	mixed	1	temporal-pub	0.5563
+MF	knn	mixed	1	all	0.5412
+MF	knn	expression (bulk)	3	standard	0.6119
+MF	knn	expression (bulk)	3	temporal-pub	0.5499
+MF	knn	expression (bulk)	3	all	0.5350
+MF	knn	text (post-2021)	4	standard	0.8542
+MF	knn	text (post-2021)	4	temporal-pub	0.6652
+MF	knn	text (post-2021)	4	all	0.6575
+MF	knn	expression (single cell)	9	standard	0.6100
+MF	knn	expression (single cell)	9	temporal-pub	0.5367
+MF	knn	expression (single cell)	9	all	0.5392
+MF	knn	text (pre-2021)	4	standard	0.8135
+MF	knn	text (pre-2021)	4	temporal-pub	0.6186
+MF	knn	text (pre-2021)	4	all	0.6045
+MF	knn	text (all)	8	standard	0.8339
+MF	knn	text (all)	8	temporal-pub	0.6419
+MF	knn	text (all)	8	all	0.6310
+CC	ridge	ppi	3	standard	0.8106
+CC	ridge	ppi	3	temporal-pub	0.6979
+CC	ridge	ppi	3	all	0.6948
+CC	ridge	sequence	19	standard	0.7731
+CC	ridge	sequence	19	temporal-pub	0.7214
+CC	ridge	sequence	19	all	0.7094
+CC	ridge	mixed	1	standard	0.7338
+CC	ridge	mixed	1	temporal-pub	0.6319
+CC	ridge	mixed	1	all	0.6055
+CC	ridge	expression (bulk)	3	standard	0.6913
+CC	ridge	expression (bulk)	3	temporal-pub	0.6567
+CC	ridge	expression (bulk)	3	all	0.6214
+CC	ridge	text (post-2021)	4	standard	0.8733
+CC	ridge	text (post-2021)	4	temporal-pub	0.7620
+CC	ridge	text (post-2021)	4	all	0.7567
+CC	ridge	expression (single cell)	9	standard	0.7505
+CC	ridge	expression (single cell)	9	temporal-pub	0.6982
+CC	ridge	expression (single cell)	9	all	0.6574
+CC	ridge	text (pre-2021)	4	standard	0.8269
+CC	ridge	text (pre-2021)	4	temporal-pub	0.7308
+CC	ridge	text (pre-2021)	4	all	0.7134
+CC	ridge	text (all)	8	standard	0.8501
+CC	ridge	text (all)	8	temporal-pub	0.7464
+CC	ridge	text (all)	8	all	0.7350
+CC	knn	ppi	3	standard	0.8210
+CC	knn	ppi	3	temporal-pub	0.6907
+CC	knn	ppi	3	all	0.6619
+CC	knn	sequence	19	standard	0.7604
+CC	knn	sequence	19	temporal-pub	0.6658
+CC	knn	sequence	19	all	0.6442
+CC	knn	mixed	1	standard	0.6900
+CC	knn	mixed	1	temporal-pub	0.5885
+CC	knn	mixed	1	all	0.5825
+CC	knn	expression (bulk)	3	standard	0.6567
+CC	knn	expression (bulk)	3	temporal-pub	0.6074
+CC	knn	expression (bulk)	3	all	0.6042
+CC	knn	text (post-2021)	4	standard	0.8533
+CC	knn	text (post-2021)	4	temporal-pub	0.7204
+CC	knn	text (post-2021)	4	all	0.7070
+CC	knn	expression (single cell)	9	standard	0.6407
+CC	knn	expression (single cell)	9	temporal-pub	0.5938
+CC	knn	expression (single cell)	9	all	0.5760
+CC	knn	text (pre-2021)	4	standard	0.8121
+CC	knn	text (pre-2021)	4	temporal-pub	0.6778
+CC	knn	text (pre-2021)	4	all	0.6665
+CC	knn	text (all)	8	standard	0.8327
+CC	knn	text (all)	8	temporal-pub	0.6991
+CC	knn	text (all)	8	all	0.6868

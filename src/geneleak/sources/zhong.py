@@ -16,7 +16,9 @@ from geneleak import PROJECT_ROOT, RAW_DIR
 ZENODO_URL = "https://zenodo.org/api/records/16764517/files/{subset}_embeddings.tar.gz/content"
 ZHONG_DIR = RAW_DIR / "zhong"
 # data/embed_meta.csv from github.com/ylaboratory/gene-embedding-benchmarks
-META_PATH = PROJECT_ROOT / "data" / "reference" / "zhong_embed_meta.csv"
+_BUNDLED_META = Path(__file__).with_name("zhong_embed_meta.csv")
+_REPO_META = PROJECT_ROOT / "data" / "reference" / "zhong_embed_meta.csv"
+META_PATH = _REPO_META if _REPO_META.exists() else _BUNDLED_META
 
 _CATEGORY_TO_FAMILY = {
     "amino acid sequence": "sequence",

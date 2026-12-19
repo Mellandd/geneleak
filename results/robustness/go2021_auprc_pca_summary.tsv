@@ -1,0 +1,11 @@
+comparison	tau	mean_a	mean_b	max_abs_diff
+pca256_vs_full_standard_auroc	0.9136	0.7296	0.7356	0.1146
+pca256_vs_full_temporal-pub_auroc	0.9070	0.6491	0.6479	0.0409
+pca256_vs_full_standard_auprc	0.8782	0.1149	0.1270	0.0822
+pca256_vs_full_temporal-pub_auprc	0.8272	0.0081	0.0082	0.0050
+std_vs_pub_pca256_ridge_auroc	0.7497	0.7296	0.6491	0.1560
+std_vs_pub_pca256_ridge_auprc	0.6301	0.1149	0.0081	0.3041
+std_vs_pub_pca256_knn_auroc	0.7741	0.6970	0.6004	0.1727
+std_vs_pub_pca256_knn_auprc	0.7010	0.1177	0.0075	0.2777
+std_vs_pub_full_no_pca_ridge_auroc	0.6899	0.7356	0.6479	0.1612
+std_vs_pub_full_no_pca_ridge_auprc	0.6678	0.1270	0.0082	0.3366

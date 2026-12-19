@@ -75,7 +75,8 @@ def knn(X_train, Y_train, X_test, k: int = KNN_K):
     A = X_train / np.linalg.norm(X_train, axis=1, keepdims=True).clip(1e-12)
     B = X_test / np.linalg.norm(X_test, axis=1, keepdims=True).clip(1e-12)
     S = B @ A.T
-    nearest = np.argpartition(-S, k, axis=1)[:, :k]
+    k_eff = min(k, len(X_train))
+    nearest = np.argpartition(-S, k_eff - 1, axis=1)[:, :k_eff]
     sims = np.take_along_axis(S, nearest, axis=1).clip(0)
     labels = Y_train[nearest]  # test x k x terms
     return (sims[:, :, None] * labels).sum(axis=1) / (sims.sum(axis=1, keepdims=True) + 1e-12)

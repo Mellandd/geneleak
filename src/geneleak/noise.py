@@ -84,6 +84,8 @@ def block_means(blocks: list[tuple[np.ndarray, np.ndarray]], rng=None) -> np.nda
             W, wt = W[take], wt[take]
         if wt.sum() > 0:
             out.append((W * wt[:, None]).sum(axis=0) / wt.sum())
+    if not out:
+        return np.full(blocks[0][0].shape[1], np.nan) if blocks else np.array([], dtype=float)
     return np.mean(out, axis=0)
 
 
@@ -111,7 +113,8 @@ def two_sample_taus(point_c, reps_c, point_u, reps_u) -> np.ndarray:
     from scipy.stats import kendalltau
 
     pc, pu = np.asarray(point_c, dtype=float), np.asarray(point_u, dtype=float)
-    k = np.std(pc) / np.std(pu)
+    sd_c, sd_u = np.nanstd(pc), np.nanstd(pu)
+    k = sd_c / sd_u if sd_u > 0 else 1.0
     n = min(len(reps_c), len(reps_u))
     out = []
     for b in range(n):
@@ -154,3 +157,86 @@ def summary(tau: float, noise, replicates=None, usual=None) -> dict:
                 "p_two": float((1 + np.sum(two <= tau)) / (1 + len(two))),
             }
     return out
+
+
+def classify_outcome(
+    q: float,
+    p_two: float,
+    reproducibility: float,
+    above_chance: float,
+    *,
+    alpha: float = 0.05,
+    reproducible_min: float = 0.8,
+) -> str:
+    """Assign the paper's four-way outcome label to a ranking comparison.
+
+    - ``reordered``: ``q < alpha`` under the two-sample null.
+    - ``dissolved``: not reordered and fewer than half of models beat chance under the control.
+    - ``stable``: not reordered, at least half beat chance, ``reproducibility >= reproducible_min``
+      and uncorrected ``p_two >= alpha``.
+    - ``within noise``: otherwise.
+    """
+    if q < alpha:
+        return "reordered"
+    if above_chance < 0.5:
+        return "dissolved"
+    if reproducibility >= reproducible_min and p_two >= alpha:
+        return "stable"
+    return "within noise"
+
+
+def compare_replicate_rankings(point_u, reps_u, point_c, reps_c, *, alpha: float = 0.05) -> dict:
+    """Test whether a ranking changed using precomputed bootstrap replicates on both sides."""
+    from scipy.stats import kendalltau
+
+    pu, pc = np.asarray(point_u, dtype=float), np.asarray(point_c, dtype=float)
+    ok = ~(np.isnan(pu) | np.isnan(pc))
+    tau = float(kendalltau(pu[ok], pc[ok]).statistic) if ok.sum() > 2 else float("nan")
+    noise_taus = []
+    for r in reps_c:
+        ra = np.asarray(r, dtype=float)
+        m = ~(np.isnan(pc) | np.isnan(ra))
+        noise_taus.append(kendalltau(pc[m], ra[m]).statistic if m.sum() > 2 else np.nan)
+    res = summary(tau, noise_taus, replicates=reps_c, usual=(pu, reps_u, pc))
+    res["tau"] = tau
+    res["n_models"] = int(ok.sum())
+    res["outcome"] = classify_outcome(
+        res["p_two"],
+        res["p_two"],
+        res["null_median"],
+        res["above_chance"],
+        alpha=alpha,
+    )
+    return res
+
+
+def compare_rankings(
+    usual, controlled, *, n_boot: int = N_BOOT, seed: int = 0, alpha: float = 0.05
+) -> dict:
+    """Two-sample bootstrap ranking test from per-unit (terms/tasks/queries x models) AUROC tables.
+
+    Both inputs are 2D arrays or DataFrames with one column per model (shared columns are aligned
+    when DataFrames are given). Rows are resampled with replacement `n_boot` times on each side.
+    """
+    import pandas as pd
+
+    if isinstance(usual, pd.DataFrame) and isinstance(controlled, pd.DataFrame):
+        common = [c for c in usual.columns if c in controlled.columns]
+        if len(common) < 3:
+            raise ValueError("need at least 3 shared model columns between usual and controlled")
+        U = usual[common].to_numpy(dtype=float)
+        C = controlled[common].to_numpy(dtype=float)
+    else:
+        U = np.asarray(usual, dtype=float)
+        C = np.asarray(controlled, dtype=float)
+        if U.ndim != 2 or C.ndim != 2 or U.shape[1] != C.shape[1]:
+            raise ValueError("usual and controlled must be 2D matrices with the same model columns")
+    point_u = np.nanmean(U, axis=0)
+    point_c = np.nanmean(C, axis=0)
+    rng = np.random.default_rng(seed)
+    reps_u = [np.nanmean(U[rng.integers(0, len(U), len(U))], axis=0) for _ in range(n_boot)]
+    reps_c = [np.nanmean(C[rng.integers(0, len(C), len(C))], axis=0) for _ in range(n_boot)]
+    res = compare_replicate_rankings(point_u, reps_u, point_c, reps_c, alpha=alpha)
+    res["n_units_usual"] = len(U)
+    res["n_units_controlled"] = len(C)
+    return res

@@ -81,3 +81,14 @@ def test_two_sample_null_between_the_bounds():
     two = np.median(two_sample_taus(point_c, reps_c, point_u, reps_u))
     pairs = np.median(replicate_pair_taus(reps_c))
     assert two > pairs
+
+
+def test_two_sample_taus_guards_zero_variance_usual():
+    from geneleak.noise import two_sample_taus
+
+    pc = np.linspace(0.5, 0.8, 10)
+    pu = np.full(10, 0.5)
+    reps_c = [pc + 0.01 * i for i in range(4)]
+    reps_u = [pu.copy() for _ in range(4)]
+    taus = two_sample_taus(pc, reps_c, pu, reps_u)
+    assert len(taus) == 4 and np.isfinite(taus).all()

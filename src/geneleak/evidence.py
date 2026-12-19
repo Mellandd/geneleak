@@ -2,7 +2,7 @@
 
 EXPERIMENTAL mirrors the "experimental" filter used by Zhong et al. (2025), which is the
 benchmark we audit. The modality groups map evidence codes to the model families for which
-an annotation with that code is circular (leakage source 1 in the proposal).
+an annotation with that code is circular (type A3 in Table 1 of the paper).
 """
 
 EXPERIMENTAL = frozenset(

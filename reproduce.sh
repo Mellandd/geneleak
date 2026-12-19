@@ -25,7 +25,7 @@ done
 
 mkdir -p results/logs
 uv sync --all-extras -q
-PY=(uv run --extra probes --extra figures --extra text python -W ignore -u)
+PY=(uv run --extra probes --extra figures --extra reproduce --extra text python -W ignore -u)
 started=$([[ -z "$FROM" ]] && echo 1 || echo 0)
 
 step() {  # step NAME [gpu] -- command...
@@ -67,16 +67,19 @@ step gene2vec-ggi -- "${PY[@]}" benchmarks/gene2vec_ggi_shortcuts.py
 step ggi-ranking -- "${PY[@]}" benchmarks/ggi_ranking.py
 step genetic-interactions -- "${PY[@]}" benchmarks/genetic_interactions.py
 step query-gene -- "${PY[@]}" benchmarks/query_gene_eval.py
+step query-gene-nonlinear -- "${PY[@]}" benchmarks/query_gene_nonlinear.py
 step ng-homology -- "${PY[@]}" benchmarks/ng_homology_split.py
 
 # Gene-level benchmarks
 step omim -- "${PY[@]}" benchmarks/omim_benchmark.py
 step geneformer-tasks -- "${PY[@]}" benchmarks/geneformer_tasks.py
 
-# Profile, published rankings, unified analysis
+# Profile, published rankings, unified analysis, robustness extensions
 step leakage-profile -- "${PY[@]}" benchmarks/leakage_profile.py
 step published -- "${PY[@]}" benchmarks/published_rankings.py
 step unified -- "${PY[@]}" benchmarks/unified_analysis.py
+step auprc-robustness -- "${PY[@]}" benchmarks/auprc_robustness.py
+step go-audit-extensions -- "${PY[@]}" benchmarks/go_audit_extensions.py
 
 # Released controlled splits (splits/), rebuilt with geneleak.splits and checked against the runs.
 step export-splits -- "${PY[@]}" benchmarks/export_splits.py

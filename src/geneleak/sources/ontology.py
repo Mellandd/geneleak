@@ -3,9 +3,8 @@
 from collections import defaultdict
 from pathlib import Path
 
-import requests
-
 from geneleak import RAW_DIR
+from geneleak.sources._http import download_file
 
 GO_BASIC_URL = "https://purl.obolibrary.org/obo/go/go-basic.obo"
 GO_DIR = RAW_DIR / "go"
@@ -43,12 +42,7 @@ class Ontology:
 
 
 def download(dest: Path = GO_DIR / "go-basic.obo") -> Path:
-    if not dest.exists():
-        dest.parent.mkdir(parents=True, exist_ok=True)
-        r = requests.get(GO_BASIC_URL, timeout=120)
-        r.raise_for_status()
-        dest.write_bytes(r.content)
-    return dest
+    return download_file(GO_BASIC_URL, dest, timeout=120, label="go-basic.obo")
 
 
 def read_obo(path: Path, prefix: str = "GO:") -> Ontology:

@@ -15,31 +15,41 @@ derived from the labels. This repository contains
 ## Install
 
 ```sh
-uv sync                 # or: pip install -e .
-uv run geneleak -h
+pip install geneleak        # lightweight CPU-only package (Python >= 3.11)
+# or from a checkout of this repository:
+uv sync                     # or: pip install -e .
+geneleak --help
 ```
 
-Python >= 3.11. Downloads (NCBI gene2pubmed, Ensembl paralogues, go-basic.obo, PubMed dates)
-are cached in `data/`, or in `$GENELEAK_DATA` when set. Set `NCBI_API_KEY` to query PubMed
-faster.
+Downloads (NCBI `gene2pubmed`, Ensembl paralogues, `go-basic.obo`, PubMed dates) are cached in
+`data/` inside a repository checkout, in `~/.cache/geneleak` when installed as a package, or in
+`$GENELEAK_DATA` when set. Set `NCBI_API_KEY` to query PubMed faster.
+
+Try the offline 3-stage synthetic quickstart (runs in <2 s without downloads):
+
+```sh
+python examples/quickstart.py
+```
 
 ## Use it on your benchmark
 
-Each practice recommended in the paper has a command (and a function behind it). Tables are
-tab-separated with a header: pairs have `gene_a`, `gene_b` and `label` or `pmid`; labels have
-`gene`, `term`. Gene IDs are Entrez IDs by default (`--ids symbol` or `ensembl` otherwise).
+Each stage of the three-stage workflow recommended in the paper (audit, control, test) has a
+CLI command and a Python function. Tables are tab-separated with a header: pairs have `gene_a`,
+`gene_b` and `label`, `score` or `pmid`; labels have `gene`, `term`. Gene IDs are Entrez IDs by
+default (`--ids symbol` or `ensembl` otherwise; `split-dated-go` uses `--gene-column`, defaulting
+to `db_object_symbol` from the GAF). Diagnostic commands support `--format tsv|table|json`.
 
-| Practice | Command | Function |
+| Workflow stage / practice | Command | Function |
 | --- | --- | --- |
-| (i) Compute the leakage profile before using a benchmark | `geneleak profile-pairs`, `geneleak profile-genes` | `profile.pair_profile`, `profile.gene_profile` |
-| (ii) Date function tests by the publication of the evidence | `geneleak split-dated-go` | `splits.dated_go_split`, `splits.dated_function_split` |
-| (ii) Restrict the input text of text models to the cutoff | `geneleak text-cutoff` | `splits.text_before_cutoff` |
-| Date pair tests by their first report | `geneleak split-temporal-pairs` | `splits.temporal_pair_split` |
-| (iii) Degree-matched negatives for pair tasks | `geneleak negatives` | `pairs.degree_matched_negatives` |
-| (iii) Per-query-gene evaluation | (Python) | `pairs.query_sets`, `pairs.per_query_auroc` |
-| (iv) Keep paralogue families within folds | `geneleak split-homology` | `splits.gene_group_folds`, `splits.pair_group_folds` |
-| Test terms far from every training term (term generalisation) | `geneleak split-ontology` | `splits.ontology_term_split` |
-| (vi) Claim a ranking change only beyond the noise of both rankings | (Python) | `noise.two_sample_taus`, `noise.summary` |
+| 1. Audit: leakage profile before modelling | `geneleak profile-pairs`, `geneleak profile-genes` | `geneleak.pair_profile`, `geneleak.gene_profile` |
+| 2. Control: test dated by evidence publication | `geneleak split-dated-go` | `geneleak.dated_go_split`, `geneleak.dated_function_split` |
+| 2. Control: input text restricted to the cutoff | `geneleak text-cutoff` | `geneleak.text_before_cutoff` |
+| 2. Control: pair test dated by first report | `geneleak split-temporal-pairs` | `geneleak.temporal_pair_split` |
+| 2. Control: degree-matched negatives | `geneleak negatives` | `geneleak.degree_matched_negatives` |
+| 2. Control: per-query-gene evaluation | `geneleak eval-per-query` | `geneleak.query_sets`, `geneleak.per_query_auroc_from_scored` |
+| 2. Control: paralogue families within folds | `geneleak split-homology` | `geneleak.gene_group_folds`, `geneleak.pair_group_folds` |
+| 2. Control: test terms far from training terms | `geneleak split-ontology` | `geneleak.ontology_term_split` |
+| 3. Test: ranking change beyond two-sample noise | `geneleak test-ranking` | `geneleak.compare_rankings`, `geneleak.two_sample_taus` |
 
 ### Examples
 
@@ -47,7 +57,7 @@ Profile of a pair benchmark, with popularity and paralogues downloaded and mappe
 
 ```sh
 geneleak profile-pairs --train train.tsv --test test.tsv \
-    --popularity gene2pubmed --paralogs ensembl --ids symbol
+    --popularity gene2pubmed --paralogs ensembl --ids symbol --format table
 ```
 
 ```
@@ -82,14 +92,22 @@ term, for models that generalise across terms:
 geneleak split-ontology --terms terms.txt --test-fraction 0.2 --max-similarity 0.5 -o terms.tsv
 ```
 
+Per-query-gene AUROC on scored test pairs and two-sample ranking shift test on per-term AUROCs:
+
+```sh
+geneleak eval-per-query --pairs scored_test.tsv --min-pos 5 --format table
+geneleak test-ranking --usual usual_per_term.tsv --controlled dated_per_term.tsv --format table
+```
+
 In Python:
 
 ```python
-from geneleak import profile, splits, pairs
+import geneleak
 
-prof = profile.pair_profile(train_pairs, y_train, test_pairs, y_test, popularity=counts)
-folds = splits.gene_group_folds(genes, splits.homology_groups(genes, paralog_pairs), n_folds=5)
-negatives, _ = pairs.degree_matched_negatives(positives, reject=lambda a, b: False, rng=rng)
+prof = geneleak.pair_profile(train_pairs, y_train, test_pairs, y_test, popularity=counts)
+folds = geneleak.gene_group_folds(genes, geneleak.homology_groups(genes, paralog_pairs), n_folds=5)
+negatives, _ = geneleak.degree_matched_negatives(positives, reject=lambda a, b: False, rng=rng)
+shift = geneleak.compare_rankings(usual_per_term_df, controlled_per_term_df)
 ```
 
 ## Library layout

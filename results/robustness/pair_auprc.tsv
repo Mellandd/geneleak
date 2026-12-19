@@ -1,0 +1,576 @@
+benchmark	model	family	probe	setting	prevalence	auroc	auprc	ap_lift
+GGI	OCCURRENCE (test set)	baseline	baseline	standard	0.5839	0.9045	0.9325	1.5969
+GGI	POPULARITY (gene2pubmed)	baseline	baseline	standard	0.5839	0.6998	0.7666	1.3128
+GGI	OCCURRENCE (test set)	baseline	baseline	matched0	0.5056	0.5373	0.5754	1.1381
+GGI	POPULARITY (gene2pubmed)	baseline	baseline	matched0	0.5056	0.5065	0.5241	1.0366
+GGI	NODE2VEC	ppi	pair	standard	0.5839	0.7424	0.7970	1.3648
+GGI	NODE2VEC	ppi	pair	matched0	0.5056	0.6365	0.6604	1.3063
+GGI	NODE2VEC	ppi	cosine	standard	0.5839	0.6208	0.7196	1.2324
+GGI	NODE2VEC	ppi	cosine	matched0	0.5056	0.6260	0.6599	1.3052
+GGI	ESM2	sequence	pair	standard	0.5839	0.7404	0.7972	1.3652
+GGI	ESM2	sequence	pair	matched0	0.5056	0.6619	0.6850	1.3548
+GGI	ESM2	sequence	cosine	standard	0.5839	0.6121	0.7019	1.2020
+GGI	ESM2	sequence	cosine	matched0	0.5056	0.6283	0.6539	1.2933
+GGI	MUT2VEC	mixed	pair	standard	0.5839	0.7194	0.7853	1.3449
+GGI	MUT2VEC	mixed	pair	matched0	0.5056	0.6268	0.6435	1.2728
+GGI	MUT2VEC	mixed	cosine	standard	0.5839	0.6037	0.7103	1.2164
+GGI	MUT2VEC	mixed	cosine	matched0	0.5056	0.5947	0.6194	1.2251
+GGI	GENE2VEC	expression (bulk)	pair	standard	0.5839	0.6549	0.7164	1.2268
+GGI	GENE2VEC	expression (bulk)	pair	matched0	0.5056	0.6009	0.5962	1.1793
+GGI	GENE2VEC	expression (bulk)	cosine	standard	0.5839	0.5732	0.6508	1.1145
+GGI	GENE2VEC	expression (bulk)	cosine	matched0	0.5056	0.5873	0.5946	1.1760
+GGI	TCGA-EMBEDDING	expression (bulk)	pair	standard	0.5839	0.6671	0.7307	1.2514
+GGI	TCGA-EMBEDDING	expression (bulk)	pair	matched0	0.5056	0.5946	0.5981	1.1829
+GGI	TCGA-EMBEDDING	expression (bulk)	cosine	standard	0.5839	0.5603	0.6486	1.1108
+GGI	TCGA-EMBEDDING	expression (bulk)	cosine	matched0	0.5056	0.5870	0.5859	1.1588
+GGI	BLAST	sequence	pair	standard	0.5839	0.6872	0.7508	1.2858
+GGI	BLAST	sequence	pair	matched0	0.5056	0.5554	0.5736	1.1345
+GGI	BLAST	sequence	cosine	standard	0.5839	0.4528	0.5526	0.9464
+GGI	BLAST	sequence	cosine	matched0	0.5056	0.5479	0.5484	1.0846
+GGI	HMMER	sequence	pair	standard	0.5839	0.7230	0.7913	1.3551
+GGI	HMMER	sequence	pair	matched0	0.5056	0.5864	0.6161	1.2186
+GGI	HMMER	sequence	cosine	standard	0.5839	0.4704	0.5756	0.9857
+GGI	HMMER	sequence	cosine	matched0	0.5056	0.5795	0.5940	1.1749
+GGI	KSEP	sequence	pair	standard	0.5839	0.6860	0.7410	1.2690
+GGI	KSEP	sequence	pair	matched0	0.5056	0.6123	0.6327	1.2514
+GGI	KSEP	sequence	cosine	standard	0.5839	0.5878	0.6775	1.1603
+GGI	KSEP	sequence	cosine	matched0	0.5056	0.5650	0.5857	1.1586
+GGI	PFAM	sequence	pair	standard	0.5839	0.6409	0.6878	1.1779
+GGI	PFAM	sequence	pair	matched0	0.5056	0.5442	0.5519	1.0916
+GGI	PFAM	sequence	cosine	standard	0.5839	0.5502	0.6664	1.1412
+GGI	PFAM	sequence	cosine	matched0	0.5056	0.5383	0.5821	1.1513
+GGI	APAAC	sequence	pair	standard	0.5839	0.6437	0.7120	1.2193
+GGI	APAAC	sequence	pair	matched0	0.5056	0.5759	0.5869	1.1608
+GGI	APAAC	sequence	cosine	standard	0.5839	0.5723	0.6605	1.1311
+GGI	APAAC	sequence	cosine	matched0	0.5056	0.5740	0.5946	1.1761
+GGI	AAC	sequence	pair	standard	0.5839	0.6202	0.7010	1.2005
+GGI	AAC	sequence	pair	matched0	0.5056	0.6030	0.6138	1.2140
+GGI	AAC	sequence	cosine	standard	0.5839	0.5790	0.6664	1.1412
+GGI	AAC	sequence	cosine	matched0	0.5056	0.5976	0.6107	1.2079
+GGI	ESMB1	sequence	pair	standard	0.5839	0.7236	0.7853	1.3449
+GGI	ESMB1	sequence	pair	matched0	0.5056	0.6608	0.6872	1.3592
+GGI	ESMB1	sequence	cosine	standard	0.5839	0.6226	0.7204	1.2337
+GGI	ESMB1	sequence	cosine	matched0	0.5056	0.6433	0.6704	1.3260
+GGI	ALBERT	sequence	pair	standard	0.5839	0.7227	0.7885	1.3504
+GGI	ALBERT	sequence	pair	matched0	0.5056	0.6386	0.6638	1.3130
+GGI	ALBERT	sequence	cosine	standard	0.5839	0.5992	0.6790	1.1628
+GGI	ALBERT	sequence	cosine	matched0	0.5056	0.6122	0.6343	1.2545
+GGI	T5	sequence	pair	standard	0.5839	0.7508	0.8037	1.3764
+GGI	T5	sequence	pair	matched0	0.5056	0.6632	0.6885	1.3617
+GGI	T5	sequence	cosine	standard	0.5839	0.6279	0.7229	1.2380
+GGI	T5	sequence	cosine	matched0	0.5056	0.6430	0.6798	1.3446
+GGI	BERT-BFD	sequence	pair	standard	0.5839	0.6923	0.7609	1.3030
+GGI	BERT-BFD	sequence	pair	matched0	0.5056	0.6492	0.6725	1.3301
+GGI	BERT-BFD	sequence	cosine	standard	0.5839	0.6209	0.7100	1.2159
+GGI	BERT-BFD	sequence	cosine	matched0	0.5056	0.6360	0.6625	1.3103
+GGI	XLNET	sequence	pair	standard	0.5839	0.7216	0.7746	1.3266
+GGI	XLNET	sequence	pair	matched0	0.5056	0.6377	0.6665	1.3182
+GGI	XLNET	sequence	cosine	standard	0.5839	0.5922	0.6839	1.1713
+GGI	XLNET	sequence	cosine	matched0	0.5056	0.6079	0.6371	1.2601
+GGI	BERT-PFAM	sequence	pair	standard	0.5839	0.6821	0.7536	1.2905
+GGI	BERT-PFAM	sequence	pair	matched0	0.5056	0.6300	0.6565	1.2985
+GGI	BERT-PFAM	sequence	cosine	standard	0.5839	0.6150	0.7067	1.2103
+GGI	BERT-PFAM	sequence	cosine	matched0	0.5056	0.6293	0.6559	1.2972
+GGI	CPC-PROT	sequence	pair	standard	0.5839	0.6096	0.6851	1.1733
+GGI	CPC-PROT	sequence	pair	matched0	0.5056	0.6221	0.6268	1.2398
+GGI	CPC-PROT	sequence	cosine	standard	0.5839	0.5931	0.6801	1.1647
+GGI	CPC-PROT	sequence	cosine	matched0	0.5056	0.6169	0.6314	1.2488
+GGI	SEQVEC	sequence	pair	standard	0.5839	0.7102	0.7754	1.3280
+GGI	SEQVEC	sequence	pair	matched0	0.5056	0.6506	0.6754	1.3358
+GGI	SEQVEC	sequence	cosine	standard	0.5839	0.6059	0.7040	1.2057
+GGI	SEQVEC	sequence	cosine	matched0	0.5056	0.6243	0.6582	1.3018
+GGI	LEARNED-VEC	sequence	pair	standard	0.5839	0.6468	0.7038	1.2053
+GGI	LEARNED-VEC	sequence	pair	matched0	0.5056	0.6096	0.6251	1.2363
+GGI	LEARNED-VEC	sequence	cosine	standard	0.5839	0.5764	0.6724	1.1516
+GGI	LEARNED-VEC	sequence	cosine	matched0	0.5056	0.5977	0.6199	1.2261
+GGI	PROTVEC	sequence	pair	standard	0.5839	0.6639	0.7143	1.2233
+GGI	PROTVEC	sequence	pair	matched0	0.5056	0.6071	0.6039	1.1945
+GGI	PROTVEC	sequence	cosine	standard	0.5839	0.5819	0.6611	1.1322
+GGI	PROTVEC	sequence	cosine	matched0	0.5056	0.5623	0.5654	1.1182
+GGI	UNIREP	sequence	pair	standard	0.5839	0.7047	0.7761	1.3291
+GGI	UNIREP	sequence	pair	matched0	0.5056	0.6455	0.6717	1.3285
+GGI	UNIREP	sequence	cosine	standard	0.5839	0.6084	0.6996	1.1981
+GGI	UNIREP	sequence	cosine	matched0	0.5056	0.6200	0.6551	1.2957
+GGI	GENEPT-ADA	text	pair	standard	0.5839	0.7902	0.8445	1.4462
+GGI	GENEPT-ADA	text	pair	matched0	0.5056	0.7145	0.7331	1.4500
+GGI	GENEPT-ADA	text	cosine	standard	0.5839	0.6959	0.7757	1.3284
+GGI	GENEPT-ADA	text	cosine	matched0	0.5056	0.6967	0.7281	1.4401
+GGI	GENEPT-MODEL3	text	pair	standard	0.5839	0.8066	0.8544	1.4632
+GGI	GENEPT-MODEL3	text	pair	matched0	0.5056	0.7293	0.7530	1.4893
+GGI	GENEPT-MODEL3	text	cosine	standard	0.5839	0.7144	0.7909	1.3545
+GGI	GENEPT-MODEL3	text	cosine	matched0	0.5056	0.7100	0.7418	1.4671
+GGI	MASHUP	ppi	pair	standard	0.5839	0.6953	0.7627	1.3062
+GGI	MASHUP	ppi	pair	matched0	0.5056	0.5979	0.6161	1.2186
+GGI	MASHUP	ppi	cosine	standard	0.5839	0.5468	0.6648	1.1385
+GGI	MASHUP	ppi	cosine	matched0	0.5056	0.5572	0.6065	1.1996
+GGI	SCGPT-HUMAN	expression (single cell)	pair	standard	0.5839	0.6439	0.7145	1.2236
+GGI	SCGPT-HUMAN	expression (single cell)	pair	matched0	0.5056	0.5937	0.6043	1.1952
+GGI	SCGPT-HUMAN	expression (single cell)	cosine	standard	0.5839	0.5812	0.6543	1.1205
+GGI	SCGPT-HUMAN	expression (single cell)	cosine	matched0	0.5056	0.5671	0.5829	1.1530
+GGI	SCGPT-PANCANCER	expression (single cell)	pair	standard	0.5839	0.6344	0.7062	1.2094
+GGI	SCGPT-PANCANCER	expression (single cell)	pair	matched0	0.5056	0.5770	0.5827	1.1525
+GGI	SCGPT-PANCANCER	expression (single cell)	cosine	standard	0.5839	0.5642	0.6499	1.1130
+GGI	SCGPT-PANCANCER	expression (single cell)	cosine	matched0	0.5056	0.5647	0.5746	1.1365
+GGI	BIOCONCEPTVEC-CBOW	text	pair	standard	0.5839	0.7832	0.8220	1.4076
+GGI	BIOCONCEPTVEC-CBOW	text	pair	matched0	0.5056	0.6826	0.6848	1.3545
+GGI	BIOCONCEPTVEC-CBOW	text	cosine	standard	0.5839	0.6917	0.7750	1.3272
+GGI	BIOCONCEPTVEC-CBOW	text	cosine	matched0	0.5056	0.6549	0.6581	1.3017
+GGI	BIOCONCEPTVEC-SKIP-GRAM	text	pair	standard	0.5839	0.8028	0.8514	1.4581
+GGI	BIOCONCEPTVEC-SKIP-GRAM	text	pair	matched0	0.5056	0.7080	0.7215	1.4270
+GGI	BIOCONCEPTVEC-SKIP-GRAM	text	cosine	standard	0.5839	0.7171	0.7902	1.3533
+GGI	BIOCONCEPTVEC-SKIP-GRAM	text	cosine	matched0	0.5056	0.6847	0.7001	1.3848
+GGI	BIOCONCEPTVEC-GLOVE	text	pair	standard	0.5839	0.7063	0.7552	1.2934
+GGI	BIOCONCEPTVEC-GLOVE	text	pair	matched0	0.5056	0.5986	0.5988	1.1843
+GGI	BIOCONCEPTVEC-GLOVE	text	cosine	standard	0.5839	0.6118	0.7065	1.2099
+GGI	BIOCONCEPTVEC-GLOVE	text	cosine	matched0	0.5056	0.5829	0.5808	1.1487
+GGI	BIOCONCEPTVEC-FASTTEXT	text	pair	standard	0.5839	0.7960	0.8463	1.4493
+GGI	BIOCONCEPTVEC-FASTTEXT	text	pair	matched0	0.5056	0.7034	0.7147	1.4136
+GGI	BIOCONCEPTVEC-FASTTEXT	text	cosine	standard	0.5839	0.7173	0.7915	1.3554
+GGI	BIOCONCEPTVEC-FASTTEXT	text	cosine	matched0	0.5056	0.6796	0.6921	1.3690
+GGI	FROGS-ARCHS4	expression (bulk)	pair	standard	0.5839	0.5803	0.6609	1.1319
+GGI	FROGS-ARCHS4	expression (bulk)	pair	matched0	0.5056	0.5578	0.5724	1.1322
+GGI	FROGS-ARCHS4	expression (bulk)	cosine	standard	0.5839	0.5574	0.6551	1.1219
+GGI	FROGS-ARCHS4	expression (bulk)	cosine	matched0	0.5056	0.5596	0.5790	1.1451
+GGI	GF-6L30M	expression (single cell)	pair	standard	0.5839	0.6552	0.7314	1.2526
+GGI	GF-6L30M	expression (single cell)	pair	matched0	0.5056	0.5992	0.6113	1.2090
+GGI	GF-6L30M	expression (single cell)	cosine	standard	0.5839	0.5665	0.6437	1.1024
+GGI	GF-6L30M	expression (single cell)	cosine	matched0	0.5056	0.5716	0.5744	1.1360
+GGI	GF-12L30M	expression (single cell)	pair	standard	0.5839	0.6522	0.7154	1.2251
+GGI	GF-12L30M	expression (single cell)	pair	matched0	0.5056	0.5806	0.5881	1.1632
+GGI	GF-12L30M	expression (single cell)	cosine	standard	0.5839	0.5671	0.6433	1.1017
+GGI	GF-12L30M	expression (single cell)	cosine	matched0	0.5056	0.5719	0.5782	1.1436
+GGI	GF-12L95M	expression (single cell)	pair	standard	0.5839	0.6161	0.6927	1.1863
+GGI	GF-12L95M	expression (single cell)	pair	matched0	0.5056	0.5720	0.5785	1.1442
+GGI	GF-12L95M	expression (single cell)	cosine	standard	0.5839	0.5650	0.6435	1.1020
+GGI	GF-12L95M	expression (single cell)	cosine	matched0	0.5056	0.5641	0.5636	1.1148
+GGI	GF-12L95MCANCER	expression (single cell)	pair	standard	0.5839	0.6114	0.6996	1.1981
+GGI	GF-12L95MCANCER	expression (single cell)	pair	matched0	0.5056	0.5736	0.5822	1.1515
+GGI	GF-12L95MCANCER	expression (single cell)	cosine	standard	0.5839	0.5642	0.6412	1.0980
+GGI	GF-12L95MCANCER	expression (single cell)	cosine	matched0	0.5056	0.5705	0.5696	1.1267
+GGI	GF-20L95M	expression (single cell)	pair	standard	0.5839	0.6555	0.7284	1.2474
+GGI	GF-20L95M	expression (single cell)	pair	matched0	0.5056	0.5987	0.6020	1.1906
+GGI	GF-20L95M	expression (single cell)	cosine	standard	0.5839	0.5719	0.6532	1.1186
+GGI	GF-20L95M	expression (single cell)	cosine	matched0	0.5056	0.5772	0.5826	1.1522
+GGI	PPI-RAW	ppi	pair	standard	0.5839	0.6904	0.7636	1.3077
+GGI	PPI-RAW	ppi	pair	matched0	0.5056	0.6026	0.6225	1.2313
+GGI	PPI-RAW	ppi	cosine	standard	0.5839	0.5456	0.6177	1.0579
+GGI	PPI-RAW	ppi	cosine	matched0	0.5056	0.5973	0.6012	1.1891
+GGI	QWEN3-SUMMARY	text	pair	standard	0.5839	0.7973	0.8438	1.4450
+GGI	QWEN3-SUMMARY	text	pair	matched0	0.5056	0.7348	0.7485	1.4804
+GGI	QWEN3-SUMMARY	text	cosine	standard	0.5839	0.7091	0.7775	1.3315
+GGI	QWEN3-SUMMARY	text	cosine	matched0	0.5056	0.6991	0.7229	1.4298
+GGI	QWEN3-GENERIF	text	pair	standard	0.5839	0.7897	0.8393	1.4374
+GGI	QWEN3-GENERIF	text	pair	matched0	0.5056	0.6859	0.7012	1.3869
+GGI	QWEN3-GENERIF	text	cosine	standard	0.5839	0.6773	0.7612	1.3036
+GGI	QWEN3-GENERIF	text	cosine	matched0	0.5056	0.6556	0.6822	1.3494
+GGI	ESMC-600M	sequence	pair	standard	0.5839	0.7241	0.7817	1.3387
+GGI	ESMC-600M	sequence	pair	matched0	0.5056	0.6442	0.6640	1.3134
+GGI	ESMC-600M	sequence	cosine	standard	0.5839	0.6226	0.7056	1.2084
+GGI	ESMC-600M	sequence	cosine	matched0	0.5056	0.6428	0.6594	1.3041
+GGI	GF-V2-104M	expression (single cell)	pair	standard	0.5839	0.6422	0.7167	1.2273
+GGI	GF-V2-104M	expression (single cell)	pair	matched0	0.5056	0.5944	0.6044	1.1954
+GGI	GF-V2-104M	expression (single cell)	cosine	standard	0.5839	0.5841	0.6586	1.1278
+GGI	GF-V2-104M	expression (single cell)	cosine	matched0	0.5056	0.5856	0.5904	1.1678
+GGI	GF-V2-316M	expression (single cell)	pair	standard	0.5839	0.6600	0.7329	1.2551
+GGI	GF-V2-316M	expression (single cell)	pair	matched0	0.5056	0.6045	0.6151	1.2165
+GGI	GF-V2-316M	expression (single cell)	cosine	standard	0.5839	0.5851	0.6608	1.1316
+GGI	GF-V2-316M	expression (single cell)	cosine	matched0	0.5056	0.5895	0.5934	1.1737
+SL	AAC	sequence	pair	matched0	0.5746	0.5602	0.6343	1.1085
+SL	AAC	sequence	pair	standard	0.0751	0.6439	0.1659	1.7660
+SL	AAC	sequence	pair	temporal	0.6364	0.6886	0.7719	1.2130
+SL	AAC	sequence	svc	matched0	0.5746	0.5272	0.6178	1.0744
+SL	AAC	sequence	svc	standard	0.0751	0.6957	0.1557	1.9659
+SL	AAC	sequence	svc	temporal	0.6364	0.5368	0.6417	1.0084
+SL	ALBERT	sequence	pair	matched0	0.5746	0.5913	0.6798	1.1852
+SL	ALBERT	sequence	pair	standard	0.0751	0.7843	0.2543	3.3056
+SL	ALBERT	sequence	pair	temporal	0.6364	0.7015	0.8030	1.2619
+SL	ALBERT	sequence	svc	matched0	0.5746	0.5216	0.6103	1.0591
+SL	ALBERT	sequence	svc	standard	0.0751	0.8554	0.4077	8.1063
+SL	ALBERT	sequence	svc	temporal	0.6364	0.4727	0.6317	0.9926
+SL	APAAC	sequence	pair	matched0	0.5746	0.4893	0.5698	0.9948
+SL	APAAC	sequence	pair	standard	0.0751	0.6749	0.1340	2.3190
+SL	APAAC	sequence	pair	temporal	0.6364	0.6060	0.6670	1.0481
+SL	APAAC	sequence	svc	matched0	0.5746	0.5325	0.6113	1.0720
+SL	APAAC	sequence	svc	standard	0.0751	0.4521	0.0659	0.8935
+SL	APAAC	sequence	svc	temporal	0.6364	0.5765	0.7338	1.1531
+SL	BERT-BFD	sequence	pair	matched0	0.5746	0.5471	0.6391	1.1160
+SL	BERT-BFD	sequence	pair	standard	0.0751	0.7423	0.2330	3.6361
+SL	BERT-BFD	sequence	pair	temporal	0.6364	0.5664	0.6908	1.0856
+SL	BERT-BFD	sequence	svc	matched0	0.5746	0.5459	0.6211	1.0885
+SL	BERT-BFD	sequence	svc	standard	0.0751	0.7803	0.2722	3.9138
+SL	BERT-BFD	sequence	svc	temporal	0.6364	0.4464	0.6397	1.0052
+SL	BERT-PFAM	sequence	pair	matched0	0.5746	0.5521	0.6510	1.1317
+SL	BERT-PFAM	sequence	pair	standard	0.0751	0.6886	0.2612	2.4738
+SL	BERT-PFAM	sequence	pair	temporal	0.6364	0.4576	0.6223	0.9779
+SL	BERT-PFAM	sequence	svc	matched0	0.5746	0.5482	0.5991	1.0467
+SL	BERT-PFAM	sequence	svc	standard	0.0751	0.6876	0.1784	2.5865
+SL	BERT-PFAM	sequence	svc	temporal	0.6364	0.4682	0.6538	1.0275
+SL	BIOCONCEPTVEC-CBOW	text	pair	matched0	0.5746	0.5457	0.5991	1.0480
+SL	BIOCONCEPTVEC-CBOW	text	pair	standard	0.0751	0.7003	0.2495	7.4354
+SL	BIOCONCEPTVEC-CBOW	text	pair	temporal	0.6364	0.2946	0.5338	0.8388
+SL	BIOCONCEPTVEC-CBOW	text	svc	matched0	0.5746	0.6540	0.7314	1.2757
+SL	BIOCONCEPTVEC-CBOW	text	svc	standard	0.0751	0.7761	0.2884	8.1171
+SL	BIOCONCEPTVEC-CBOW	text	svc	temporal	0.6364	0.4029	0.5681	0.8927
+SL	BIOCONCEPTVEC-FASTTEXT	text	pair	matched0	0.5746	0.4998	0.5861	1.0197
+SL	BIOCONCEPTVEC-FASTTEXT	text	pair	standard	0.0751	0.7991	0.2697	6.7862
+SL	BIOCONCEPTVEC-FASTTEXT	text	pair	temporal	0.6364	0.4554	0.6738	1.0588
+SL	BIOCONCEPTVEC-FASTTEXT	text	svc	matched0	0.5746	0.5731	0.6649	1.1620
+SL	BIOCONCEPTVEC-FASTTEXT	text	svc	standard	0.0751	0.8567	0.4126	9.8011
+SL	BIOCONCEPTVEC-FASTTEXT	text	svc	temporal	0.6364	0.3454	0.5578	0.8765
+SL	BIOCONCEPTVEC-GLOVE	text	pair	matched0	0.5746	0.6185	0.6915	1.2150
+SL	BIOCONCEPTVEC-GLOVE	text	pair	standard	0.0751	0.6697	0.1705	2.6316
+SL	BIOCONCEPTVEC-GLOVE	text	pair	temporal	0.6364	0.6323	0.7617	1.1969
+SL	BIOCONCEPTVEC-GLOVE	text	svc	matched0	0.5746	0.5862	0.6514	1.1347
+SL	BIOCONCEPTVEC-GLOVE	text	svc	standard	0.0751	0.7543	0.1712	3.3106
+SL	BIOCONCEPTVEC-GLOVE	text	svc	temporal	0.6364	0.5619	0.6501	1.0215
+SL	BIOCONCEPTVEC-SKIP-GRAM	text	pair	matched0	0.5746	0.5200	0.6067	1.0556
+SL	BIOCONCEPTVEC-SKIP-GRAM	text	pair	standard	0.0751	0.8145	0.3542	7.8904
+SL	BIOCONCEPTVEC-SKIP-GRAM	text	pair	temporal	0.6364	0.5318	0.6786	1.0664
+SL	BIOCONCEPTVEC-SKIP-GRAM	text	svc	matched0	0.5746	0.6665	0.7386	1.2950
+SL	BIOCONCEPTVEC-SKIP-GRAM	text	svc	standard	0.0751	0.8709	0.5033	13.2277
+SL	BIOCONCEPTVEC-SKIP-GRAM	text	svc	temporal	0.6364	0.4079	0.5910	0.9287
+SL	BLAST	sequence	pair	matched0	0.5746	0.4524	0.5478	0.9567
+SL	BLAST	sequence	pair	standard	0.0751	0.6144	0.1492	1.8396
+SL	BLAST	sequence	pair	temporal	0.6364	0.5195	0.6500	1.0214
+SL	BLAST	sequence	svc	matched0	0.5746	0.5461	0.6691	1.1580
+SL	BLAST	sequence	svc	standard	0.0751	0.7336	0.3480	4.6247
+SL	BLAST	sequence	svc	temporal	0.6364	0.5511	0.6674	1.0488
+SL	CPC-PROT	sequence	pair	matched0	0.5746	0.4636	0.5831	1.0185
+SL	CPC-PROT	sequence	pair	standard	0.0751	0.5988	0.1460	2.3080
+SL	CPC-PROT	sequence	pair	temporal	0.6364	0.5497	0.6471	1.0169
+SL	CPC-PROT	sequence	svc	matched0	0.5746	0.5505	0.5964	1.0376
+SL	CPC-PROT	sequence	svc	standard	0.0751	0.7293	0.2198	2.3523
+SL	CPC-PROT	sequence	svc	temporal	0.6364	0.5179	0.6399	1.0056
+SL	ESM2	sequence	pair	matched0	0.5746	0.4887	0.5917	1.0348
+SL	ESM2	sequence	pair	standard	0.0751	0.7640	0.2012	2.8120
+SL	ESM2	sequence	pair	temporal	0.6364	0.5402	0.6538	1.0274
+SL	ESM2	sequence	svc	matched0	0.5746	0.5526	0.5997	1.0453
+SL	ESM2	sequence	svc	standard	0.0751	0.8181	0.2947	7.6565
+SL	ESM2	sequence	svc	temporal	0.6364	0.5368	0.7158	1.1248
+SL	ESMB1	sequence	pair	matched0	0.5746	0.4595	0.5672	0.9895
+SL	ESMB1	sequence	pair	standard	0.0751	0.7390	0.2079	2.9588
+SL	ESMB1	sequence	pair	temporal	0.6364	0.7550	0.8144	1.2798
+SL	ESMB1	sequence	svc	matched0	0.5746	0.5230	0.6097	1.0612
+SL	ESMB1	sequence	svc	standard	0.0751	0.8797	0.3894	6.5270
+SL	ESMB1	sequence	svc	temporal	0.6364	0.3862	0.5838	0.9174
+SL	ESMC-600M	sequence	pair	matched0	0.5746	0.5337	0.6298	1.1007
+SL	ESMC-600M	sequence	pair	standard	0.0751	0.7209	0.2460	2.7038
+SL	ESMC-600M	sequence	pair	temporal	0.6364	0.5379	0.6783	1.0658
+SL	ESMC-600M	sequence	svc	matched0	0.5746	0.5488	0.6148	1.0644
+SL	ESMC-600M	sequence	svc	standard	0.0751	0.8135	0.3120	4.4460
+SL	ESMC-600M	sequence	svc	temporal	0.6364	0.4727	0.6616	1.0396
+SL	FROGS-ARCHS4	expression (bulk)	pair	matched0	0.5746	0.4810	0.5930	1.0356
+SL	FROGS-ARCHS4	expression (bulk)	pair	standard	0.0751	0.4700	0.0675	1.0341
+SL	FROGS-ARCHS4	expression (bulk)	pair	temporal	0.6364	0.4738	0.6168	0.9692
+SL	FROGS-ARCHS4	expression (bulk)	svc	matched0	0.5746	0.4999	0.5965	1.0357
+SL	FROGS-ARCHS4	expression (bulk)	svc	standard	0.0751	0.4590	0.0600	1.0379
+SL	FROGS-ARCHS4	expression (bulk)	svc	temporal	0.6364	0.3253	0.5426	0.8527
+SL	GENE2VEC	expression (bulk)	pair	matched0	0.5746	0.4765	0.5992	1.0500
+SL	GENE2VEC	expression (bulk)	pair	standard	0.0751	0.5179	0.0727	1.1162
+SL	GENE2VEC	expression (bulk)	pair	temporal	0.6364	0.6161	0.6781	1.0655
+SL	GENE2VEC	expression (bulk)	svc	matched0	0.5746	0.4681	0.5708	0.9960
+SL	GENE2VEC	expression (bulk)	svc	standard	0.0751	0.5331	0.0833	1.2067
+SL	GENE2VEC	expression (bulk)	svc	temporal	0.6364	0.5569	0.6729	1.0574
+SL	GENEPT-ADA	text	pair	matched0	0.5746	0.5311	0.6435	1.1243
+SL	GENEPT-ADA	text	pair	standard	0.0751	0.7737	0.2830	6.6641
+SL	GENEPT-ADA	text	pair	temporal	0.6364	0.5999	0.6992	1.0988
+SL	GENEPT-ADA	text	svc	matched0	0.5746	0.5249	0.6222	1.0805
+SL	GENEPT-ADA	text	svc	standard	0.0751	0.8210	0.4350	10.6241
+SL	GENEPT-ADA	text	svc	temporal	0.6364	0.6211	0.7719	1.2130
+SL	GENEPT-MODEL3	text	pair	matched0	0.5746	0.5430	0.6036	1.0522
+SL	GENEPT-MODEL3	text	pair	standard	0.0751	0.8305	0.3597	9.4966
+SL	GENEPT-MODEL3	text	pair	temporal	0.6364	0.7031	0.7892	1.2402
+SL	GENEPT-MODEL3	text	svc	matched0	0.5746	0.5623	0.6505	1.1353
+SL	GENEPT-MODEL3	text	svc	standard	0.0751	0.8803	0.5383	14.3018
+SL	GENEPT-MODEL3	text	svc	temporal	0.6364	0.7031	0.7903	1.2419
+SL	GF-12L30M	expression (single cell)	pair	matched0	0.5746	0.4457	0.5465	0.9564
+SL	GF-12L30M	expression (single cell)	pair	standard	0.0751	0.5916	0.1193	1.4027
+SL	GF-12L30M	expression (single cell)	pair	temporal	0.6364	0.3666	0.5506	0.8653
+SL	GF-12L30M	expression (single cell)	svc	matched0	0.5746	0.4826	0.5802	1.0125
+SL	GF-12L30M	expression (single cell)	svc	standard	0.0751	0.7287	0.1954	2.5996
+SL	GF-12L30M	expression (single cell)	svc	temporal	0.6364	0.5352	0.6575	1.0333
+SL	GF-12L95M	expression (single cell)	pair	matched0	0.5746	0.5171	0.6022	1.0509
+SL	GF-12L95M	expression (single cell)	pair	standard	0.0751	0.6623	0.1366	1.6016
+SL	GF-12L95M	expression (single cell)	pair	temporal	0.6364	0.4983	0.6447	1.0132
+SL	GF-12L95M	expression (single cell)	svc	matched0	0.5746	0.4908	0.6112	1.0649
+SL	GF-12L95M	expression (single cell)	svc	standard	0.0751	0.6608	0.1250	1.7352
+SL	GF-12L95M	expression (single cell)	svc	temporal	0.6364	0.5396	0.6462	1.0154
+SL	GF-12L95MCANCER	expression (single cell)	pair	matched0	0.5746	0.5107	0.5949	1.0341
+SL	GF-12L95MCANCER	expression (single cell)	pair	standard	0.0751	0.6118	0.1050	1.5177
+SL	GF-12L95MCANCER	expression (single cell)	pair	temporal	0.6364	0.7305	0.7907	1.2425
+SL	GF-12L95MCANCER	expression (single cell)	svc	matched0	0.5746	0.5084	0.6247	1.0850
+SL	GF-12L95MCANCER	expression (single cell)	svc	standard	0.0751	0.6355	0.1392	1.9207
+SL	GF-12L95MCANCER	expression (single cell)	svc	temporal	0.6364	0.4448	0.5987	0.9408
+SL	GF-20L95M	expression (single cell)	pair	matched0	0.5746	0.5269	0.6408	1.1178
+SL	GF-20L95M	expression (single cell)	pair	standard	0.0751	0.5992	0.0946	2.0690
+SL	GF-20L95M	expression (single cell)	pair	temporal	0.6364	0.4855	0.6144	0.9654
+SL	GF-20L95M	expression (single cell)	svc	matched0	0.5746	0.4403	0.5652	0.9845
+SL	GF-20L95M	expression (single cell)	svc	standard	0.0751	0.6155	0.1112	2.7809
+SL	GF-20L95M	expression (single cell)	svc	temporal	0.6364	0.4196	0.5683	0.8930
+SL	GF-6L30M	expression (single cell)	pair	matched0	0.5746	0.5485	0.6128	1.0649
+SL	GF-6L30M	expression (single cell)	pair	standard	0.0751	0.6685	0.1796	3.2926
+SL	GF-6L30M	expression (single cell)	pair	temporal	0.6364	0.5441	0.6404	1.0064
+SL	GF-6L30M	expression (single cell)	svc	matched0	0.5746	0.5320	0.6243	1.0890
+SL	GF-6L30M	expression (single cell)	svc	standard	0.0751	0.7660	0.3019	5.2173
+SL	GF-6L30M	expression (single cell)	svc	temporal	0.6364	0.5910	0.6665	1.0473
+SL	GF-V2-104M	expression (single cell)	pair	matched0	0.5746	0.4568	0.5580	0.9735
+SL	GF-V2-104M	expression (single cell)	pair	standard	0.0751	0.6020	0.1434	2.6976
+SL	GF-V2-104M	expression (single cell)	pair	temporal	0.6364	0.5229	0.6625	1.0411
+SL	GF-V2-104M	expression (single cell)	svc	matched0	0.5746	0.4616	0.5669	0.9900
+SL	GF-V2-104M	expression (single cell)	svc	standard	0.0751	0.6565	0.1348	2.6400
+SL	GF-V2-104M	expression (single cell)	svc	temporal	0.6364	0.4096	0.5726	0.8998
+SL	GF-V2-316M	expression (single cell)	pair	matched0	0.5746	0.5087	0.5775	1.0068
+SL	GF-V2-316M	expression (single cell)	pair	standard	0.0751	0.5912	0.1144	2.3641
+SL	GF-V2-316M	expression (single cell)	pair	temporal	0.6364	0.3544	0.5397	0.8482
+SL	GF-V2-316M	expression (single cell)	svc	matched0	0.5746	0.4899	0.5956	1.0421
+SL	GF-V2-316M	expression (single cell)	svc	standard	0.0751	0.5332	0.0909	1.8323
+SL	GF-V2-316M	expression (single cell)	svc	temporal	0.6364	0.4766	0.5943	0.9339
+SL	HMMER	sequence	pair	matched0	0.5746	0.5317	0.5899	1.0278
+SL	HMMER	sequence	pair	standard	0.0751	0.6166	0.0929	1.4793
+SL	HMMER	sequence	pair	temporal	0.6364	0.5022	0.6038	0.9488
+SL	HMMER	sequence	svc	matched0	0.5746	0.6127	0.6820	1.1822
+SL	HMMER	sequence	svc	standard	0.0751	0.7683	0.2546	3.1609
+SL	HMMER	sequence	svc	temporal	0.6364	0.3951	0.5938	0.9332
+SL	KSEP	sequence	pair	matched0	0.5746	0.4521	0.5598	0.9759
+SL	KSEP	sequence	pair	standard	0.0751	0.6352	0.1645	1.9444
+SL	KSEP	sequence	pair	temporal	0.6364	0.6055	0.7560	1.1880
+SL	KSEP	sequence	svc	matched0	0.5746	0.5142	0.6082	1.0663
+SL	KSEP	sequence	svc	standard	0.0751	0.6206	0.1019	2.0311
+SL	KSEP	sequence	svc	temporal	0.6364	0.5982	0.7322	1.1506
+SL	LEARNED-VEC	sequence	pair	matched0	0.5746	0.4901	0.5764	1.0020
+SL	LEARNED-VEC	sequence	pair	standard	0.0751	0.6536	0.1220	1.7074
+SL	LEARNED-VEC	sequence	pair	temporal	0.6364	0.5525	0.6516	1.0239
+SL	LEARNED-VEC	sequence	svc	matched0	0.5746	0.5706	0.6206	1.0810
+SL	LEARNED-VEC	sequence	svc	standard	0.0751	0.6927	0.1500	2.4004
+SL	LEARNED-VEC	sequence	svc	temporal	0.6364	0.3371	0.5330	0.8376
+SL	MASHUP	ppi	pair	matched0	0.5746	0.4731	0.5812	1.0160
+SL	MASHUP	ppi	pair	standard	0.0751	0.5901	0.1178	1.4779
+SL	MASHUP	ppi	pair	temporal	0.6364	0.4961	0.6300	0.9900
+SL	MASHUP	ppi	svc	matched0	0.5746	0.5874	0.6715	1.1646
+SL	MASHUP	ppi	svc	standard	0.0751	0.7665	0.3177	5.3145
+SL	MASHUP	ppi	svc	temporal	0.6364	0.5748	0.6954	1.0928
+SL	MUT2VEC	mixed	pair	matched0	0.5746	0.4953	0.6124	1.0683
+SL	MUT2VEC	mixed	pair	standard	0.0751	0.6281	0.1365	3.1078
+SL	MUT2VEC	mixed	pair	temporal	0.6364	0.3337	0.5590	0.8784
+SL	MUT2VEC	mixed	svc	matched0	0.5746	0.6194	0.6828	1.1908
+SL	MUT2VEC	mixed	svc	standard	0.0751	0.6829	0.1849	4.5517
+SL	MUT2VEC	mixed	svc	temporal	0.6364	0.4057	0.5778	0.9080
+SL	NODE2VEC	ppi	pair	matched0	0.5746	0.5161	0.6086	1.0666
+SL	NODE2VEC	ppi	pair	standard	0.0751	0.7153	0.1536	2.3928
+SL	NODE2VEC	ppi	pair	temporal	0.6364	0.3979	0.5993	0.9417
+SL	NODE2VEC	ppi	svc	matched0	0.5746	0.5354	0.6308	1.1029
+SL	NODE2VEC	ppi	svc	standard	0.0751	0.7990	0.3077	6.4193
+SL	NODE2VEC	ppi	svc	temporal	0.6364	0.2416	0.5121	0.8047
+SL	OCCURRENCE (test set)	baseline	baseline	matched0	0.5746	0.7125	0.7657	1.3274
+SL	OCCURRENCE (test set)	baseline	baseline	standard	0.0751	0.9127	0.6182	10.0627
+SL	OCCURRENCE (test set)	baseline	baseline	temporal	0.6364	0.9018	0.9177	1.4420
+SL	PFAM	sequence	pair	matched0	0.5746	0.5024	0.5790	1.0108
+SL	PFAM	sequence	pair	standard	0.0751	0.6131	0.1202	1.5551
+SL	PFAM	sequence	pair	temporal	0.6364	0.5307	0.6326	0.9940
+SL	PFAM	sequence	svc	matched0	0.5746	0.5384	0.6352	1.1131
+SL	PFAM	sequence	svc	standard	0.0751	0.7752	0.3022	3.7886
+SL	PFAM	sequence	svc	temporal	0.6364	0.4339	0.6212	0.9762
+SL	POPULARITY (gene2pubmed)	baseline	baseline	matched0	0.5746	0.6056	0.6344	1.1029
+SL	POPULARITY (gene2pubmed)	baseline	baseline	standard	0.0751	0.8542	0.3819	5.9960
+SL	POPULARITY (gene2pubmed)	baseline	baseline	temporal	0.6364	0.3234	0.5366	0.8433
+SL	PPI-RAW	ppi	pair	matched0	0.5746	0.6013	0.6768	1.1759
+SL	PPI-RAW	ppi	pair	standard	0.0751	0.3400	0.0827	1.2131
+SL	PPI-RAW	ppi	pair	temporal	0.6364	0.6177	0.6919	1.0872
+SL	PPI-RAW	ppi	svc	matched0	0.5746	0.6259	0.6850	1.1831
+SL	PPI-RAW	ppi	svc	standard	0.0751	0.8259	0.3558	4.9500
+SL	PPI-RAW	ppi	svc	temporal	0.6364	0.4487	0.5933	0.9323
+SL	PROTVEC	sequence	pair	matched0	0.5746	0.4708	0.5641	0.9820
+SL	PROTVEC	sequence	pair	standard	0.0751	0.6234	0.1231	1.5833
+SL	PROTVEC	sequence	pair	temporal	0.6364	0.5898	0.7194	1.1305
+SL	PROTVEC	sequence	svc	matched0	0.5746	0.4970	0.5929	1.0367
+SL	PROTVEC	sequence	svc	standard	0.0751	0.5788	0.0941	2.1709
+SL	PROTVEC	sequence	svc	temporal	0.6364	0.6032	0.7395	1.1621
+SL	QWEN3-GENERIF	text	pair	matched0	0.5746	0.4743	0.5863	1.0226
+SL	QWEN3-GENERIF	text	pair	standard	0.0751	0.7578	0.2885	8.1114
+SL	QWEN3-GENERIF	text	pair	temporal	0.6364	0.2896	0.5414	0.8508
+SL	QWEN3-GENERIF	text	svc	matched0	0.5746	0.6295	0.7003	1.2188
+SL	QWEN3-GENERIF	text	svc	standard	0.0751	0.8758	0.4836	11.5033
+SL	QWEN3-GENERIF	text	svc	temporal	0.6364	0.4196	0.5785	0.9091
+SL	QWEN3-SUMMARY	text	pair	matched0	0.5746	0.4616	0.5847	1.0212
+SL	QWEN3-SUMMARY	text	pair	standard	0.0751	0.7520	0.2236	5.2455
+SL	QWEN3-SUMMARY	text	pair	temporal	0.6364	0.3493	0.5347	0.8403
+SL	QWEN3-SUMMARY	text	svc	matched0	0.5746	0.5428	0.6189	1.0779
+SL	QWEN3-SUMMARY	text	svc	standard	0.0751	0.7956	0.3473	8.7096
+SL	QWEN3-SUMMARY	text	svc	temporal	0.6364	0.7494	0.7841	1.2321
+SL	SCGPT-HUMAN	expression (single cell)	pair	matched0	0.5746	0.5269	0.6059	1.0554
+SL	SCGPT-HUMAN	expression (single cell)	pair	standard	0.0751	0.5558	0.1272	2.7671
+SL	SCGPT-HUMAN	expression (single cell)	pair	temporal	0.6364	0.5541	0.6732	1.0579
+SL	SCGPT-HUMAN	expression (single cell)	svc	matched0	0.5746	0.5513	0.6061	1.0547
+SL	SCGPT-HUMAN	expression (single cell)	svc	standard	0.0751	0.5713	0.1286	3.4149
+SL	SCGPT-HUMAN	expression (single cell)	svc	temporal	0.6364	0.2969	0.5342	0.8395
+SL	SCGPT-PANCANCER	expression (single cell)	pair	matched0	0.5746	0.4166	0.5282	0.9211
+SL	SCGPT-PANCANCER	expression (single cell)	pair	standard	0.0751	0.6559	0.1307	3.0124
+SL	SCGPT-PANCANCER	expression (single cell)	pair	temporal	0.6364	0.6161	0.7165	1.1259
+SL	SCGPT-PANCANCER	expression (single cell)	svc	matched0	0.5746	0.6064	0.6627	1.1476
+SL	SCGPT-PANCANCER	expression (single cell)	svc	standard	0.0751	0.7449	0.2243	5.0369
+SL	SCGPT-PANCANCER	expression (single cell)	svc	temporal	0.6364	0.2545	0.5002	0.7861
+SL	SEQVEC	sequence	pair	matched0	0.5746	0.4791	0.6190	1.0791
+SL	SEQVEC	sequence	pair	standard	0.0751	0.6044	0.1584	1.7636
+SL	SEQVEC	sequence	pair	temporal	0.6364	0.5915	0.6931	1.0891
+SL	SEQVEC	sequence	svc	matched0	0.5746	0.6026	0.6684	1.1693
+SL	SEQVEC	sequence	svc	standard	0.0751	0.7632	0.3009	5.4303
+SL	SEQVEC	sequence	svc	temporal	0.6364	0.3013	0.5381	0.8456
+SL	T5	sequence	pair	matched0	0.5746	0.4818	0.5854	1.0222
+SL	T5	sequence	pair	standard	0.0751	0.7349	0.2375	2.8848
+SL	T5	sequence	pair	temporal	0.6364	0.7578	0.8363	1.3142
+SL	T5	sequence	svc	matched0	0.5746	0.4947	0.6006	1.0474
+SL	T5	sequence	svc	standard	0.0751	0.8058	0.3099	6.6013
+SL	T5	sequence	svc	temporal	0.6364	0.3410	0.5439	0.8547
+SL	TCGA-EMBEDDING	expression (bulk)	pair	matched0	0.5746	0.5232	0.5985	1.0449
+SL	TCGA-EMBEDDING	expression (bulk)	pair	standard	0.0751	0.6522	0.1547	2.5639
+SL	TCGA-EMBEDDING	expression (bulk)	pair	temporal	0.6364	0.5335	0.6372	1.0013
+SL	TCGA-EMBEDDING	expression (bulk)	svc	matched0	0.5746	0.4973	0.5927	1.0338
+SL	TCGA-EMBEDDING	expression (bulk)	svc	standard	0.0751	0.6523	0.1232	1.8718
+SL	TCGA-EMBEDDING	expression (bulk)	svc	temporal	0.6364	0.5536	0.6444	1.0126
+SL	UNIREP	sequence	pair	matched0	0.5746	0.4924	0.5822	1.0077
+SL	UNIREP	sequence	pair	standard	0.0751	0.7118	0.2161	2.4212
+SL	UNIREP	sequence	pair	temporal	0.6364	0.5887	0.6799	1.0684
+SL	UNIREP	sequence	svc	matched0	0.5746	0.5388	0.5997	1.0434
+SL	UNIREP	sequence	svc	standard	0.0751	0.6212	0.1115	1.6455
+SL	UNIREP	sequence	svc	temporal	0.6364	0.4068	0.6113	0.9607
+SL	XLNET	sequence	pair	matched0	0.5746	0.4929	0.6020	1.0481
+SL	XLNET	sequence	pair	standard	0.0751	0.6851	0.2146	2.3510
+SL	XLNET	sequence	pair	temporal	0.6364	0.4342	0.5801	0.9116
+SL	XLNET	sequence	svc	matched0	0.5746	0.5542	0.6384	1.1061
+SL	XLNET	sequence	svc	standard	0.0751	0.7398	0.3403	7.0183
+SL	XLNET	sequence	svc	temporal	0.6364	0.4587	0.6626	1.0412
+NG	AAC	sequence	pair	matched0	0.5413	0.6124	0.6644	1.2305
+NG	AAC	sequence	pair	standard	0.1106	0.6637	0.2369	2.0901
+NG	AAC	sequence	pair	temporal	0.5799	0.5838	0.6599	1.1379
+NG	ALBERT	sequence	pair	matched0	0.5413	0.6048	0.6783	1.2579
+NG	ALBERT	sequence	pair	standard	0.1106	0.6293	0.2698	2.6294
+NG	ALBERT	sequence	pair	temporal	0.5799	0.4897	0.5971	1.0296
+NG	APAAC	sequence	pair	matched0	0.5413	0.5708	0.6239	1.1579
+NG	APAAC	sequence	pair	standard	0.1106	0.5954	0.1645	1.4856
+NG	APAAC	sequence	pair	temporal	0.5799	0.5131	0.5922	1.0211
+NG	BERT-BFD	sequence	pair	matched0	0.5413	0.6328	0.6921	1.2822
+NG	BERT-BFD	sequence	pair	standard	0.1106	0.7111	0.3282	3.2069
+NG	BERT-BFD	sequence	pair	temporal	0.5799	0.5366	0.6049	1.0431
+NG	BERT-PFAM	sequence	pair	matched0	0.5413	0.6250	0.6959	1.2906
+NG	BERT-PFAM	sequence	pair	standard	0.1106	0.6792	0.3140	2.9957
+NG	BERT-PFAM	sequence	pair	temporal	0.5799	0.5297	0.6018	1.0377
+NG	BIOCONCEPTVEC-CBOW	text	pair	matched0	0.5413	0.6098	0.6631	1.2278
+NG	BIOCONCEPTVEC-CBOW	text	pair	standard	0.1106	0.7013	0.2617	2.4212
+NG	BIOCONCEPTVEC-CBOW	text	pair	temporal	0.5799	0.5101	0.5842	1.0073
+NG	BIOCONCEPTVEC-FASTTEXT	text	pair	matched0	0.5413	0.6447	0.6964	1.2890
+NG	BIOCONCEPTVEC-FASTTEXT	text	pair	standard	0.1106	0.7532	0.3910	3.6987
+NG	BIOCONCEPTVEC-FASTTEXT	text	pair	temporal	0.5799	0.4775	0.5829	1.0051
+NG	BIOCONCEPTVEC-GLOVE	text	pair	matched0	0.5413	0.5761	0.6191	1.1464
+NG	BIOCONCEPTVEC-GLOVE	text	pair	standard	0.1106	0.6626	0.2089	1.9229
+NG	BIOCONCEPTVEC-GLOVE	text	pair	temporal	0.5799	0.5076	0.5687	0.9806
+NG	BIOCONCEPTVEC-SKIP-GRAM	text	pair	matched0	0.5413	0.6364	0.6866	1.2713
+NG	BIOCONCEPTVEC-SKIP-GRAM	text	pair	standard	0.1106	0.7591	0.3816	3.6267
+NG	BIOCONCEPTVEC-SKIP-GRAM	text	pair	temporal	0.5799	0.5382	0.6183	1.0661
+NG	BLAST	sequence	pair	matched0	0.5413	0.6435	0.6655	1.2293
+NG	BLAST	sequence	pair	standard	0.1106	0.7318	0.3140	2.6405
+NG	BLAST	sequence	pair	temporal	0.5799	0.4733	0.5817	1.0030
+NG	CPC-PROT	sequence	pair	matched0	0.5413	0.6019	0.6617	1.2235
+NG	CPC-PROT	sequence	pair	standard	0.1106	0.6104	0.2219	2.1405
+NG	CPC-PROT	sequence	pair	temporal	0.5799	0.5579	0.6392	1.1022
+NG	ESM2	sequence	pair	matched0	0.5413	0.6528	0.7121	1.3184
+NG	ESM2	sequence	pair	standard	0.1106	0.7551	0.4478	4.1570
+NG	ESM2	sequence	pair	temporal	0.5799	0.5063	0.5897	1.0168
+NG	ESMB1	sequence	pair	matched0	0.5413	0.6729	0.7215	1.3350
+NG	ESMB1	sequence	pair	standard	0.1106	0.7337	0.3866	3.7170
+NG	ESMB1	sequence	pair	temporal	0.5799	0.5557	0.6250	1.0778
+NG	ESMC-600M	sequence	pair	matched0	0.5413	0.5926	0.6714	1.2443
+NG	ESMC-600M	sequence	pair	standard	0.1106	0.6697	0.3088	2.8586
+NG	ESMC-600M	sequence	pair	temporal	0.5799	0.5736	0.6429	1.1085
+NG	FROGS-ARCHS4	expression (bulk)	pair	matched0	0.5413	0.5985	0.6454	1.1931
+NG	FROGS-ARCHS4	expression (bulk)	pair	standard	0.1106	0.6011	0.1977	1.8770
+NG	FROGS-ARCHS4	expression (bulk)	pair	temporal	0.5799	0.5171	0.5941	1.0245
+NG	GENE2VEC	expression (bulk)	pair	matched0	0.5413	0.5728	0.6308	1.1678
+NG	GENE2VEC	expression (bulk)	pair	standard	0.1106	0.5990	0.1822	1.8130
+NG	GENE2VEC	expression (bulk)	pair	temporal	0.5799	0.5202	0.5800	1.0000
+NG	GENEPT-ADA	text	pair	matched0	0.5413	0.6617	0.7197	1.3312
+NG	GENEPT-ADA	text	pair	standard	0.1106	0.6007	0.2574	2.6018
+NG	GENEPT-ADA	text	pair	temporal	0.5799	0.5244	0.6180	1.0657
+NG	GENEPT-MODEL3	text	pair	matched0	0.5413	0.6002	0.6763	1.2537
+NG	GENEPT-MODEL3	text	pair	standard	0.1106	0.7102	0.3269	3.1864
+NG	GENEPT-MODEL3	text	pair	temporal	0.5799	0.5136	0.6074	1.0473
+NG	GF-12L30M	expression (single cell)	pair	matched0	0.5413	0.5433	0.6179	1.1443
+NG	GF-12L30M	expression (single cell)	pair	standard	0.1106	0.5409	0.1522	1.4822
+NG	GF-12L30M	expression (single cell)	pair	temporal	0.5799	0.4907	0.5716	0.9857
+NG	GF-12L95M	expression (single cell)	pair	matched0	0.5413	0.5561	0.6196	1.1500
+NG	GF-12L95M	expression (single cell)	pair	standard	0.1106	0.5392	0.1728	1.8695
+NG	GF-12L95M	expression (single cell)	pair	temporal	0.5799	0.5094	0.5753	0.9920
+NG	GF-12L95MCANCER	expression (single cell)	pair	matched0	0.5413	0.5750	0.6384	1.1827
+NG	GF-12L95MCANCER	expression (single cell)	pair	standard	0.1106	0.4829	0.1547	1.6446
+NG	GF-12L95MCANCER	expression (single cell)	pair	temporal	0.5799	0.4800	0.5618	0.9687
+NG	GF-20L95M	expression (single cell)	pair	matched0	0.5413	0.5691	0.6299	1.1679
+NG	GF-20L95M	expression (single cell)	pair	standard	0.1106	0.6138	0.2121	2.0543
+NG	GF-20L95M	expression (single cell)	pair	temporal	0.5799	0.5196	0.5901	1.0175
+NG	GF-6L30M	expression (single cell)	pair	matched0	0.5413	0.5721	0.6279	1.1640
+NG	GF-6L30M	expression (single cell)	pair	standard	0.1106	0.5630	0.1725	1.7267
+NG	GF-6L30M	expression (single cell)	pair	temporal	0.5799	0.5368	0.5959	1.0276
+NG	GF-V2-104M	expression (single cell)	pair	matched0	0.5413	0.5445	0.6232	1.1579
+NG	GF-V2-104M	expression (single cell)	pair	standard	0.1106	0.5927	0.2266	2.2137
+NG	GF-V2-104M	expression (single cell)	pair	temporal	0.5799	0.4956	0.5714	0.9853
+NG	GF-V2-316M	expression (single cell)	pair	matched0	0.5413	0.5580	0.6323	1.1711
+NG	GF-V2-316M	expression (single cell)	pair	standard	0.1106	0.6158	0.1882	1.8916
+NG	GF-V2-316M	expression (single cell)	pair	temporal	0.5799	0.5247	0.5906	1.0183
+NG	HMMER	sequence	pair	matched0	0.5413	0.6418	0.6727	1.2442
+NG	HMMER	sequence	pair	standard	0.1106	0.7223	0.2879	2.5021
+NG	HMMER	sequence	pair	temporal	0.5799	0.5474	0.6192	1.0677
+NG	KSEP	sequence	pair	matched0	0.5413	0.6145	0.6867	1.2719
+NG	KSEP	sequence	pair	standard	0.1106	0.6419	0.3376	3.0635
+NG	KSEP	sequence	pair	temporal	0.5799	0.5440	0.6142	1.0590
+NG	LEARNED-VEC	sequence	pair	matched0	0.5413	0.5657	0.6596	1.2217
+NG	LEARNED-VEC	sequence	pair	standard	0.1106	0.6318	0.2428	2.3723
+NG	LEARNED-VEC	sequence	pair	temporal	0.5799	0.5841	0.6594	1.1370
+NG	MASHUP	ppi	pair	matched0	0.5413	0.5281	0.6349	1.1783
+NG	MASHUP	ppi	pair	standard	0.1106	0.5926	0.2448	2.4596
+NG	MASHUP	ppi	pair	temporal	0.5799	0.4940	0.5905	1.0182
+NG	MUT2VEC	mixed	pair	matched0	0.5413	0.6074	0.6658	1.2325
+NG	MUT2VEC	mixed	pair	standard	0.1106	0.7056	0.3176	3.0757
+NG	MUT2VEC	mixed	pair	temporal	0.5799	0.4970	0.5676	0.9787
+NG	NODE2VEC	ppi	pair	matched0	0.5413	0.5598	0.6469	1.2005
+NG	NODE2VEC	ppi	pair	standard	0.1106	0.7030	0.2861	2.8105
+NG	NODE2VEC	ppi	pair	temporal	0.5799	0.5341	0.6216	1.0718
+NG	OCCURRENCE (test set)	baseline	baseline	matched0	0.5413	0.6631	0.6530	1.2001
+NG	OCCURRENCE (test set)	baseline	baseline	standard	0.1106	0.8601	0.6570	6.0242
+NG	OCCURRENCE (test set)	baseline	baseline	temporal	0.5799	0.7830	0.7802	1.3453
+NG	PFAM	sequence	pair	matched0	0.5413	0.5856	0.6157	1.1389
+NG	PFAM	sequence	pair	standard	0.1106	0.6186	0.1796	1.6025
+NG	PFAM	sequence	pair	temporal	0.5799	0.5528	0.6197	1.0685
+NG	POPULARITY (gene2pubmed)	baseline	baseline	matched0	0.5413	0.5751	0.6034	1.1115
+NG	POPULARITY (gene2pubmed)	baseline	baseline	standard	0.1106	0.7246	0.3419	2.9097
+NG	POPULARITY (gene2pubmed)	baseline	baseline	temporal	0.5799	0.6462	0.7032	1.2125
+NG	PPI-RAW	ppi	pair	matched0	0.5413	0.5510	0.6297	1.1633
+NG	PPI-RAW	ppi	pair	standard	0.1106	0.5278	0.2700	2.2476
+NG	PPI-RAW	ppi	pair	temporal	0.5799	0.5030	0.6003	1.0352
+NG	PROTVEC	sequence	pair	matched0	0.5413	0.5596	0.6116	1.1324
+NG	PROTVEC	sequence	pair	standard	0.1106	0.6329	0.1853	1.7086
+NG	PROTVEC	sequence	pair	temporal	0.5799	0.5489	0.6090	1.0502
+NG	QWEN3-GENERIF	text	pair	matched0	0.5413	0.6328	0.6914	1.2815
+NG	QWEN3-GENERIF	text	pair	standard	0.1106	0.7076	0.3493	3.3129
+NG	QWEN3-GENERIF	text	pair	temporal	0.5799	0.5891	0.6407	1.1048
+NG	QWEN3-SUMMARY	text	pair	matched0	0.5413	0.5950	0.6639	1.2297
+NG	QWEN3-SUMMARY	text	pair	standard	0.1106	0.6844	0.3131	3.0172
+NG	QWEN3-SUMMARY	text	pair	temporal	0.5799	0.5420	0.6164	1.0628
+NG	SCGPT-HUMAN	expression (single cell)	pair	matched0	0.5413	0.5752	0.6389	1.1841
+NG	SCGPT-HUMAN	expression (single cell)	pair	standard	0.1106	0.5533	0.1828	1.8461
+NG	SCGPT-HUMAN	expression (single cell)	pair	temporal	0.5799	0.5138	0.5780	0.9967
+NG	SCGPT-PANCANCER	expression (single cell)	pair	matched0	0.5413	0.5820	0.6490	1.2031
+NG	SCGPT-PANCANCER	expression (single cell)	pair	standard	0.1106	0.5482	0.1719	1.7917
+NG	SCGPT-PANCANCER	expression (single cell)	pair	temporal	0.5799	0.4853	0.5683	0.9800
+NG	SEQVEC	sequence	pair	matched0	0.5413	0.6533	0.7125	1.3191
+NG	SEQVEC	sequence	pair	standard	0.1106	0.7264	0.3952	3.5818
+NG	SEQVEC	sequence	pair	temporal	0.5799	0.5377	0.6124	1.0559
+NG	T5	sequence	pair	matched0	0.5413	0.6323	0.6937	1.2856
+NG	T5	sequence	pair	standard	0.1106	0.7266	0.3603	3.3328
+NG	T5	sequence	pair	temporal	0.5799	0.5369	0.6111	1.0537
+NG	TCGA-EMBEDDING	expression (bulk)	pair	matched0	0.5413	0.5804	0.6089	1.1265
+NG	TCGA-EMBEDDING	expression (bulk)	pair	standard	0.1106	0.6249	0.1594	1.4641
+NG	TCGA-EMBEDDING	expression (bulk)	pair	temporal	0.5799	0.5657	0.6175	1.0647
+NG	UNIREP	sequence	pair	matched0	0.5413	0.6181	0.6846	1.2685
+NG	UNIREP	sequence	pair	standard	0.1106	0.5803	0.2228	2.2864
+NG	UNIREP	sequence	pair	temporal	0.5799	0.5193	0.6081	1.0485
+NG	XLNET	sequence	pair	matched0	0.5413	0.6339	0.6972	1.2902
+NG	XLNET	sequence	pair	standard	0.1106	0.7143	0.3247	3.0340
+NG	XLNET	sequence	pair	temporal	0.5799	0.5236	0.6056	1.0442

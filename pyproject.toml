@@ -1,17 +1,41 @@
 [project]
 name = "geneleak"
 version = "0.1.0"
-description = "Auditing information leakage in gene representation benchmarks"
+description = "Audit information leakage and build leakage-controlled splits for gene benchmarks"
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+authors = [
+    { name = "Jose L. Mellina-Andreu" },
+    { name = "Alejandro Cisterna-Garcia" },
+    { name = "Juan A. Botia" },
+]
+keywords = [
+    "bioinformatics",
+    "data-leakage",
+    "gene-embeddings",
+    "benchmarking",
+    "gene-ontology",
+    "genetic-interactions",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
 requires-python = ">=3.11"
 dependencies = [
     "numpy>=2.0",
     "pandas>=2.2",
-    "pyarrow>=17",
     "requests>=2.32",
     "scikit-learn>=1.5",
+    "scipy>=1.14",
 ]
 
 [project.scripts]
@@ -20,6 +44,7 @@ geneleak = "geneleak.cli:main"
 [project.optional-dependencies]
 probes = ["scikit-learn>=1.5"]  # kept for older commands; now a core dependency
 figures = ["matplotlib>=3.9"]
+reproduce = ["pyarrow>=17", "matplotlib>=3.9"]
 # Text encoders for the GeneRIF experiment. torch comes from the ROCm index (AMD RX 9070,
 # gfx1201); the wheels bundle the ROCm runtime, no system ROCm needed.
 text = ["torch==2.9.1; sys_platform == 'linux' and platform_machine == 'x86_64'", "transformers>=4.46", "sentence-transformers>=3.3"]

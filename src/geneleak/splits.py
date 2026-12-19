@@ -349,7 +349,10 @@ def nearest_term_similarity(
     term. Values near 1 mean the test terms are paraphrases or children of training terms."""
     train = list(train_terms)
     return pd.Series(
-        {t: max(ancestor_jaccard(t, u, ontology) for u in train) for t in test_terms},
+        {
+            t: max((ancestor_jaccard(t, u, ontology) for u in train), default=np.nan)
+            for t in test_terms
+        },
         name="nearest_train",
     )
 

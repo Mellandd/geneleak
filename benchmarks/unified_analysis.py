@@ -71,6 +71,15 @@ MAIN = {
     "OMIM": "all controls",
     "Geneformer tasks": "all controls",
 }
+# Primary linear probe per benchmark for the pre-specified 6-benchmark primary family.
+PRIMARY_PROBE = {
+    "GO": "ridge",
+    "GGI": "pair",
+    "SL": "pair",
+    "NG": "pair",
+    "OMIM": "ridge",
+    "Geneformer tasks": "logistic",
+}
 MAIN_PER_QUERY = MAIN | {"SL": "per-query-gene evaluation", "NG": "per-query-gene evaluation"}
 CONTROL_NAMES = {
     "matched0": "degree-matched negatives",
@@ -261,6 +270,22 @@ def main() -> None:
     tests["q_bh_pairs"] = benjamini_hochberg(tests["p_pairs"].to_numpy())
     tests["q_bh_earlier"] = benjamini_hochberg(tests["p_noise"].to_numpy())
     tests["outcome"] = tests.apply(outcome, axis=1)
+
+    # Pre-specified primary family: one main control and primary linear probe per benchmark (m = 6).
+    is_primary = (tests["control"] == tests["benchmark"].map(MAIN)) & (
+        tests["probe"] == tests["benchmark"].map(PRIMARY_PROBE)
+    )
+    tests["is_primary"] = is_primary
+    tests["q_primary"] = np.nan
+    tests.loc[is_primary, "q_primary"] = benjamini_hochberg(
+        tests.loc[is_primary, "p_two"].to_numpy()
+    )
+    tests["outcome_primary"] = ""
+    for idx in tests.index[is_primary]:
+        r = tests.loc[idx].copy()
+        r["q_bh"] = r["q_primary"]
+        tests.loc[idx, "outcome_primary"] = outcome(r)
+
     tests.to_csv(OUT_DIR / "tests.tsv", sep="\t", index=False, float_format="%.4f")
 
     def per_benchmark(main: dict, strength: pd.Series) -> tuple[pd.DataFrame, pd.DataFrame, float]:
