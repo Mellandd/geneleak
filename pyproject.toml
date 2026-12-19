@@ -38,6 +38,11 @@ dependencies = [
     "scipy>=1.14",
 ]
 
+[project.urls]
+Homepage = "https://github.com/Mellandd/geneleak"
+Repository = "https://github.com/Mellandd/geneleak"
+Issues = "https://github.com/Mellandd/geneleak/issues"
+
 [project.scripts]
 geneleak = "geneleak.cli:main"
 
